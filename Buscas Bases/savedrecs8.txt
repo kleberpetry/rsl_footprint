@@ -1,0 +1,1469 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Wang, JX
+   Wang, BY
+   Bian, RJ
+   He, WJ
+   Liu, Y
+   Shen, GC
+   Xie, HF
+   Feng, YF
+AF Wang, Jixiang
+   Wang, Bingyu
+   Bian, Rongjun
+   He, Weijiang
+   Liu, Yang
+   Shen, Guangcai
+   Xie, Huifang
+   Feng, Yanfang
+TI Bibliometric analysis of biochar-based organic fertilizers in the past
+   15 years: Focus on ammonia volatilization and greenhouse gas emissions
+   during composting
+SO ENVIRONMENTAL RESEARCH
+LA English
+DT Review
+DE Biochar-based organic fertilizer; Composting; Ammonia emissions;
+   Greenhouse gas emissions; Research hotspots; Bibliometrics
+ID REDUCING NITROGEN LOSS; POULTRY MANURE; MOISTURE-CONTENT; AERATION RATE;
+   C/N RATIO; AMENDMENT; CARBON; BIOTRANSFORMATION; RETENTION; MATURITY
+AB Biochar-based organic fertilizer is a new type of ecological fertilizer formulated with organic fertilizers using biochar as the primary conditioning agent, which has received wide attention and application in recent years. This study conducted a comprehensive bibliometric analysis of the main hot spots and research trends in the field of biochar-based organic fertilizer research by collecting indicators (publication year, number, prominent authors, and research institutions) in the Web of Science database. The results showed that the research in biocharbased organic fertilizer has been in a rapid development stage since 2015, with exponential growth in publications number; the main institution with the highest publications number was Northwest Agriculture & Forestry University; the researchers with the highest number of publications was Mukesh Kumar Awasthi; the most publications country is China by Dec 30, 2022. The hot spots of biochar-based organic fertilizer research have been nitrogen utilization, greenhouse gas emission, composting product quality and soil fertility. Biochar reduces ammonia volatilization and greenhouse gas emissions from compost mainly through adsorption. The results showed that adding 10% biochar was an effective measure to achieve co-emission reduction of ammonia and greenhouse gases in composting process. In addition, biochar modification or combination with other additives should be the focus of future research to mitigate ammonia and greenhouse gas emissions from composting processes.
+C1 [Wang, Jixiang; Wang, Bingyu; He, Weijiang; Xie, Huifang] Nanjing Univ Sci & Technol, Sch Environm & Biol Engn, Jiangsu Key Lab Chem Pollut Control & Resources Re, Nanjing 210094, Peoples R China.
+   [Wang, Jixiang; He, Weijiang; Feng, Yanfang] Jiangsu Acad Agr Sci, Inst Agr Resources & Environm, Key Lab Agroenvironm Downstream Yangtze Plain, Minist Agr & Rural Affairs, Nanjing 210014, Peoples R China.
+   [Bian, Rongjun] Nanjing Agr Univ, Inst Resource Ecosyst & Environm Agr, 1 Weigang, Nanjing 210095, Peoples R China.
+   [Bian, Rongjun] Nanjing Agr Univ, Ctr Biomass & Biochar Green Technol, 1 Weigang, Nanjing 210095, Peoples R China.
+   [Liu, Yang] Jiangsu Acad Agr Sci, Inst Agr Informat, Res Ctr IoT Agr Applicat, Nanjing 210014, Peoples R China.
+   [Shen, Guangcai] Yunnan Tobacco Co, Baoshan Branch, Baoshan 67800, Peoples R China.
+C3 Nanjing University of Science & Technology; Jiangsu Academy of
+   Agricultural Sciences; Nanjing Agricultural University; Nanjing
+   Agricultural University; Jiangsu Academy of Agricultural Sciences; China
+   National Tobacco Corporation
+RP Xie, HF (corresponding author), Nanjing Univ Sci & Technol, Sch Environm & Biol Engn, Jiangsu Key Lab Chem Pollut Control & Resources Re, Nanjing 210094, Peoples R China.
+EM huifangxie@njust.edu.cn
+RI ; Bian, Rongjun/MVU-0756-2025; Wang, Bingyu/AAW-6221-2021; Xie,
+   Huifangxie/KMY-5037-2024
+OI Liu, Yang/0000-0002-4826-0499; Bian, Rongjun/0000-0002-5571-8242; 
+FU National Natural Science Foundation of China [42277332, 42107398];
+   Natural Science Foundation of Jiangsu Province [BK20221428, BK20210358];
+   China Postdoctoral Science Foundation [2020M68618]; Nanjing University
+   of Science and Technology Open Fund for Large Instruments and Equipment;
+   The"333" High-level Talents Training Project of Jiangsu Province
+   [2022-3-23-083]
+FX This work was funded by the National Natural Science Foundation of China
+   (No. 42277332 and 42107398) , Natural Science Foundation of Jiangsu
+   Province (BK20221428 and BK20210358) , China Postdoctoral Science
+   Foundation (2020M68618) and Nanjing University of Science and Technology
+   Open Fund for Large Instruments and Equipment. Y. F. Feng thanks the
+   support of "333" High-level Talents Training Project of Jiangsu Province
+   (2022-3-23-083) .
+CR Agegnehu G, 2017, APPL SOIL ECOL, V119, P156, DOI 10.1016/j.apsoil.2017.06.008
+   Agyarko-Mintah E, 2017, WASTE MANAGE, V61, P129, DOI 10.1016/j.wasman.2016.12.009
+   Agyarko-Mintah E, 2017, WASTE MANAGE, V61, P138, DOI 10.1016/j.wasman.2016.11.027
+   Akdeniz N, 2019, WASTE MANAGE, V88, P291, DOI 10.1016/j.wasman.2019.03.054
+   Alarefee HA, 2023, J ENVIRON MANAGE, V329, DOI 10.1016/j.jenvman.2022.117051
+   Awasthi MK, 2020, RENEW ENERG, V152, P421, DOI 10.1016/j.renene.2020.01.065
+   Awasthi MK, 2020, BIORESOURCE TECHNOL, V303, DOI 10.1016/j.biortech.2020.122952
+   Awasthi MK, 2020, BIORESOURCE TECHNOL, V297, DOI 10.1016/j.biortech.2019.122407
+   Awasthi MK, 2017, BIORESOURCE TECHNOL, V224, P428, DOI 10.1016/j.biortech.2016.11.014
+   Awasthi SK, 2020, BIORESOURCE TECHNOL, V299, DOI 10.1016/j.biortech.2019.122555
+   Ba SD, 2020, BIOSYST ENG, V193, P126, DOI 10.1016/j.biosystemseng.2020.02.015
+   Chen CM, 2014, EXPERT OPIN BIOL TH, V14, P1295, DOI 10.1517/14712598.2014.920813
+   Chen W, 2017, WASTE MANAGE, V61, P506, DOI 10.1016/j.wasman.2017.01.014
+   Chowdhury MA, 2014, CHEMOSPHERE, V97, P16, DOI 10.1016/j.chemosphere.2013.10.030
+   Chung WJ, 2021, CHEMOSPHERE, V283, DOI 10.1016/j.chemosphere.2021.131129
+   Czekala W, 2016, BIORESOURCE TECHNOL, V200, P921, DOI 10.1016/j.biortech.2015.11.019
+   Feng MT, 2023, WASTE BIOMASS VALORI, V14, P197, DOI 10.1007/s12649-022-01857-z
+   Gong XQ, 2023, J ENVIRON MANAGE, V325, DOI 10.1016/j.jenvman.2022.116432
+   Guo R, 2012, BIORESOURCE TECHNOL, V112, P171, DOI 10.1016/j.biortech.2012.02.099
+   Guo XX, 2020, WASTE MANAGE, V102, P884, DOI 10.1016/j.wasman.2019.12.003
+   Hao XY, 2004, J ENVIRON QUAL, V33, P37, DOI 10.2134/jeq2004.0037
+   Harter J, 2016, SCI REP-UK, V6, DOI 10.1038/srep39574
+   He XQ, 2019, BIORESOURCE TECHNOL, V271, P375, DOI 10.1016/j.biortech.2018.09.104
+   Huang JX, 2023, BIOCHAR, V5, DOI 10.1007/s42773-023-00210-4
+   Janczak D, 2017, WASTE MANAGE, V66, P36, DOI 10.1016/j.wasman.2017.04.033
+   Jia XY, 2016, BIORESOURCES, V11, P5255
+   Jiang T, 2016, BIORESOURCE TECHNOL, V217, P210, DOI 10.1016/j.biortech.2016.01.089
+   Jiang T, 2011, J ENVIRON SCI-CHINA, V23, P1754, DOI 10.1016/S1001-0742(10)60591-8
+   Kamali M, 2020, CHEM ENG J, V395, DOI 10.1016/j.cej.2020.125128
+   Karhu K, 2011, AGR ECOSYST ENVIRON, V140, P309, DOI 10.1016/j.agee.2010.12.005
+   Li SQ, 2016, AMB EXPRESS, V6, DOI 10.1186/s13568-016-0208-x
+   Lim SL, 2016, J CLEAN PROD, V111, P262, DOI 10.1016/j.jclepro.2015.08.083
+   Liu N, 2017, BIORESOURCE TECHNOL, V241, P190, DOI 10.1016/j.biortech.2017.03.144
+   Liu Y, 2020, J ENVIRON MANAGE, V267, DOI 10.1016/j.jenvman.2020.110649
+   Mao H, 2019, BIORESOURCE TECHNOL, V292, DOI 10.1016/j.biortech.2019.121896
+   Marcinczyk M, 2022, J CLEAN PROD, V339, DOI 10.1016/j.jclepro.2022.130685
+   Onwosi CO, 2017, J ENVIRON MANAGE, V190, P140, DOI 10.1016/j.jenvman.2016.12.051
+   Ottani F, 2023, J ENVIRON MANAGE, V331, DOI 10.1016/j.jenvman.2023.117257
+   Park JH, 2016, CHEMOSPHERE, V142, P77, DOI 10.1016/j.chemosphere.2015.05.093
+   Prather MJ, 2015, J GEOPHYS RES-ATMOS, V120, P5693, DOI 10.1002/2015JD023267
+   Sánchez-Monedero MA, 2018, BIORESOURCE TECHNOL, V247, P1155, DOI 10.1016/j.biortech.2017.09.193
+   Shan GC, 2021, J CLEAN PROD, V307, DOI 10.1016/j.jclepro.2021.127308
+   Sonoki T, 2013, J BASIC MICROB, V53, P617, DOI 10.1002/jobm.201200096
+   Steiner C, 2010, J ENVIRON QUAL, V39, P1236, DOI 10.2134/jeq2009.0337
+   Vandecasteele B, 2016, J ENVIRON MANAGE, V168, P200, DOI 10.1016/j.jenvman.2015.11.045
+   Wang JL, 2019, J CLEAN PROD, V227, P1002, DOI 10.1016/j.jclepro.2019.04.282
+   Wang K, 2015, SCI REP-UK, V5, DOI 10.1038/srep14932
+   Wang PC, 2022, J MATER CYCLES WASTE, V24, P1485, DOI 10.1007/s10163-022-01405-w
+   Wang Q, 2018, WASTE MANAGE, V74, P221, DOI 10.1016/j.wasman.2018.01.015
+   Wang SP, 2021, BIORESOURCE TECHNOL, V337, DOI 10.1016/j.biortech.2021.125492
+   Wang XZ, 2022, J ENVIRON MANAGE, V324, DOI 10.1016/j.jenvman.2022.116349
+   Wang X, 2018, J CLEAN PROD, V195, P448, DOI 10.1016/j.jclepro.2018.05.146
+   Wang XQ, 2017, WASTE MANAGE, V61, P150, DOI 10.1016/j.wasman.2016.12.024
+   Wu SH, 2017, ENVIRON SCI POLLUT R, V24, P16560, DOI 10.1007/s11356-017-9168-1
+   Wu TY, 2014, CHEM ENGINEER TRANS, V39, P1579, DOI 10.3303/CET1439264
+   Xiao R, 2017, BIORESOURCE TECHNOL, V246, P203, DOI 10.1016/j.biortech.2017.07.090
+   Yang YJ, 2020, BIORESOURCE TECHNOL, V297, DOI 10.1016/j.biortech.2019.122435
+   Yin YA, 2023, J ENVIRON MANAGE, V333, DOI 10.1016/j.jenvman.2023.117464
+   Yin YA, 2021, SCI TOTAL ENVIRON, V798, DOI 10.1016/j.scitotenv.2021.149294
+   Yu H, 2009, BIORESOURCE TECHNOL, V100, P2005, DOI 10.1016/j.biortech.2008.10.007
+   Yu J, 2023, J ENVIRON MANAGE, V325, DOI 10.1016/j.jenvman.2022.116421
+   Zhang BX, 2022, ENVIRON TECHNOL, V43, P3861, DOI [10.1080/09593330.2021.1936201, 10.1080/22797254.2021.1933607]
+   Zhang FS, 2021, WASTE MANAGE, V131, P117, DOI 10.1016/j.wasman.2021.05.037
+   Zhang H.Y., 2013, Appl. Mech. Mater., V448, P741
+   Zhao Y, 2020, BIORESOURCE TECHNOL, V311, DOI 10.1016/j.biortech.2020.123461
+   Zhou SX, 2022, J CLEAN PROD, V339, DOI 10.1016/j.jclepro.2022.130759
+   Zhu N, 2021, BIORESOURCE TECHNOL, V319, DOI 10.1016/j.biortech.2020.124149
+NR 67
+TC 28
+Z9 32
+U1 6
+U2 250
+PU ACADEMIC PRESS INC ELSEVIER SCIENCE
+PI SAN DIEGO
+PA 525 B ST, STE 1900, SAN DIEGO, CA 92101-4495 USA
+SN 0013-9351
+EI 1096-0953
+J9 ENVIRON RES
+JI Environ. Res.
+PD FEB 15
+PY 2024
+VL 243
+AR 117853
+DI 10.1016/j.envres.2023.117853
+EA DEC 2023
+PG 11
+WC Environmental Sciences; Public, Environmental & Occupational Health
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology; Public, Environmental & Occupational
+   Health
+GA EV0K0
+UT WOS:001141588100001
+PM 38070856
+DA 2026-11-19
+ER
+
+PT J
+AU Zhu, ZP
+   Wang, Y
+   Yan, T
+   Zhang, ZR
+   Wang, SL
+   Dong, HM
+AF Zhu, Zhiping
+   Wang, Yue
+   Yan, Ting
+   Zhang, Zherui
+   Wang, Shunli
+   Dong, Hongmin
+TI GREENHOUSE GAS EMISSIONS FROM LIVESTOCK IN CHINA AND MITIGATION OPTIONS
+   WITHIN THE CONTEXT OF CARBON NEUTRALITY
+SO FRONTIERS OF AGRICULTURAL SCIENCE AND ENGINEERING
+LA English
+DT Review
+DE animal husbandry; emission reduction solutions; feed improvement;
+   greenhouse gases emission; manure management
+ID NITROUS-OXIDE; AMMONIA EMISSIONS; METHANE EMISSIONS; MANURE MANAGEMENT;
+   PIG SLURRY; STORAGE; ABATEMENT; NH3; N2O; NO
+AB Animal husbandry is a major source of greenhouse gas (GHG) emissions in agriculture. Mitigating the emissions from the livestock sector is vital for green development of agriculture in China. Based on National Communication on Climate Change of United Nations, this study aims to investigate the characteristics of GHG emissions of animal husbandry during 1994 to 2014, introduce major emission reduction technologies and their effectiveness, and investigate options for emission reduction for the livestock sector in China. It proposes that control of pollution and carbon emissions can be realized through increased animal productivity, improved feed quality and recycling of animal manure. This paper thus concludes with suggestions of green and low -carbon development of animal husbandry, including the research and development of new technology for emission reduction and carbon sequestration of the livestock sector, enhancement of monitoring and evaluation, and establishment of emission reduction and carbon sequestration standards.& COPY; The Author(s) 2023. Published by Higher Education Press. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0)
+C1 [Zhu, Zhiping; Wang, Yue; Yan, Ting; Zhang, Zherui; Wang, Shunli; Dong, Hongmin] Chinese Acad Agr Sci, Inst Environm & Sustainable Dev Agr, Beijing 100081, Peoples R China.
+   [Yan, Ting] China Agr Univ, Coll Resources & Environm Sci, Beijing 100193, Peoples R China.
+C3 Chinese Academy of Agricultural Sciences; Institute of Environment &
+   Sustainable Development in Agriculture, CAAS; China Agricultural
+   University
+RP Dong, HM (corresponding author), Chinese Acad Agr Sci, Inst Environm & Sustainable Dev Agr, Beijing 100081, Peoples R China.
+EM donghongmin@caas.cn
+RI Wang, Shunli/AAR-6882-2020; Wang, Shunli/AAR-6882-2020; zhang,
+   zherui/OSI-0755-2025
+OI Wang, Shunli/0000-0003-0485-8082; Wang, Shunli/0000-0002-1456-8727; 
+FU National Key Ramp;D Program of China [2022YFE0115600]; Agricultural
+   Science and Technology Innovation Program [CAAS-ZDRW202110]; China
+   Agricultural Research System [CARS-42-23]
+FX Acknowledgements This study was sponsored by the National Key R & D
+   Program of China (2022YFE0115600) , Agricultural Science and Technology
+   Innovation Program (CAAS-ZDRW202110) , and China Agricultural Research
+   System (CARS-42-23) . We are also grateful to the anonymous reviewers
+   for their constructive comments on this article.
+CR Åby BA, 2019, GRASS FORAGE SCI, V74, P525, DOI 10.1111/gfs.12433
+   Agyarko-Mintah E, 2017, WASTE MANAGE, V61, P129, DOI 10.1016/j.wasman.2016.12.009
+   [Anonymous], 2000, Good practice guidance and uncertainty management in national greenhouse gas inventories
+   Beauchemin KA, 2008, AUST J EXP AGR, V48, P21, DOI 10.1071/EA07199
+   Chao Q., 2021, Environ Sustain Develop, V46, P14, DOI [10.19758/j.cnki.issn1673-288x.202102014, DOI 10.19758/J.CNKI.ISSN1673-288X.202102014]
+   Chowdhury MA, 2014, CHEMOSPHERE, V97, P16, DOI 10.1016/j.chemosphere.2013.10.030
+   Cieslak A., 2006, INT C SER, V1293, P180
+   Crippa M, 2021, NAT FOOD, V2, P198, DOI 10.1038/s43016-021-00225-9
+   Dinuccio E, 2008, AUST J EXP AGR, V48, P93, DOI 10.1071/EA07239
+   Eckard RJ, 2010, LIVEST SCI, V130, P47, DOI 10.1016/j.livsci.2010.02.010
+   Fukumoto Y, 2011, BIORESOURCE TECHNOL, V102, P1468, DOI 10.1016/j.biortech.2010.09.089
+   Gioelli F, 2011, BIORESOURCE TECHNOL, V102, P10248, DOI 10.1016/j.biortech.2011.08.076
+   Groenestein K, 2012, J INTEGR ENVIRON SCI, V9, P139, DOI 10.1080/1943815X.2012.698990
+   [何京东 He Jingdong], 2022, [中国科学院院刊, Bulletin of the Chinese Academy of Sciences], V37, P415
+   Herrero M, 2016, NAT CLIM CHANGE, V6, P452, DOI [10.1038/NCLIMATE2925, 10.1038/nclimate2925]
+   Hristov AN, 2013, J ANIM SCI, V91, P5045, DOI 10.2527/jas.2013-6583
+   [李路路 Li Lulu], 2016, [农业环境科学学报, Journal of Agro-Environment Science], V35, P774
+   Liu Tong, 2022, Acta Veterinaria et Zootechnica Sinica, V53, P402, DOI 10.11843/j.issn.0366-6964.2022.02.008
+   Na R, 2013, T ASABE, V56, P1115
+   Shin SR, 2019, WATER RES, V152, P234, DOI 10.1016/j.watres.2019.01.005
+   Wang Y, 2018, ENVIRON SCI TECHNOL, V52, P11232, DOI 10.1021/acs.est.8b02475
+   Wang Y, 2017, ENVIRON SCI TECHNOL, V51, P4503, DOI 10.1021/acs.est.6b06430
+   Wang Y, 2016, AGR ECOSYST ENVIRON, V217, P1, DOI 10.1016/j.agee.2015.10.020
+   Xu XM, 2021, NAT FOOD, V2, P724, DOI 10.1038/s43016-021-00358-x
+   Zhu Zhi-Ping, 2020, Journal of Agro-Environment Science, V39, P743, DOI 10.11654/jaes.2020-0095
+NR 25
+TC 18
+Z9 21
+U1 6
+U2 100
+PU HIGHER EDUCATION PRESS
+PI BEIJING
+PA CHAOYANG DIST, 4, HUIXINDONGJIE, FUSHENG BLDG, BEIJING 100029, PEOPLES R
+   CHINA
+SN 2095-7505
+EI 2095-977X
+J9 FRONT AGRIC SCI ENG
+JI Front. Agric. Sci. Eng.
+PD JUN
+PY 2023
+VL 10
+IS 2
+BP 226
+EP 233
+DI 10.15302/J-FASE-2023486
+PG 8
+WC Agronomy
+WE Emerging Sources Citation Index (ESCI)
+SC Agriculture
+GA L1GC3
+UT WOS:001020798700007
+OA Green Submitted, gold
+DA 2026-11-19
+ER
+
+PT J
+AU Yuan, BZ
+   Sun, J
+AF Yuan, Bao-Zhong
+   Sun, Jie
+TI Research trend of rice and greenhouse gases based on Web of Science: a
+   bibliometric analysis
+SO ALL EARTH
+LA English
+DT Review
+DE Bibliometric analysis; greenhouse gases; rice; Vosviewer; web of science
+ID NITROUS-OXIDE; MANAGEMENT-PRACTICES; EMISSIONS; CHINA; FERTILIZER;
+   METHANE; SOIL; FIELD; GRAIN
+AB Based on the Web of Science core database and using bibliometric analysis method, this study analysed 2,680 papers on rice and greenhouse gas topic research till to 22 July 2022, which included 47 highly cited papers and one hot paper, mainly written in English and from 10,116 authors, 2,594 organisations and 111 countries or territories, published in 517 journals and four book series. The top five journals are Science of the Total Environment, Journal of Cleaner Production, Agriculture and Ecosystems Environment, Environmental Science and Pollution Research and Sustainability. The top five countries were Peoples R China, U.S.A., India, Germany and Japan. The top five organisations were the Chinese Academy of Sciences, Nanjing Agricultural University, Indian Council of Agricultural Research, CGIAR and Chinese Academy of Agricultural Sciences, each with more than 126 papers. The top four authors were Wassmann Reiner, Pan Genxing, Smith Pete and Cao Cougui. All keywords were separated into 10 clusters with co-occurrence network visualisation using VOSviewer, and the research front was shown by co-occurrence overlay visualisation. The results will help researchers clarify the current research situation, but also provide guidance for future research in rice and greenhouse gases.
+C1 [Yuan, Bao-Zhong] Huazhong Agr Univ, Coll Plant Sci & Technol, Wuhan, Hubei, Peoples R China.
+   [Sun, Jie] Lib Huazhong Agr Univ, Wuhan, Hubei, Peoples R China.
+C3 Huazhong Agricultural University
+RP Yuan, BZ (corresponding author), Huazhong Agr Univ, Coll Plant Sci & Technol, Wuhan, Hubei, Peoples R China.
+EM yuanbz@mail.hzau.edu.cn
+OI Yuan, Bao-Zhong/0000-0003-2353-3873
+FU Hubei Agricultural Science and Technology Innovation Center Program; 
+   [2021-620-000-001-032]
+FX This research was funded by the Hubei Agricultural Science and
+   Technology Innovation Center Program (2021-620-000-001-032).
+CR Badaluddin NA, 2021, WATER AIR SOIL POLL, V232, DOI 10.1007/s11270-021-05218-9
+   BADR O, 1991, APPL ENERG, V40, P189, DOI 10.1016/0306-2619(91)90057-5
+   Boateng KK, 2017, AGRICULTURE-BASEL, V7, DOI 10.3390/agriculture7010007
+   BRONSON KF, 1991, BIOL FERT SOILS, V11, P116, DOI 10.1007/BF00336375
+   Cassman KG, 2003, ANNU REV ENV RESOUR, V28, P315, DOI 10.1146/annurev.energy.28.040202.122858
+   Chen XP, 2014, NATURE, V514, P486, DOI 10.1038/nature13609
+   Chirinda N, 2018, SUSTAINABILITY-BASEL, V10, DOI 10.3390/su10030671
+   Clarivate, 2022, ESS SCI IND HELP ESS
+   Clarivate, 2022, J CIT REP
+   Deng HM, 2017, ENVIRON RES LETT, V12, DOI 10.1088/1748-9326/aa98d2
+   DENMEAD OT, 1991, VEGETATIO, V91, P73, DOI 10.1007/BF00036049
+   Elango B, 2018, COLLNET J SCIENTOMET, V12, P289, DOI 10.1080/09737766.2018.1529125
+   Faiz-ul Islam S, 2020, SCI TOTAL ENVIRON, V739, DOI 10.1016/j.scitotenv.2020.140215
+   Fu HZ, 2011, SCIENTOMETRICS, V88, P841, DOI 10.1007/s11192-011-0416-8
+   Geng Y, 2017, J CLEAN PROD, V159, P301, DOI 10.1016/j.jclepro.2017.05.091
+   Gupta K, 2021, ENVIRON SCI POLLUT R, V28, P30551, DOI 10.1007/s11356-021-13935-1
+   Hobbs PR, 2008, PHILOS T R SOC B, V363, P543, DOI 10.1098/rstb.2007.2169
+   Hussain S, 2015, ENVIRON SCI POLLUT R, V22, P3342, DOI 10.1007/s11356-014-3760-4
+   Jackson MB, 1999, PLANT BIOLOGY, V1, P274, DOI 10.1055/s-2007-978516
+   Kögel-Knabner I, 2010, GEODERMA, V157, P1, DOI 10.1016/j.geoderma.2010.03.009
+   Kumar A, 2019, SCI TOTAL ENVIRON, V650, P2032, DOI 10.1016/j.scitotenv.2018.09.332
+   Linquist BA, 2018, J ENVIRON QUAL, V47, P395, DOI 10.2134/jeq2017.11.0445
+   Linquist BA, 2015, GLOBAL CHANGE BIOL, V21, P407, DOI 10.1111/gcb.12701
+   Linquist BA, 2012, FIELD CROP RES, V135, P10, DOI 10.1016/j.fcr.2012.06.007
+   Liu B, 2017, CURR SCI INDIA, V112, P1003, DOI 10.18520/cs/v112/i05/1003-1011
+   Liu WS, 2015, SCIENTOMETRICS, V102, P503, DOI 10.1007/s11192-014-1371-y
+   Morooka K, 2014, SCIENTOMETRICS, V98, P73, DOI 10.1007/s11192-013-1119-0
+   Panchasara H, 2021, AGRICULTURE-BASEL, V11, DOI 10.3390/agriculture11020085
+   Peng SB, 2017, J INTEGR AGR, V16, P2726, DOI 10.1016/S2095-3119(17)61804-5
+   Pittelkow CM, 2013, AGR ECOSYST ENVIRON, V177, P10, DOI 10.1016/j.agee.2013.05.011
+   Smith KA, 2003, EUR J SOIL SCI, V54, P779, DOI 10.1046/j.1351-0754.2003.0567.x
+   Smith P, 2008, PHILOS T R SOC B, V363, P789, DOI 10.1098/rstb.2007.2184
+   Stopar K, 2021, J NAT FIBERS, V18, P547, DOI 10.1080/15440478.2019.1636742
+   Sun J, 2020, ANN LIBR INF STUD, V67, P56, DOI 10.56042/alis.v67i1.30297
+   Sun J, 2020, CURR SCI INDIA, V119, P438, DOI 10.18520/cs/v119/i3/438-446
+   Sun J, 2019, CURR SCI INDIA, V117, P1449, DOI 10.18520/cs/v117/i9/1449-1458
+   van Eck N.J., 2022, Manual for VOSviewer Version 1.6.18, Vfirst
+   van Eck NJ, 2010, SCIENTOMETRICS, V84, P523, DOI 10.1007/s11192-009-0146-3
+   Yagi K, 2020, SOIL SCI PLANT NUTR, V66, P37, DOI 10.1080/00380768.2019.1683890
+   Yang W, 2018, CURR SCI INDIA, V114, P1624, DOI 10.18520/cs/v114/i08/1624-1631
+   Zhang CL, 2019, SUSTAINABILITY-BASEL, V11, DOI 10.3390/su11082282
+   Zhao X, 2011, J GEOPHYS RES-BIOGEO, V116, DOI 10.1029/2010JG001528
+   Zou JW, 2005, GLOBAL BIOGEOCHEM CY, V19, DOI 10.1029/2004GB002401
+NR 43
+TC 14
+Z9 16
+U1 3
+U2 152
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+EI 2766-9645
+J9 ALL EARTH
+JI All Earth
+PD DEC 31
+PY 2023
+VL 35
+IS 1
+BP 16
+EP 30
+DI 10.1080/27669645.2022.2164412
+PG 15
+WC Geosciences, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Geology
+GA 7O1IC
+UT WOS:000907784300001
+OA Green Submitted, gold
+DA 2026-11-19
+ER
+
+PT J
+AU Bhattacharjee, S
+   Panja, A
+   Majumder, D
+   Hindorya, PS
+   Kumar, R
+AF Bhattacharjee, Subhradip
+   Panja, Amitava
+   Majumder, Divyacrotu
+   Hindorya, Phool Singh
+   Kumar, Rakesh
+TI From garbage to global warming: a bibliometric analysis of greenhouse
+   gas emissions from municipal solid waste and its relationship with
+   climate change
+SO ENVIRONMENT DEVELOPMENT AND SUSTAINABILITY
+LA English
+DT Review
+DE Municipal solid waste; Climate change; GHG emission; Bibliometric
+   analysis; Waste management
+ID LIFE-CYCLE ASSESSMENT; ENVIRONMENTAL-IMPACT ASSESSMENT; TO-ENERGY;
+   LANDFILL BIOGAS; CARBON CAPTURE; MANAGEMENT; INCINERATION; GENERATION;
+   COLLECTION; FRACTION
+AB Municipal solid waste (MSW) management significantly impacts carbon footprint due to greenhouse gas emissions from open dumping and improper management. In this study, we have examined the current state of research on greenhouse gas emission from MSW and their impact on climate change and further analysed the published literature based on different bibliometric and network analysis indices. The result of this study indicates a steady increase in the number of scientific literature on this topic over the last 28 years. Among different countries, China has contributed the highest number of documents and received the highest number of citations. The Technical University of Denmark was the most productive among different institutions worldwide. Keyword clustering and network analysis have identified several emerging topics, such as modelling approach to reduce GHG emissions from MSW dump yards and powerplants. The network analysis also identified that global collaborative research is indispensable in the foreseeable future.
+C1 [Bhattacharjee, Subhradip; Hindorya, Phool Singh; Kumar, Rakesh] ICAR Natl Dairy Res Inst, Agron Sect, Karnal 132001, Haryana, India.
+   [Panja, Amitava] ICAR Natl Dairy Res Inst, Dairy Extens Div, Karnal 132001, Haryana, India.
+   [Majumder, Divyacrotu] ICAR Natl Dairy Res Inst, Div Dairy Econ Stat & Management, Karnal 132001, Haryana, India.
+C3 Indian Council of Agricultural Research (ICAR); ICAR - National Dairy
+   Research Institute; Indian Council of Agricultural Research (ICAR); ICAR
+   - National Dairy Research Institute; Indian Council of Agricultural
+   Research (ICAR); ICAR - National Dairy Research Institute
+RP Kumar, R (corresponding author), ICAR Natl Dairy Res Inst, Agron Sect, Karnal 132001, Haryana, India.
+EM subhradip25@gmail.com; amitavapanja3@gmail.com; divyacrotu@gmail.com;
+   pshindoria2012@gmail.com; drdudi_rk@rediffmail.com
+RI ; Bhattacharjee, Subhradip/IWM-7081-2023
+OI Majumder, Divyacrotu/0009-0003-9199-9250; Kumar,
+   Rakesh/0000-0002-9711-0964; 
+CR Ahmad P, 2019, INT ENDOD J, V52, P1297, DOI 10.1111/iej.13131
+   Al-Ghussain L, 2019, ENVIRON PROG SUSTAIN, V38, P13, DOI 10.1002/ep.13041
+   Anyaoku CC, 2018, RENEW SUST ENERG REV, V90, P982, DOI 10.1016/j.rser.2018.03.009
+   Assamoi B, 2012, WASTE MANAGE, V32, P1019, DOI 10.1016/j.wasman.2011.10.023
+   Ayodele TR, 2017, APPL ENERG, V201, P200, DOI 10.1016/j.apenergy.2017.05.097
+   Barton JR, 1996, WASTE MANAGE, V16, P35, DOI 10.1016/S0956-053X(96)00057-8
+   Beylot A, 2018, WASTE MANAGE, V80, P144, DOI 10.1016/j.wasman.2018.08.037
+   Bisinella V, 2022, WASTE MANAGE RES, V40, P79, DOI 10.1177/0734242X211048125
+   Bisinella V, 2021, WASTE MANAGE, V128, P99, DOI 10.1016/j.wasman.2021.04.046
+   Bogner J, 2008, WASTE MANAGE RES, V26, P11, DOI 10.1177/0734242X07088433
+   Boloy RAM, 2021, WATER AIR SOIL POLL, V232, DOI 10.1007/s11270-021-05224-x
+   Bundhoo ZMA, 2018, J MATER CYCLES WASTE, V20, P1867, DOI 10.1007/s10163-018-0728-3
+   Caicedo-Concha DM, 2021, COGENT ENG, V8, DOI 10.1080/23311916.2021.1956860
+   Chen GY, 2019, SCI TOTAL ENVIRON, V647, P1433, DOI 10.1016/j.scitotenv.2018.08.104
+   Chen TC, 2008, J HAZARD MATER, V155, P23, DOI 10.1016/j.jhazmat.2007.11.050
+   Christensen TH, 2021, WASTE MANAGE, V126, P754, DOI 10.1016/j.wasman.2021.03.046
+   Clift R, 2007, ENERGY, V32, P262, DOI 10.1016/j.energy.2006.07.031
+   Damgaard A, 2010, WASTE MANAGE, V30, P1244, DOI 10.1016/j.wasman.2010.03.025
+   de Souza AR, 2019, ENG SANIT AMBIENT, V24, P887, DOI [10.1590/s1413-41522019187066, 10.1590/S1413-41522019187066]
+   Donthu N, 2021, J BUS RES, V133, P285, DOI 10.1016/j.jbusres.2021.04.070
+   Du HB, 2013, ENERG EFFIC, V6, P177, DOI 10.1007/s12053-012-9171-9
+   Eisted R, 2009, WASTE MANAGE RES, V27, P738, DOI 10.1177/0734242X09347796
+   Fallahizadeh S, 2019, METHODSX, V6, P391, DOI 10.1016/j.mex.2019.02.013
+   Fruergaard T, 2011, WASTE MANAGE, V31, P572, DOI 10.1016/j.wasman.2010.09.009
+   Gautam M., 2021, Environ. Footprints Eco-Design Prod. Process, P123, DOI DOI 10.1007/978-981-15-9577-62
+   Gentil E, 2009, WASTE MANAGE RES, V27, P850, DOI 10.1177/0734242X09350659
+   Havukainen J, 2017, J CLEAN PROD, V141, P453, DOI 10.1016/j.jclepro.2016.09.146
+   He MY, 2010, J ANAL APPL PYROL, V87, P181, DOI 10.1016/j.jaap.2009.11.005
+   Hölzle I, 2019, J CLEAN PROD, V207, P317, DOI 10.1016/j.jclepro.2018.10.002
+   Hosseini SS, 2018, GLOB J ENVIRON SCI M, V4, P493, DOI 10.22034/gjesm.2018.04.009
+   Hupponen M, 2018, WASTE MANAGE, V76, P1, DOI 10.1016/j.wasman.2018.03.024
+   Jeswani HK, 2013, INT J LIFE CYCLE ASS, V18, P218, DOI 10.1007/s11367-012-0441-8
+   Jha AK, 2008, CHEMOSPHERE, V71, P750, DOI 10.1016/j.chemosphere.2007.10.024
+   Ji L, 2018, RESOUR CONSERV RECY, V134, P34, DOI 10.1016/j.resconrec.2018.03.005
+   Kang S, 2017, SUSTAINABILITY-BASEL, V9, DOI 10.3390/su9040511
+   Kang S, 2016, J AIR WASTE MANAGE, V66, P971, DOI 10.1080/10962247.2016.1185479
+   Karagiannidis A, 2009, BIORESOURCE TECHNOL, V100, P2355, DOI 10.1016/j.biortech.2008.11.033
+   Kaza S., 2018, WHAT WASTE 20 GLOBAL, DOI DOI 10.1596/978-1-4648-1329-0
+   Kim S, 2016, J AIR WASTE MANAGE, V66, P978, DOI 10.1080/10962247.2016.1192070
+   Korkut NE, 2018, WASTE MANAGE RES, V36, P131, DOI 10.1177/0734242X17744656
+   Kourkoumpas DS, 2015, WASTE BIOMASS VALORI, V6, P605, DOI 10.1007/s12649-015-9367-2
+   Kumar S, 2004, ATMOS ENVIRON, V38, P3481, DOI 10.1016/j.atmosenv.2004.02.057
+   Kuusiola T, 2012, SUSTAINABILITY-BASEL, V4, P2586, DOI 10.3390/su4102586
+   Lausselet C, 2017, RESOUR CONSERV RECY, V126, P50, DOI 10.1016/j.resconrec.2017.07.025
+   Li LL, 2009, SCIENTOMETRICS, V80, P39, DOI 10.1007/s11192-008-1939-5
+   Lu JS, 2020, BIORESOURCE TECHNOL, V312, DOI 10.1016/j.biortech.2020.123615
+   Merigó JM, 2017, OMEGA-INT J MANAGE S, V73, P37, DOI 10.1016/j.omega.2016.12.004
+   Mikulcic H, 2016, J CLEAN PROD, V136, P119, DOI 10.1016/j.jclepro.2016.04.145
+   Mishra D, 2016, IND MANAGE DATA SYST, V116, P1331, DOI 10.1108/IMDS-11-2015-0478
+   Mor S, 2006, SCI TOTAL ENVIRON, V371, P1, DOI 10.1016/j.scitotenv.2006.04.014
+   Nakicenovic N., 2000, IPCC SPECIAL REPORT, P1, DOI [DOI 10.1177/0333102417738202, 10.1177/0333102417738202, 10.2833/9937, DOI 10.2833/9937]
+   Niskanen A, 2013, J CLEAN PROD, V55, P67, DOI 10.1016/j.jclepro.2012.05.042
+   Nizami AS, 2017, APPL ENERG, V186, P189, DOI 10.1016/j.apenergy.2016.04.116
+   Ouedraogo AS, 2021, ENERGIES, V14, DOI 10.3390/en14217032
+   Paul T, 2020, ENVIRON DEV SUSTAIN, V22, P575, DOI 10.1007/s10668-018-0235-7
+   Poeschl M, 2012, J CLEAN PROD, V24, P184, DOI 10.1016/j.jclepro.2011.10.030
+   Premakumara DGJ, 2018, WASTE MANAGE, V80, P397, DOI 10.1016/j.wasman.2018.09.036
+   Ram C, 2021, BIORESOURCES, V16, P4275, DOI 10.15376/biores.16.2.Ram
+   Ramachandra TV, 2018, RENEW SUST ENERG REV, V82, P1122, DOI 10.1016/j.rser.2017.09.085
+   Schott ABS, 2015, J ENVIRON MANAGE, V147, P219, DOI 10.1016/j.jenvman.2014.07.048
+   Shekdar AV, 2009, WASTE MANAGE, V29, P1438, DOI 10.1016/j.wasman.2008.08.025
+   Starr K, 2012, WASTE MANAGE, V32, P991, DOI 10.1016/j.wasman.2011.12.016
+   Stehlík P, 2009, J CLEAN PROD, V17, P919, DOI 10.1016/j.jclepro.2009.02.011
+   Tan ST, 2014, APPL ENERG, V136, P797, DOI 10.1016/j.apenergy.2014.06.003
+   Tang YJ, 2020, ENERGY, V205, DOI 10.1016/j.energy.2020.118002
+   van Eck NJ, 2017, SCIENTOMETRICS, V111, P1053, DOI 10.1007/s11192-017-2300-7
+   Velghe I, 2011, J ANAL APPL PYROL, V92, P366, DOI 10.1016/j.jaap.2011.07.011
+   Vinitskaia N, 2021, J CLEAN PROD, V328, DOI 10.1016/j.jclepro.2021.129407
+   Wang CC, 2016, SCIENTOMETRICS, V109, P481, DOI 10.1007/s11192-016-1986-2
+   Weichselgartner J, 2010, GLOBAL ENVIRON CHANG, V20, P266, DOI 10.1016/j.gloenvcha.2009.11.006
+   Xing W, 2013, WASTE MANAGE, V33, P382, DOI 10.1016/j.wasman.2012.10.017
+   Yaman C, 2019, WASTE MANAGE RES, V37, P1282, DOI 10.1177/0734242X19882482
+   Yang H, 2018, J EPIDEMIOL COMMUN H, V72, P237, DOI 10.1136/jech-2016-208597
+   Zhao Y, 2015, J HAZARD MATER, V300, P695, DOI 10.1016/j.jhazmat.2015.07.081
+   Zhao Y, 2009, WASTE MANAGE RES, V27, P399, DOI 10.1177/0734242X09103823
+NR 75
+TC 6
+Z9 6
+U1 3
+U2 42
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 1387-585X
+EI 1573-2975
+J9 ENVIRON DEV SUSTAIN
+JI Environ. Dev. Sustain.
+PD MAY
+PY 2024
+VL 26
+IS 5
+BP 10973
+EP 10998
+DI 10.1007/s10668-023-04145-5
+EA NOV 2023
+PG 26
+WC Green & Sustainable Science & Technology; Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA D0I7L
+UT WOS:001104521100002
+DA 2026-11-19
+ER
+
+PT J
+AU Rastgou, M
+   He, Y
+   Jiang, QJ
+AF Rastgou, Mostafa
+   He, Yong
+   Jiang, Qianjing
+TI An Analytical Comparison of the Performance of Various Sensing Materials
+   and Mechanisms for Efficient Detection Capability of Greenhouse Gas
+   Emissions
+SO ENGINEERING
+LA English
+DT Review
+DE Analytical comparison; Greenhouse gases; Sensing materials; Sensing
+   mechanisms; Sensor
+ID BATIO3-CUO THIN-FILM; SELECTIVE DETECTION; N2O SENSOR; CO2; OXIDE;
+   DIOXIDE; TEMPERATURE; SENSITIVITY; NANOCOMPOSITE; NANOWIRES
+AB Increasing greenhouse gas (GHG) emissions, such as methane (CH4), nitrous oxide (N2O), and carbon dioxide (CO2), from agricultural practices and land use have increased concerns about global warming. Accurate quantification of the GHG using gas sensors is essential for effective management and sustainable agricultural practices. The objective of this study was to make an analytical comparison of the performance of various sensing materials for CH4-, N2O-, and CO2-based sensors in terms of sensitivity, response ratio, response time, and recovery time to establish an efficiency detection level of the GHG emissions. A literature review of 95 different studies showed that palladium-tin dioxide (Pd-SnO2) nanoparticles, indium oxide (In2O3) nanowires, and gold-lanthanum oxide-doped tin dioxide (AuLa2O3/SnO2) nanofibers had better performance compared to other sensing materials in CH4-, N2O-, and CO2-based sensors, respectively. The findings from reviewed studies revealed that nanoporous structures, nanowires, and nanofibers had faster response and recovery compared to conventional materials due to their big specific surface area (SSA). The designed ternary hybrid structure of sensing materials was more effective for CO2 gas detection than the double hybrid structure, unlike CH4- and N2O-based sensors. However, constructive suggestions for researchers were discussed in the conclusion based on the current research status and challenges to improve the performance of GHG sensors. (c) 2024 THE AUTHORS. Published by Elsevier LTD on behalf of Chinese Academy of Engineering and Higher Education Press Limited Company. Thi s is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+C1 [Rastgou, Mostafa; He, Yong; Jiang, Qianjing] Zhejiang Univ, Dept Biosyst Engn, Hangzhou 310058, Peoples R China.
+C3 Zhejiang University
+RP Jiang, QJ (corresponding author), Zhejiang Univ, Dept Biosyst Engn, Hangzhou 310058, Peoples R China.
+EM jqj713@zju.edu.cn
+FU National Natural Science Foun-dation of China [32271980]; Key Pioneer
+   Research Project of Zhejiang Province [2022C02014]
+FX This work was supported by the National Natural Science Foun-dation of
+   China (32271980) and the Key Pioneer Research Project of Zhejiang
+   Province (2022C02014) .
+CR Abdelmounaïm C, 2016, MAT SCI SEMICON PROC, V43, P214, DOI 10.1016/j.mssp.2015.12.019
+   Abdullah Abdulnasser Nabil, 2020, IOP Conference Series: Materials Science and Engineering, V864, DOI [10.1088/1757-899x/864/1/012152, 10.1088/1757-899X/864/1/012152]
+   Abruzzi RC, 2019, MATER RES-IBERO-AM J, V22, DOI [10.1590/1980-5373-MR-2018-0818, 10.1590/1980-5373-mr-2018-0818]
+   Aghagoli Z, 2018, J MATER SCI-MATER EL, V29, P7130, DOI 10.1007/s10854-018-8701-4
+   Aghamalyan MA, 2022, J CONTEMP PHYS-ARME+, V57, P166, DOI 10.3103/S1068337222020025
+   Akhter F, 2021, IEEE SENS J, V21, P4241, DOI 10.1109/JSEN.2020.3035795
+   Aldhafeeri T, 2020, INVENTIONS-BASEL, V5, DOI 10.3390/inventions5030028
+   Ambekar P, 2021, B MATER SCI, V44, DOI 10.1007/s12034-021-02526-y
+   Amutha A, 2015, J NANOPART RES, V17, DOI 10.1007/s11051-015-3089-z
+   Ansuategi A, 2002, ECOL ECON, V40, P23, DOI 10.1016/S0921-8009(01)00272-5
+   Aslan MF, 2022, APPL SCI-BASEL, V12, DOI 10.3390/app12031047
+   Asmah MT, 2015, PROCEDIA MANUF, V2, P385, DOI 10.1016/j.promfg.2015.07.068
+   Avagyan AB, 2020, Athens Journal of Sciences, V8, P57, DOI [10.30958/ajs.8-1-4, 10.30958/ajs.8-1-4, DOI 10.30958/AJS.8-1-4]
+   Bíró F, 2017, SENSOR ACTUAT B-CHEM, V247, P617, DOI 10.1016/j.snb.2017.03.075
+   Bogue R, 2015, SENSOR REV, V35, P133, DOI 10.1108/SR-09-2014-696
+   Borhan MS, 2022, Journal of Geoscience and Environment Protection, V10, P242, DOI [10.4236/gep.2022.1012014, 10.4236/gep.2022.1012014, DOI 10.4236/GEP.2022.1012014]
+   Brauns E, 2014, SENSOR ACTUAT B-CHEM, V193, P895, DOI 10.1016/j.snb.2013.11.048
+   Burton L, 2020, J ELECTROCHEM SOC, V167, DOI 10.1149/1945-7111/ab6f5d
+   Bushra KA, 2022, TALANTA, V239, DOI 10.1016/j.talanta.2021.123085
+   Cantalini C, 1996, SENSOR ACTUAT B-CHEM, V31, P81, DOI 10.1016/0925-4005(96)80020-7
+   Chaturvedi A, 2000, MICROELECTR J, V31, P283, DOI 10.1016/S0026-2692(99)00147-0
+   Chen RS, 2020, APPL CATAL B-ENVIRON, V264, DOI 10.1016/j.apcatb.2019.118554
+   Chimowa G, 2017, SENSOR ACTUAT B-CHEM, V247, P11, DOI 10.1016/j.snb.2017.02.167
+   Choi JK, 2010, SENSOR ACTUAT B-CHEM, V150, P191, DOI 10.1016/j.snb.2010.07.013
+   Chung YK, 1999, SENSOR ACTUAT B-CHEM, V60, P49, DOI 10.1016/S0925-4005(99)00243-9
+   Cicek A, 2019, SENSOR ACTUAT B-CHEM, V288, P259, DOI 10.1016/j.snb.2019.02.119
+   Clarke JS, 2017, TRAC-TREND ANAL CHEM, V88, P53, DOI 10.1016/j.trac.2016.12.008
+   Damgaard LR, 2020, ANAL CHIM ACTA, V1101, P135, DOI 10.1016/j.aca.2019.12.019
+   Deb B, 2007, NANOTECHNOLOGY, V18, DOI 10.1088/0957-4484/18/28/285501
+   Desai RR, 2005, SENSOR ACTUAT B-CHEM, V107, P523, DOI 10.1016/j.snb.2004.11.011
+   Dhahri R, 2015, J PHYS D APPL PHYS, V48, DOI 10.1088/0022-3727/48/25/255503
+   Dhivya P, 2016, SENSOR ACTUAT B-CHEM, V222, P987, DOI 10.1016/j.snb.2015.09.012
+   Digvijay B, 2022, INDIAN CHEM ENG, V64, P479, DOI 10.1080/00194506.2022.2114947
+   Trung DD, 2012, TALANTA, V88, P152, DOI 10.1016/j.talanta.2011.10.024
+   Dosi M, 2019, ACS APPL MATER INTER, V11, P6166, DOI 10.1021/acsami.8b22310
+   Duan XH, 2024, SENSOR ACTUAT B-CHEM, V402, DOI 10.1016/j.snb.2023.135136
+   Ehsani M, 2016, IEEE SENS J, V16, P6839, DOI 10.1109/JSEN.2016.2587779
+   Fedorenko G, 2017, NANOSCALE RES LETT, V12, DOI 10.1186/s11671-017-2102-0
+   Fu HW, 2022, OPT FIBER TECHNOL, V74, DOI 10.1016/j.yofte.2022.103126
+   Fu JC, 2013, ACS APPL MATER INTER, V5, P7410, DOI 10.1021/am4017347
+   Furst L, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21227456
+   Gagnon S, 2016, AGR FOREST METEOROL, V228, P29, DOI 10.1016/j.agrformet.2016.06.012
+   Galic Marija, 2020, Agriculturae Conspectus Scientificus, V85, P1
+   Gautam YK, 2021, ROY SOC OPEN SCI, V8, DOI 10.1098/rsos.201324
+   Habib M, 2015, MATER TODAY-PROC, V2, P5714, DOI 10.1016/j.matpr.2015.11.116
+   He ZJ, 2023, SCI TOTAL ENVIRON, V905, DOI 10.1016/j.scitotenv.2023.166917
+   Herrán J, 2008, SENSOR ACTUAT B-CHEM, V129, P386, DOI 10.1016/j.snb.2007.08.036
+   Herrán J, 2010, SENSOR ACTUAT B-CHEM, V149, P368, DOI 10.1016/j.snb.2010.06.050
+   Herrán J, 2007, SENSOR ACTUAT B-CHEM, V127, P370, DOI 10.1016/j.snb.2007.04.035
+   Hien HT, 2017, SENSOR ACTUAT B-CHEM, V249, P348, DOI 10.1016/j.snb.2017.04.115
+   Hong P, 2019, J MATER SCI-MATER EL, V30, P14325, DOI 10.1007/s10854-019-01802-2
+   Hooshmand S, 2023, SENSORS-BASEL, V23, DOI 10.3390/s23208648
+   Horastani ZK, 2015, MAT SCI SEMICON PROC, V35, P38, DOI 10.1016/j.mssp.2015.02.039
+   Hsu KC, 2020, MATER LETT, V261, DOI 10.1016/j.matlet.2019.127144
+   Iwata T, 2017, SENSORS-BASEL, V17, DOI 10.3390/s17092156
+   Joshi S, 2017, INORG CHEM FRONT, V4, P1848, DOI 10.1039/c7qi00474e
+   Joshi S, 2017, ACS APPL MATER INTER, V9, P27014, DOI 10.1021/acsami.7b07051
+   Kalyakin A, 2019, SENSOR ACTUAT B-CHEM, V297, DOI 10.1016/j.snb.2019.126750
+   Kalyakin AS, 2021, CHEM ENG SCI, V229, DOI 10.1016/j.ces.2020.116046
+   Kanazawa E, 2001, SENSOR ACTUAT B-CHEM, V77, P72, DOI 10.1016/S0925-4005(01)00675-X
+   Kanazawa E, 2001, SENSOR ACTUAT B-CHEM, V75, P121, DOI 10.1016/S0925-4005(01)00546-9
+   Kannan PK, 2014, CERAM INT, V40, P13115, DOI 10.1016/j.ceramint.2014.05.011
+   Karaduman I, 2015, PHYS SCRIPTA, V90, DOI 10.1088/0031-8949/90/5/055802
+   2015, Journal of Environmental Nanotechnology, V4, P01, DOI 10.13074/jent.2015.12.153163
+   Kim DH, 2000, SENSOR ACTUAT B-CHEM, V62, P61, DOI 10.1016/S0925-4005(99)00305-6
+   Kim DY, 2017, SENSOR ACTUAT B-CHEM, V248, P987, DOI 10.1016/j.snb.2017.02.160
+   Kim MY, 2012, CERAM INT, V38, pS657, DOI 10.1016/j.ceramint.2011.05.129
+   Kim MY, 2022, FRONT CHEM, V10, DOI 10.3389/fchem.2022.848320
+   Kooti M, 2019, SENSOR ACTUAT B-CHEM, V281, P96, DOI 10.1016/j.snb.2018.10.032
+   Kubersky P, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21030711
+   Kumar A, 2022, SENSOR ACTUAT A-PHYS, V339, DOI 10.1016/j.sna.2022.113498
+   Kumari K, 2018, IEEE SENS J, V18, P8230, DOI 10.1109/JSEN.2018.2865524
+   Lamb WF, 2021, ENVIRON RES LETT, V16, DOI 10.1088/1748-9326/abee4e
+   Lancok J, 2005, SURF COAT TECH, V200, P1057, DOI 10.1016/j.surfcoat.2005.02.131
+   Lee J, 2017, SENSOR ACTUAT B-CHEM, V248, P957, DOI 10.1016/j.snb.2017.02.040
+   Lee JH, 2020, SENSOR ACTUAT B-CHEM, V307, DOI 10.1016/j.snb.2019.127598
+   Li JY, 2020, REMOTE SENS-BASEL, V12, DOI 10.3390/rs12172771
+   Li J, 2024, SENSOR ACTUAT B-CHEM, V404, DOI 10.1016/j.snb.2023.135230
+   Li WJ, 2016, MATER LETT, V173, P199, DOI 10.1016/j.matlet.2016.03.035
+   Li XJ, 2020, SENSOR ACTUAT B-CHEM, V304, DOI 10.1016/j.snb.2019.127374
+   Liang JR, 2016, MATER LETT, V184, P92, DOI 10.1016/j.matlet.2016.08.030
+   Liang JR, 2016, MATER RES BULL, V84, P332, DOI 10.1016/j.materresbull.2016.08.024
+   Liang JR, 2016, J ALLOY COMPD, V671, P283, DOI 10.1016/j.jallcom.2016.02.003
+   Liao Shu-Han, 2023, 2023 IEEE 3rd International Conference on Electronic Communications, Internet of Things and Big Data (ICEIB), P68, DOI 10.1109/ICEIB57887.2023.10170177
+   Liu J, 2023, AGRICULTURE-BASEL, V13, DOI 10.3390/agriculture13040743
+   Liu X, 2012, SENSORS-BASEL, V12, P9635, DOI 10.3390/s120709635
+   Liu YL, 2017, IOP C SER EARTH ENV, V81, DOI 10.1088/1755-1315/81/1/012083
+   Love C, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21103423
+   Lu WB, 2018, SENSOR ACTUAT B-CHEM, V254, P393, DOI 10.1016/j.snb.2017.07.128
+   Majhi SM, 2021, NANO ENERGY, V79, DOI 10.1016/j.nanoen.2020.105369
+   Mardare D, 2016, CERAM INT, V42, P7353, DOI 10.1016/j.ceramint.2016.01.137
+   Marsal A, 2003, SENSOR ACTUAT B-CHEM, V95, P266, DOI 10.1016/S0925-4005(03)00443-X
+   Matheswaran P, 2013, SENSOR ACTUAT B-CHEM, V177, P8, DOI 10.1016/j.snb.2012.10.115
+   Milam-Guerrero J, 2022, ACS SENSORS, V7, P3598, DOI 10.1021/acssensors.2c01275
+   Montzka SA, 2011, NATURE, V476, P43, DOI 10.1038/nature10322
+   Morales-Rodríguez ME, 2018, IEEE ACCESS, V6, P20907, DOI 10.1109/ACCESS.2018.2824118
+   Mounasamy V, 2020, ANAL CHIM ACTA, V1106, P148, DOI 10.1016/j.aca.2020.01.060
+   Mukherjee K, 2010, TALANTA, V81, P1826, DOI 10.1016/j.talanta.2010.03.042
+   Mulmi S, 2020, J ELECTROCHEM SOC, V167, DOI 10.1149/1945-7111/ab67a9
+   Nagy Z, 2014, APPL ENERG, V131, P56, DOI 10.1016/j.apenergy.2014.06.024
+   Nasresfahani S, 2017, MATER RES BULL, V89, P161, DOI 10.1016/j.materresbull.2017.01.032
+   Hoa ND, 2015, J NANOMATER, V2015, DOI 10.1155/2015/972025
+   Vuong NM, 2014, SENSOR ACTUAT B-CHEM, V192, P327, DOI 10.1016/j.snb.2013.10.117
+   Hieu NV, 2013, J HAZARD MATER, V244, P209, DOI 10.1016/j.jhazmat.2012.11.023
+   Oleksenko LP, 2017, THEOR EXP CHEM+, V53, P259, DOI 10.1007/s11237-017-9523-9
+   Olivier JG, 2020, Report
+   Park SJ, 2017, POLYMERS-BASEL, V9, DOI 10.3390/polym9050155
+   Pascale R, 2017, J CHROMATOGR A, V1480, P62, DOI 10.1016/j.chroma.2016.11.024
+   Petersen SO, 2023, AGR ECOSYST ENVIRON, V358, DOI 10.1016/j.agee.2023.108718
+   Polleux J, 2006, ANGEW CHEM INT EDIT, V45, P261, DOI 10.1002/anie.200502823
+   Prasad AK, 2014, SENSOR ACTUAT B-CHEM, V191, P252, DOI 10.1016/j.snb.2013.09.102
+   Rahman MT, 2023, IEEE SENS J, V23, P18994, DOI 10.1109/JSEN.2023.3296504
+   Rajasekar P, 2022, SENSORS-BASEL, V22, DOI 10.3390/s22114141
+   Rajesh N, 2015, CERAM INT, V41, P14766, DOI 10.1016/j.ceramint.2015.07.208
+   Ramu AG, 2021, ENVIRON RES, V201, DOI 10.1016/j.envres.2021.111591
+   Rout CS, 2006, APPL PHYS A-MATER, V85, P241, DOI 10.1007/s00339-006-3707-9
+   Santhanam KSV, 2018, CHEMENGINEERING, V2, DOI 10.3390/chemengineering2030038
+   Schneider K, 2016, SENSOR ACTUAT B-CHEM, V236, P970, DOI 10.1016/j.snb.2016.04.059
+   Sekhar PK, 2016, SENSOR ACTUAT B-CHEM, V228, P162, DOI 10.1016/j.snb.2015.12.100
+   Seyedin SMV, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su142416897
+   Shaalan NM, 2016, MAT SCI SEMICON PROC, V46, P1, DOI 10.1016/j.mssp.2016.01.020
+   Shi JY, 2024, SENSOR ACTUAT A-PHYS, V367, DOI 10.1016/j.sna.2024.115052
+   Shim HB, 2006, J ELECTROCERAM, V17, P971, DOI 10.1007/s10832-006-6706-5
+   Silambarasan P, 2022, ENVIRON RES, V204, DOI 10.1016/j.envres.2021.111912
+   Struzik M, 2018, ADV MATER, V30, DOI 10.1002/adma.201804098
+   Tabassum R, 2020, SENSOR ACTUAT B-CHEM, V310, DOI 10.1016/j.snb.2020.127813
+   Tanvir NB, 2018, SENSOR ACTUAT B-CHEM, V257, P1027, DOI 10.1016/j.snb.2017.11.055
+   Turlybekuly A, 2023, SENSOR ACTUAT B-CHEM, V397, DOI 10.1016/j.snb.2023.134635
+   Wagner T, 2011, THIN SOLID FILMS, V520, P909, DOI 10.1016/j.tsf.2011.04.187
+   Wang XF, 2013, SENSOR ACTUAT B-CHEM, V188, P965, DOI 10.1016/j.snb.2013.07.100
+   Wang YM, 2020, POLYM INT, V69, P7, DOI 10.1002/pi.5907
+   Wang Z, 2014, ANALYST, V139, P5140, DOI 10.1039/c4an00839a
+   Wei P, 2018, SENSORS-BASEL, V18, DOI 10.3390/s18020059
+   Wetchakun K, 2011, SENSOR ACTUAT B-CHEM, V160, P580, DOI 10.1016/j.snb.2011.08.032
+   Wu QG, 2022, J CLEAN PROD, V370, DOI 10.1016/j.jclepro.2022.133515
+   Wu ZQ, 2013, IEEE SENS J, V13, P777, DOI 10.1109/JSEN.2012.2227597
+   Xiong Y, 2014, MATER RES BULL, V52, P56, DOI 10.1016/j.materresbull.2013.12.057
+   Xu ML, 2022, SENSORS-BASEL, V22, DOI 10.3390/s22030836
+   Xuan X, 2023, RESOUR CONSERV RECY, V197, DOI 10.1016/j.resconrec.2023.107100
+   Xue DP, 2019, SENSOR ACTUAT B-CHEM, V296, DOI 10.1016/j.snb.2019.126710
+   Yan Y, 2020, SCI TECHNOL ADV MAT, V21, P768, DOI 10.1080/14686996.2020.1820845
+   Yang B, 2020, MATER CHEM PHYS, V245, DOI 10.1016/j.matchemphys.2020.122679
+   Yang JC, 2015, SENSOR ACTUAT B-CHEM, V207, P477, DOI 10.1016/j.snb.2014.10.013
+   Yang LP, 2018, RSC ADV, V8, P24268, DOI 10.1039/c8ra03242d
+   Yang TH, 2021, APPL SPECTROSC REV, V56, P143, DOI 10.1080/05704928.2020.1760875
+   Yao LJ, 2020, J ALLOY COMPD, V826, DOI 10.1016/j.jallcom.2020.154063
+   Yin HY, 2016, 2016 IEEE HEALTHCARE INNOVATION POINT-OF-CARE TECHNOLOGIES CONFERENCE (HI-POCT), P85, DOI 10.1109/HIC.2016.7797703
+   Yuan Z, 2022, SENSOR ACTUAT B-CHEM, V363, DOI 10.1016/j.snb.2022.131790
+   Zaman M, 2021, Measuring emission of agricultural greenhouse gases and developing mitigation options using nuclear and related techniques
+   Zhang DZ, 2018, SENSOR ACTUAT B-CHEM, V258, P895, DOI 10.1016/j.snb.2017.11.168
+   Zhang J, 2021, PHYS CHEM CHEM PHYS, V23, P15420, DOI 10.1039/d1cp01890f
+   Zhang M, 2018, J ELECTROCHEM SOC, V165, pB167, DOI 10.1149/2.0111805jes
+   Zhang P, 2021, ANAL CHIM ACTA, V1172, DOI 10.1016/j.aca.2021.338575
+   Zhang SS, 2019, SENSOR ACTUAT B-CHEM, V288, P373, DOI 10.1016/j.snb.2019.03.024
+   Zhang W, 2017, MATER CHEM PHYS, V186, P228, DOI 10.1016/j.matchemphys.2016.10.048
+   Zhu QF, 2005, MATER CHEM PHYS, V91, P338, DOI 10.1016/j.matchemphys.2004.11.036
+   Zhu YM, 2013, SENSOR ACTUAT B-CHEM, V176, P284, DOI 10.1016/j.snb.2012.10.057
+NR 157
+TC 4
+Z9 4
+U1 13
+U2 26
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2095-8099
+EI 2096-0026
+J9 ENGINEERING-PRC
+JI Engineering
+PD JAN
+PY 2026
+VL 56
+BP 317
+EP 331
+DI 10.1016/j.eng.2024.11.008
+EA JAN 2026
+PG 15
+WC Engineering, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering
+GA DC9IF
+UT WOS:001680447000001
+OA gold
+DA 2026-11-19
+ER
+
+PT J
+AU Xu, YL
+   Ye, C
+   Xu, ZX
+   Chu, WH
+AF Xu, Yilin
+   Ye, Cheng
+   Xu, Zuxin
+   Chu, Wenhai
+TI A Systematic Review of Greenhouse Gas Emissions Derived From Combined
+   Sewer Overflows and Synergistic Control Strategies Toward Carbon
+   Neutrality
+SO ENGINEERING
+LA English
+DT Review
+DE Combined sewer overflow; Greenhouse gas emission; Data-driven models;
+   Urban water management; Integrated control strategy
+ID URBAN DRAINAGE SYSTEMS; REAL-TIME CONTROL; METHANE PRODUCTION; POLLUTANT
+   LOADS; SULFIDE; MODEL; FRAMEWORK; SEWAGE; RUNOFF
+AB Climate change is accelerating globally, raising significant concerns regarding the environmental risks associated with combined sewer overflows (CSOs). These rainfall events lead to the excessive discharge of multiple pollutants into natural waters. However, greenhouse gas (GHG) emissions from CSOs, which are crucial for carbon neutrality in urban water systems, remain fragmented. Using the life-cycle assessment method expansion approach, this study breaks down the formation and discharge processes of CSOs and uncovers the underlying mechanisms driving GHG emissions during each period. Given the complexity and uncertainty in the spatial distribution of GHG emissions from CSOs, the development of standard monitoring and estimation methods is vital. This study identifies the factors influencing GHG emissions within the urban drainage system (UDS) and defines the interactive GHG emission boundaries and accounting framework related to CSOs. This framework is expanded to consider the hybrid nature of urban engineering and hydraulic interactions during the CSO events. Advanced modeling technologies have emerged as essential tools for predicting and managing GHG emissions from CSOs. This review promotes comprehensive data-driven methods for predicting GHG emissions from CSOs, fully considering the inherent heterogeneity of CSOs and the impact of multi-source contaminants discharged into aquatic environments. It emphasizes refining emission boundary definitions, novel accounting practices adapting data-driven methods, and comprehensive management strategies in line with the move toward carbon neutrality in the UDS. It advocates the adoption of solutions including advanced technologies and artificial intelligent methods to mitigate CSO-related GHG emissions, stressing the significance of integrating low-carbon solutions and a comprehensive data-driven management framework in future research directions. (c) 2025 THE AUTHORS. Published by Elsevier LTD on behalf of Chinese Academy of Engineering and Higher Education Press Limited Company. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Xu, Yilin; Ye, Cheng; Xu, Zuxin; Chu, Wenhai] Tongji Univ, Coll Environm Sci & Engn, State Key Lab Water Pollut Control & Green Resourc, Shanghai 200092, Peoples R China.
+   [Xu, Yilin; Ye, Cheng; Xu, Zuxin; Chu, Wenhai] Tongji Univ, Minist Educ, Key Lab Yangtze River Water Environm, Shanghai 200092, Peoples R China.
+   [Xu, Yilin; Ye, Cheng; Xu, Zuxin; Chu, Wenhai] Shanghai Inst Pollut Control & Ecol Secur, Shanghai 200092, Peoples R China.
+C3 Tongji University; Tongji University; Shanghai Institute of Pollution
+   Control & Ecological Security
+RP Chu, WH (corresponding author), Tongji Univ, Coll Environm Sci & Engn, State Key Lab Water Pollut Control & Green Resourc, Shanghai 200092, Peoples R China.; Chu, WH (corresponding author), Tongji Univ, Minist Educ, Key Lab Yangtze River Water Environm, Shanghai 200092, Peoples R China.; Chu, WH (corresponding author), Shanghai Inst Pollut Control & Ecol Secur, Shanghai 200092, Peoples R China.
+EM 1world1water@tongji.edu.cn
+FU National Natural Science Foun-dation of China [52325001, 52170009,
+   52400114]; National Key Research and Development Program of China
+   [2021YFC3200700, 2021YFC3200702]; Program of Shanghai Academic Research
+   Leader, China [21XD1424000]; Fundamental Research Funds for the Central
+   Universities
+FX This work was supported by the National Natural Science Foun-dation of
+   China (52325001, 52170009, and 52400114) , the National Key Research and
+   Development Program of China (2021YFC3200700 and 2021YFC3200702) , the
+   Program of Shanghai Academic Research Leader, China (21XD1424000) , and
+   the Fundamental Research Funds for the Central Universities.
+CR Aghdam E, 2023, J CLEAN PROD, V413, DOI 10.1016/j.jclepro.2023.137498
+   Ahiablame LM, 2012, WATER AIR SOIL POLL, V223, P4253, DOI 10.1007/s11270-012-1189-2
+   Balla KM, 2022, WATER RES, V221, DOI 10.1016/j.watres.2022.118782
+   Bertels D, 2023, WATER RES, V244, DOI 10.1016/j.watres.2023.120498
+   Bhawan S, 2014, Report
+   Bizer M, 2022, WATER SCI TECHNOL, V86, P2848, DOI 10.2166/wst.2022.362
+   Botturi A, 2021, CRIT REV ENV SCI TEC, V51, P1585, DOI 10.1080/10643389.2020.1757957
+   Bouckaert S, 2021, Report
+   Brzezinska A, 2018, WATER SCI TECHNOL, V77, P1819, DOI 10.2166/wst.2018.050
+   Casal-Campos A, 2018, ENVIRON SCI TECHNOL, V52, P9008, DOI 10.1021/acs.est.8b01193
+   Chaosakul T, 2014, J ENVIRON SCI HEAL A, V49, P1316, DOI 10.1080/10934529.2014.910071
+   Chen JJ, 2024, WATER RES, V256, DOI 10.1016/j.watres.2024.121576
+   Chen S, 2024, J WATER PROCESS ENG, V64, DOI 10.1016/j.jwpe.2024.105665
+   De Sousa MRC, 2012, J IND ECOL, V16, P901, DOI 10.1111/j.1530-9290.2012.00534.x
+   Dirckx G, 2022, WATER-SUI, V14, DOI 10.3390/w14101635
+   Dirckx G, 2019, J HYDROL, V571, P437, DOI 10.1016/j.jhydrol.2019.01.065
+   Drake J, 2014, J ENVIRON MANAGE, V139, P69, DOI 10.1016/j.jenvman.2013.11.056
+   Drake TW, 2018, LIMNOL OCEANOGR LETT, V3, P132, DOI 10.1002/lol2.10055
+   Environment Agency, 2024, Environment Agency publishes storm overflow spill data for 2023
+   Environment Agency, Storm overflow-spill frequency portal: event duration monitoring (EDM)
+   Environmental Protection Agency (EPA), 2004, Report
+   Fryd O, 2012, WATER POLICY, V14, P865, DOI 10.2166/wp.2012.025
+   Fu GT, 2022, WATER RES, V223, DOI 10.1016/j.watres.2022.118973
+   Gao X, 2020, WATER RES, V174, DOI 10.1016/j.watres.2020.115624
+   García L, 2015, ADV WATER RESOUR, V85, P120, DOI 10.1016/j.advwatres.2015.08.007
+   Guerin F, 2007, J MARINE SYST, V66, P161, DOI 10.1016/j.jmarsys.2006.03.019
+   Guisasola A, 2008, WATER RES, V42, P1421, DOI 10.1016/j.watres.2007.10.014
+   Gutierrez O, 2014, WATER RES, V48, P569, DOI 10.1016/j.watres.2013.10.021
+   Hamidi A, 2018, STOCH ENV RES RISK A, V32, P2293, DOI 10.1007/s00477-018-1563-8
+   Hammond P, 2021, NPJ CLEAN WATER, V4, DOI 10.1038/s41545-021-00108-3
+   Heijungs R, 2021, FRONT SUSTAIN, V2, DOI 10.3389/frsus.2021.692055
+   Hino M, 2018, NAT SUSTAIN, V1, P583, DOI 10.1038/s41893-018-0142-9
+   Höhne N, 2017, CLIM POLICY, V17, P16, DOI 10.1080/14693062.2016.1218320
+   Nguyen HH, 2021, J HYDROL, V596, DOI 10.1016/j.jhydrol.2021.126130
+   Hu DaLong Hu DaLong, 2014, Environmental Science & Technology (China), V37, P108
+   Hu MP, 2021, ENVIRON SCI TECHNOL, V55, P13356, DOI 10.1021/acs.est.1c01301
+   Hua P, 2020, J CLEAN PROD, V242, DOI 10.1016/j.jclepro.2019.118515
+   Hui CZ, 2021, ENVIRON SCI TECHNOL, V55, P4616, DOI 10.1021/acs.est.0c04018
+   Intergovernmental Panel on Climate Change (IPCC), 2006, Report
+   Jean ME, 2022, WATER RES, V221, DOI 10.1016/j.watres.2022.118753
+   Jean ME, 2021, WATER RESOUR RES, V57, DOI 10.1029/2021WR030282
+   Jiang GM, 2013, WATER RES, V47, P1783, DOI 10.1016/j.watres.2012.12.036
+   Joshi P, 2021, WATER RES, V191, DOI 10.1016/j.watres.2020.116780
+   Keupers I, 2015, P 10 INT C URB DRAIN
+   Lapointe M, 2022, NAT SUSTAIN, V5, P366, DOI 10.1038/s41893-022-00853-4
+   Liao ZL, 2015, WATER SCI TECHNOL, V71, P1136, DOI 10.2166/wst.2015.076
+   Liao ZL, 2022, WATER RESOUR MANAG, V36, P4469, DOI 10.1007/s11269-022-03221-1
+   Liu JH, 2020, APPL ENERG, V278, DOI 10.1016/j.apenergy.2020.115686
+   Liu T, 2018, WATER-SUI, V10, DOI 10.3390/w10121774
+   Liu YW, 2015, SCI TOTAL ENVIRON, V524, P40, DOI 10.1016/j.scitotenv.2015.04.029
+   Liu YW, 2015, WATER RES, V70, P350, DOI 10.1016/j.watres.2014.12.019
+   Lowe SA, 2016, J WATER MANAG MODELL, V25, DOI 10.14796/JWMM.C395
+   Lucas WC, 2015, J HYDROL, V520, P473, DOI 10.1016/j.jhydrol.2014.10.029
+   Lund NSV, 2020, WATER RESOUR RES, V56, DOI 10.1029/2019WR026272
+   Lund NSV, 2019, NAT SUSTAIN, V2, P1003, DOI 10.1038/s41893-019-0392-1
+   Lund NSV, 2018, CRIT REV ENV SCI TEC, V48, P279, DOI 10.1080/10643389.2018.1455484
+   Lv JQ, 2024, BIORESOURCE TECHNOL, V393, DOI 10.1016/j.biortech.2023.130008
+   Ly DK, 2018, WATER SCI TECHNOL, V78, P699, DOI 10.2166/wst.2018.346
+   Ma SH, 2024, J CLEAN PROD, V434, DOI 10.1016/j.jclepro.2023.139923
+   Mannina G, 2018, J HYDROL, V559, P307, DOI 10.1016/j.jhydrol.2018.02.058
+   Maruéjouls T, 2018, URBAN WATER J, V15, P741, DOI 10.1080/1573062X.2018.1540710
+   Marzadri A, 2021, SCI TOTAL ENVIRON, V776, DOI 10.1016/j.scitotenv.2021.145148
+   Masson-Delmotte V, 2021, Report
+   Mohanakrishnan J, 2009, WATER ENVIRON RES, V81, P800, DOI 10.2175/106143008X390771
+   Morales VM, 2017, URBAN WATER J, V14, P97, DOI 10.1080/1573062X.2015.1057183
+   Mullapudi A, 2020, ADV WATER RESOUR, V140, DOI 10.1016/j.advwatres.2020.103600
+   New York City's Water-Energy Nexus, 2017, P INT C SUST INFR
+   Owolabi TA, 2022, J ENVIRON MANAGE, V301, DOI 10.1016/j.jenvman.2021.113810
+   Peng YJ, 2024, J CLEAN PROD, V434, DOI 10.1016/j.jclepro.2023.139806
+   Perry WB, 2024, ENVIRON POLLUT, V343, DOI 10.1016/j.envpol.2023.123225
+   Peters GP, 2010, CURR OPIN ENV SUST, V2, P245, DOI 10.1016/j.cosust.2010.05.004
+   Petrie B, 2021, ENVIRON SCI POLLUT R, V28, P32095, DOI 10.1007/s11356-021-14103-1
+   Quaranta E, 2022, J HYDROL-REG STUD, V41, DOI 10.1016/j.ejrh.2022.101080
+   Riechel M, 2020, J ENVIRON MANAGE, V274, DOI 10.1016/j.jenvman.2020.111207
+   Rodríguez-Sinobas L, 2018, J CLEAN PROD, V172, P402, DOI 10.1016/j.jclepro.2017.10.070
+   Rossman Lewis., 2010, Storm Water Management Model User's Manual
+   Saliba SM, 2020, WATER-SUI, V12, DOI 10.3390/w12113222
+   Schroeder K, 2011, WATER SCI TECHNOL, V63, P325, DOI 10.2166/wst.2011.058
+   Scottish Environment Protection Agency (SEPA), Improving urban waters
+   Semenza JC, 2020, NAT IMMUNOL, V21, P484, DOI 10.1038/s41590-020-0631-7
+   Shahid MK, 2023, J WATER PROCESS ENG, V56, DOI 10.1016/j.jwpe.2023.104476
+   Sharma KR, 2008, WATER RES, V42, P2527, DOI 10.1016/j.watres.2008.02.013
+   Singh P, 2018, RESOUR CONSERV RECY, V128, P499, DOI 10.1016/j.resconrec.2016.07.014
+   Song CH, 2023, ENVIRON SCI TECHNOL, V57, P2248, DOI 10.1021/acs.est.2c04388
+   Su Q, 2023, ENVIRON SCI TECHNOL, V57, P2093, DOI 10.1021/acs.est.2c08583
+   Su X, 2020, ENVIRON SCI POLLUT R, V27, P14288, DOI 10.1007/s11356-019-06513-z
+   Sudarjanto G, 2013, SCI TOTAL ENVIRON, V443, P429, DOI 10.1016/j.scitotenv.2012.10.083
+   Sun HH, 2023, WATER RES, V247, DOI 10.1016/j.watres.2023.120779
+   Sun J, 2018, WATER RES, V129, P58, DOI 10.1016/j.watres.2017.11.007
+   Szelag B, 2021, J HYDROL, V598, DOI 10.1016/j.jhydrol.2021.126275
+   The Environmental Protection Agency (EPA), 2002, Report
+   Thorndahl S, 2013, J HYDROINFORM, V15, P897, DOI 10.2166/hydro.2013.161
+   Tian WC, 2024, WATER RES, V249, DOI 10.1016/j.watres.2023.120912
+   Tian WC, 2022, WATER RESOUR RES, V58, DOI 10.1029/2021WR030939
+   Upadhyay P, 2023, ECOL INDIC, V154, DOI 10.1016/j.ecolind.2023.110649
+   Vaes G, 2009, WATER SCI TECHNOL, V60, P1919, DOI 10.2166/wst.2009.638
+   van der Werf JA, 2022, WATER SCI TECHNOL, V85, P1295, DOI 10.2166/wst.2022.038
+   Vezzaro L, 2022, URBAN WATER J, V19, P15, DOI 10.1080/1573062X.2021.1948078
+   Wang R, 2020, ENVIRON POLLUT, V264, DOI 10.1016/j.envpol.2020.114770
+   Wang T, 2024, CRIT REV ENV SCI TEC, V54, P1050, DOI 10.1080/10643389.2023.2286956
+   Wang XueSong Wang XueSong, 2013, Environmental Science & Technology (China), V36, P196
+   Wen JQ, 2024, ENVIRON INT, V184, DOI 10.1016/j.envint.2024.108465
+   Whelan MJ, 2022, SCI TOTAL ENVIRON, V843, DOI 10.1016/j.scitotenv.2022.157014
+   Willis J, 2018, P WATER ENV FEDERATI
+   Willis J, 2017, GHG methodologies for sewer CH4, methanol-use CO2, and biogascombustion CH4 and their significance for centralized wastewater treatment
+   Xiao QT, 2017, J GEOPHYS RES-BIOGEO, V122, P1597, DOI 10.1002/2017JG003805
+   Xu JW, 2018, AMB EXPRESS, V8, DOI 10.1186/s13568-018-0559-6
+   Xu WD, 2021, URBAN WATER J, V18, P101, DOI 10.1080/1573062X.2020.1857797
+   Xu WH, 2024, NAT SUSTAIN, V7, DOI 10.1038/s41893-024-01358-y
+   Xu ZX, 2019, NAT SUSTAIN, V2, P158, DOI 10.1038/s41893-019-0249-7
+   Yan SF, 2024, WATER-SUI, V16, DOI 10.3390/w16223159
+   Yin Z., 2022, WORLD ENV WATER RESO, P194
+   Zhai P, 2018, Report
+   Zhang RH, 2023, SCI TOTAL ENVIRON, V890, DOI 10.1016/j.scitotenv.2023.164248
+   Zhang WS, 2021, WATER RES, V189, DOI 10.1016/j.watres.2020.116624
+   Zhang WQ, 2014, APPL ENERG, V128, P175, DOI 10.1016/j.apenergy.2014.04.071
+   Zhang XZ, 2024, J WATER PROCESS ENG, V59, DOI 10.1016/j.jwpe.2024.105026
+   Zhang YT, 2023, CHEM ENG J, V467, DOI 10.1016/j.cej.2023.143483
+   Zhang ZY, 2023, WATER RES, V229, DOI 10.1016/j.watres.2022.119498
+   Zhao GH, 2023, J HYDROL, V625, DOI 10.1016/j.jhydrol.2023.130166
+   Zhou YL, 2019, ENVIRON SCI TECHNOL, V53, P11960, DOI 10.1021/acs.est.9b01645
+   Zhu HT, 2024, J CLEAN PROD, V437, DOI 10.1016/j.jclepro.2024.140722
+NR 122
+TC 4
+Z9 4
+U1 10
+U2 41
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2095-8099
+EI 2096-0026
+J9 ENGINEERING-PRC
+JI Engineering
+PD JUL
+PY 2025
+VL 50
+BP 40
+EP 51
+DI 10.1016/j.eng.2025.03.027
+EA JUL 2025
+PG 12
+WC Engineering, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering
+GA 8BI7R
+UT WOS:001584609300007
+OA Green Submitted, gold
+DA 2026-11-19
+ER
+
+PT J
+AU Milagre, JC
+   Mendes, LJ
+   Pereira, RS
+   Tabaldi, LA
+AF Milagre, Jocimar Caiafa
+   Mendes, Lucas Jose
+   Pereira, Rudiney Soares
+   Tabaldi, Luciane Almeri
+TI A review of greenhouse gas emissions and their removal by green areas in
+   Brazilian education institutions
+SO ENGENHARIA SANITARIA E AMBIENTAL
+LA English
+DT Review
+DE carbon footprint; urban green spaces; universities; urban forests;
+   carbon compensation
+ID UNIVERSITY
+AB Higher education institutions (HEIs) play a crucial role in society by acting drivers of sustainability in their education, research, and outreach activities. While promoting sustainable practices, their activities also generate environmental impacts, including greenhouse gas (GHG) emissions. An exploratory literature review was conducted to evaluate inventories of GHG emissions and removals at Brazilian HEIs. Data from 12 HEIs that reported emissions using the GHG Protocol methodology between 2010 and 2024 were analyzed. The results showed that the number of HEIs Brazil that quantified their GHG emissions and removals is very limited. A considerable variation in the scopes and total volumes of emissions was observed, with scope 3 being the main emissions group for many HEIs, primarily due to emissions from commuting to campus. The capacity HEIs to compensate for their emissions in green areas was limited and showed significant variation. The management of GHG emissions by HEIs can be improved by increasing the inventoried sources, standardizing methodologies, and developing specific reduction strategies for each scope. The adoption of these practices by HEIs may serve as a model for other institutions, amplifying the impact of GHG emission reduction actions across the country.
+C1 [Milagre, Jocimar Caiafa; Mendes, Lucas Jose] Univ Fed Santa Maria, Forest Sci Dept, Santa Maria, RS, Brazil.
+   [Pereira, Rudiney Soares] Univ Fed Santa Maria, Rural Engn Dept, Santa Maria, RS, Brazil.
+   [Tabaldi, Luciane Almeri] Univ Fed Santa Maria, Biol Dept, Santa Maria, RS, Brazil.
+C3 Universidade Federal de Santa Maria (UFSM); Universidade Federal de
+   Santa Maria (UFSM); Universidade Federal de Santa Maria (UFSM)
+RP Milagre, JC (corresponding author), Univ Fed Santa Maria, Forest Sci Dept, Santa Maria, RS, Brazil.
+EM jocimarcaiafa@gmail.com
+RI ; Mendes, Lucas José/PII-8178-2026; Mendes, Lucas José/PII-8178-2026;
+   TABALDI, LUCIANE ALMERI/M-7309-2018; Milagre, Jocimar/AAZ-8724-2021
+OI Pereira, Rudiney/0000-0002-9846-4879; Mendes, Lucas
+   José/0000-0002-0446-2259; TABALDI, LUCIANE ALMERI/0000-0002-3644-2543;
+   Milagre, Jocimar/0000-0002-2555-4806
+CR Akbar YK, 2024, COGENT BUS MANAG, V11, DOI 10.1080/23311975.2024.2375404
+   Almas AD, 2016, URBAN FOR URBAN GREE, V17, P54, DOI 10.1016/j.ufug.2016.01.015
+   ALT Ana Nogueira, 2024, Inventario de GEE e medidas compensatorias: um estudo propositivo para a Escola de Engenharia da Universidade Federal Fluminense, em Niteroi, RJ. Trabalho de Conclusao de Curso (Bacharelado em Engenharia de Recursos Hidricos e do Meio Ambiente)
+   ALVES Eliane Boaventura Bernardes Moura, Carbon Management, V11
+   [Anonymous], 2002, METODOLOGIA ESTIMAR
+   [Anonymous], 2023, CLIM CHANG 2023 SYNT, P42, DOI [10.59327/IPCC/AR6-9789291691647, DOI 10.59327/IPCC/AR6-9789291691647]
+   Bailey G, 2016, SUSTAINABILITY-BASEL, V8, DOI 10.3390/su8010080
+   Cano N, 2023, ENVIRON SCI POLLUT R, V30, P3980, DOI 10.1007/s11356-022-22119-4
+   Clabeaux R, 2020, J CLEAN PROD, V273, DOI 10.1016/j.jclepro.2020.122600
+   CRUZ Flavia Alves da, 2013, Inventario de emissoes de gases de efeito estufa da Universidade Tecnologica Federal do Parana-campus Curitiba-sede Central e Ecoville. Trabalho de Conclusao de Curso (Bacharelado em Engenharia Ambiental)
+   CRUZ Ulysses de Brito, 2020, Inventario de emissao de gases de efeito estufa estrategias de mitigacao em instituicoes de ensino superior: o caso da Universidade Federal de Sergipe
+   da Silva LA, 2023, SUSTAINABILITY-BASEL, V15, DOI 10.3390/su15054043
+   de Carvalho JPAF, 2017, ENG SANIT AMBIENT, V22, P591, DOI 10.1590/S1413-41522017155865
+   Diamond SF, 2026, REV WORLD ECON, V162, P31, DOI 10.1007/s10290-024-00535-7
+   FUNDACAO GETULIO VARGAS, Programa Brasileiro GHG Protocol
+   Ge JJ, 2023, BUILD ENVIRON, V232, DOI 10.1016/j.buildenv.2023.110054
+   Gómez N, 2016, J CLEAN PROD, V138, P119, DOI 10.1016/j.jclepro.2016.06.009
+   GONCALVES P.B., 2016, ENEEAMB 14 FORUM LAT
+   gov br, 2022, Resultados do inventario nacional de emissoes de gases de efeito estufa por unidade federativa
+   gov br, 2024, BRAZIL'S NDC National determination to contribute and transform
+   Helmers E, 2021, ENVIRON SCI EUR, V33, DOI 10.1186/s12302-021-00454-6
+   inep, 2024, Resumo tecnico do Censo da Educacao Superior 2022
+   Jung J, 2016, CARBON MANAG, V7, P55, DOI 10.1080/17583004.2016.1166426
+   Klein-Banai C, 2013, J CLEAN PROD, V48, P29, DOI 10.1016/j.jclepro.2011.06.004
+   MARTINS Fernanda Raquel Rodrigues, 2015, Balanco de gases de efeito estufa da Universidade Federal Rural do Rio de Janeiro, no campus Seropedica. Trabalho de Conclusao de Curso (Bacharelado em Engenharia Florestal)
+   Milagre JC, 2024, REV GEST AMBIENT SUS, V13, P1, DOI 10.5585/2024.24448
+   Milagre JC, 2023, SCI FOR, V51, DOI 10.18671/scifor.v51.09
+   OLIVEIRA Klisman, 2023, Scientia Forestalis, V51, P3863
+   Paredes-Canencio KN, 2024, ENVIRON DEV SUSTAIN, V26, P30239, DOI 10.1007/s10668-024-04596-4
+   PASSARELO Bruno, 2021, Inventario corporativo de emissoes e remocoes antropicas de gases de efeito estufa, UNICAMP Universidade Estadual de Campinas-ano 2019 e 2020
+   Pinheiro RT, 2023, CIENC FLOREST, V33
+   PREUSS Maicon Junior, 2017, Inventario de gases de efeito estufa e emissoes evitadas com o gerenciamento de residuos e cobertura vegetal na Universidade do Vale do Rio dos Sinos
+   Ridhosari B, 2020, J CLEAN PROD, V246, DOI 10.1016/j.jclepro.2019.119172
+   Rocha TD, 2023, ENVIRON DEV, V46, DOI 10.1016/j.envdev.2023.100860
+   Roos N, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12020655
+   SANTOS Diego Robson Rocha dos, 2010, Revista Geografica Acad@mica, V4, P29
+   Tavares FSB, 2024, REV GEST AMBIENT SUS, V13, DOI 10.5585/2024.23959
+   UNIVERSIDADE FEDERAL DE SANTA CATARINA (UFSC), Inventario de emissoes de gases de efeito estufa-ano 2019
+   Valls-Val K, 2021, CLEAN TECHNOL ENVIR, V23, P2523, DOI 10.1007/s10098-021-02180-2
+   Vetroni Barros Murillo, 2018, Environmental Quality Management, V28, P139, DOI [10.1002/tqem.21578, 10.1002/tqem.21578]
+   Xiang CY, 2024, CARBON MANAG, V15, DOI 10.1080/17583004.2024.2349173
+NR 41
+TC 1
+Z9 1
+U1 3
+U2 10
+PU ASSOC BRASILEIRA ENGENHARIA SANITARIA AMBIENTAL
+PI RIO DE JANEIRO
+PA AV BEIRA MAR, 216-13 ANDAR-CASTELO, RIO DE JANEIRO, RJ 20021-060, BRAZIL
+SN 1413-4152
+EI 1809-4457
+J9 ENG SANIT AMBIENT
+JI Eng. Sanit. Ambient.
+PY 2025
+VL 30
+AR e20240105
+DI 10.1590/S1413-415220240105
+PG 9
+WC Water Resources
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Water Resources
+GA 3UW4S
+UT WOS:001509569400001
+OA gold
+DA 2026-11-19
+ER
+
+PT J
+AU Zhang, TK
+   Tang, Y
+   Li, H
+   Hu, W
+   Cheng, JZ
+   Lee, XQ
+AF Zhang, Tongkun
+   Tang, Yuan
+   Li, Huan
+   Hu, Wei
+   Cheng, Jianzhong
+   Lee, Xinqing
+TI A bibliometric review of biochar for soil carbon sequestration and
+   mitigation from 2001 to 2020
+SO ECOTOXICOLOGY AND ENVIRONMENTAL SAFETY
+LA English
+DT Review
+DE Biochar; Carbon sequestration; Greenhouse gas; Bibliometric analysis;
+   VOS viewer
+ID GREENHOUSE-GAS EMISSIONS; ORGANIC-CARBON; INORGANIC CARBON;
+   PHYSICOCHEMICAL PROPERTIES; PARTICLE-SIZE; N2O EMISSIONS; MAIZE YIELD;
+   H-INDEX; AMENDMENT; MANAGEMENT
+AB To mitigate global warming and the greenhouse effect, biochar (BC) has been regarded as an important way of carbon sink. Therefore, this research explored the development trend of BC for soil carbon sequestration and mitigation from 2001 to 2020 based on bibliometric analysis. The results show that Yong Sik Ok and Johannes Lehmann are the top 2 high-impact authors. China, America, and Germany are the most widely collaborated countries, but China's research impact is lower than that of America. The Chinese Academy of Sciences has far more publications than any other institution, but Cornell University and Kangwon National University lead the way in terms of impact. Research hotspots can be divided into five clusters: (1) pyrolysis, nutrient, and microbial communities; (2) the immobilization of heavy metals; (3) crop yield and soil properties; (4) greenhouse gas, meta-analysis, and field experiment; (5) carbon fraction and sequestration. Reviews account for 60 % of the top 10 most highly cited papers, and eight of the top 10 focus on the early research period, setting the stage for the development of the BC field. Science of the Total Environment has the highest number of publications and total citations, and literature published in Soil Biology and Biochemistry is to some extent more likely to be cited. In the future, we need to carry out research in the following aspects: (1) Interaction mechanisms between BC, soil, and soil microbial communities. (2) Designing low-cost, high-yield, and high-effect optimization methods to improve the characteristics of BC. (3) Effect of BC on the environment and human health in long-term locali-zation experiments. (4) Carbon sinks of BC need to be further evaluated on a global scale.
+C1 [Zhang, Tongkun; Li, Huan; Cheng, Jianzhong; Lee, Xinqing] Chinese Acad Sci, Inst Geochem, State Key Lab Environm Geochem, Guiyang 550081, Guizhou, Peoples R China.
+   [Zhang, Tongkun; Li, Huan] Univ Chinese Acad Sci, Beijing 100049, Peoples R China.
+   [Tang, Yuan; Hu, Wei] Guizhou Med Univ, Sch Publ Hlth, key Lab Environm Pollut Monitoring & Dis Control, Minist Educ, Guiyang 550025, Guizhou, Peoples R China.
+C3 Chinese Academy of Sciences; Institute of Geochemistry, CAS; Chinese
+   Academy of Sciences; University of Chinese Academy of Sciences, CAS;
+   Guizhou Medical University
+RP Cheng, JZ; Lee, XQ (corresponding author), Chinese Acad Sci, Inst Geochem, State Key Lab Environm Geochem, Guiyang 550081, Guizhou, Peoples R China.
+EM chengjianzhong@vip.gyig.ac.cn; xinqinglee@hotmail.com
+OI Wu, ZhiHui/0009-0002-3935-7990; , Cheng/0000-0002-2015-132X; Zhang,
+   Tongkun/0000-0002-6792-2929
+FU National Natural Science Foundation of China [ZK [2022] 047]; Science
+   and Technology Project of the Guizhou Com-pany of the China Tobacco
+   Corporation [42263013]; Key Research and Development Program of the
+   China Tobacco Corporation [2020XM08]; Opening Fund of the State Key
+   Laboratory of Environmental Geochemistry [110202102038]; "Light of West
+   China" Program of Chinese Academy of Sciences [SKLEG2023212]
+FX This study was funded by the Strategic Priority Research Program of the
+   Chinese Academy of Sciences (Grant no. XDB40020201) , the Science and
+   Technology Program of Guizhou Province (Grant nos. [2021] 187, and ZK
+   [2022] 047) , the National Natural Science Foundation of China
+   (42263013) , the Science and Technology Project of the Guizhou Company
+   of the China Tobacco Corporation (Grant no. 2020XM08) , the Key Research
+   and Development Program of the China Tobacco Corporation (Grant no.
+   110202102038) , and the Opening Fund of the State Key Laboratory of
+   Environmental Geochemistry (SKLEG2023212) . Jianz-hong Cheng was
+   supported by the "Light of West China" Program of Chinese Academy of
+   Sciences.r and ZK [2022] 047) , the National Natural Science Foundation
+   of China (42263013) , the Science and Technology Project of the Guizhou
+   Com-pany of the China Tobacco Corporation (Grant no. 2020XM08) , the Key
+   Research and Development Program of the China Tobacco Corporation (Grant
+   no. 110202102038) , and the Opening Fund of the State Key Laboratory of
+   Environmental Geochemistry (SKLEG2023212) . Jianz-hong Cheng was
+   supported by the "Light of West China" Program of Chinese Academy of
+   Sciences.
+CR Abbas Q, 2018, J ANAL APPL PYROL, V134, P281, DOI 10.1016/j.jaap.2018.06.018
+   Agegnehu G, 2016, SCI TOTAL ENVIRON, V543, P295, DOI 10.1016/j.scitotenv.2015.11.054
+   Ahmad M, 2014, CHEMOSPHERE, V99, P19, DOI 10.1016/j.chemosphere.2013.10.071
+   Albort-Morant G, 2017, SUSTAINABILITY-BASEL, V9, DOI 10.3390/su9061011
+   Aller DM, 2018, FIELD CROP RES, V227, P30, DOI 10.1016/j.fcr.2018.07.012
+   Ameloot N, 2013, SOIL BIOL BIOCHEM, V57, P401, DOI 10.1016/j.soilbio.2012.10.025
+   Archambault É, 2009, J AM SOC INF SCI TEC, V60, P1320, DOI 10.1002/asi.21062
+   Arfaoui A, 2019, ARAB J GEOSCI, V12, DOI 10.1007/s12517-018-4166-2
+   Aria M, 2017, J INFORMETR, V11, P959, DOI 10.1016/j.joi.2017.08.007
+   Atkinson CJ, 2010, PLANT SOIL, V337, P1, DOI 10.1007/s11104-010-0464-5
+   Aznar-Sánchez JA, 2018, FORESTS, V9, DOI 10.3390/f9080453
+   Aznar-Sánchez JA, 2018, MINERALS-BASEL, V8, DOI 10.3390/min8070284
+   Bai NL, 2019, PEERJ, V6, DOI 10.7717/peerj.6171
+   Bar-Ilan J, 2008, SCIENTOMETRICS, V74, P257, DOI 10.1007/s11192-008-0216-y
+   Beesley L, 2010, ENVIRON POLLUT, V158, P2282, DOI 10.1016/j.envpol.2010.02.003
+   Bell MJ, 2011, SCI TOTAL ENVIRON, V409, P1704, DOI 10.1016/j.scitotenv.2011.01.031
+   Bezak N, 2021, ENVIRON RES, V197, DOI 10.1016/j.envres.2021.111087
+   Biederman LA, 2013, GCB BIOENERGY, V5, P202, DOI 10.1111/gcbb.12037
+   Börner K, 2003, ANNU REV INFORM SCI, V37, P179, DOI 10.1002/aris.1440370106
+   Cahlik T, 2000, SCIENTOMETRICS, V49, P373, DOI 10.1023/A:1010581421990
+   Cayuela ML, 2014, AGR ECOSYST ENVIRON, V191, P5, DOI 10.1016/j.agee.2013.10.009
+   Chan KY, 2007, AUST J SOIL RES, V45, P629, DOI 10.1071/SR07109
+   Chiaramonti D, 2019, BIOMASS BIOENERG, V126, P199, DOI 10.1016/j.biombioe.2019.04.021
+   Chmura GL, 2003, GLOBAL BIOGEOCHEM CY, V17, DOI 10.1029/2002GB001917
+   Chuang KY, 2007, SCIENTOMETRICS, V72, P201, DOI [10.1007/s11192-007-1721-0, 10.1007/s11192-007-1693-0]
+   Cobo MJ, 2011, J INFORMETR, V5, P146, DOI 10.1016/j.joi.2010.10.002
+   Costas R, 2007, J INFORMETR, V1, P193, DOI 10.1016/j.joi.2007.02.001
+   Dong XL, 2019, SOIL TILL RES, V186, P36, DOI 10.1016/j.still.2018.09.013
+   Eykelbosh AJ, 2015, J ENVIRON MANAGE, V149, P9, DOI 10.1016/j.jenvman.2014.09.033
+   Farkas É, 2020, SCI TOTAL ENVIRON, V731, DOI 10.1016/j.scitotenv.2020.138988
+   Fetscherin M, 2015, J BUS RES, V68, P380, DOI 10.1016/j.jbusres.2014.06.010
+   GARFIELD E, 1955, SCIENCE, V122, P108, DOI 10.1126/science.122.3159.108
+   Gul S, 2015, AGR ECOSYST ENVIRON, V206, P46, DOI 10.1016/j.agee.2015.03.015
+   Guo XX, 2020, WASTE MANAGE, V102, P884, DOI 10.1016/j.wasman.2019.12.003
+   Gutiérrez-Salcedo M, 2018, APPL INTELL, V48, P1275, DOI 10.1007/s10489-017-1105-y
+   Han J, 2013, BIORESOURCE TECHNOL, V133, P421, DOI 10.1016/j.biortech.2013.01.141
+   Harter J, 2014, ISME J, V8, P660, DOI 10.1038/ismej.2013.160
+   Hauser-Davis RA, 2017, ECOTOX ENVIRON SAFE, V140, P279, DOI 10.1016/j.ecoenv.2017.02.024
+   Hawthorne I, 2017, J ENVIRON MANAGE, V192, P203, DOI 10.1016/j.jenvman.2016.12.066
+   He YH, 2017, GCB BIOENERGY, V9, P743, DOI 10.1111/gcbb.12376
+   Heersmink R, 2011, ETHICS INF TECHNOL, V13, P241, DOI 10.1007/s10676-011-9273-7
+   Hirsch JE, 2014, INT J CLIN HLTH PSYC, V14, P161, DOI 10.1016/S1697-2600(14)70050-X
+   Hood WW, 2001, SCIENTOMETRICS, V52, P291, DOI 10.1023/A:1017919924342
+   Hussain M, 2017, J SOIL SEDIMENT, V17, P685, DOI 10.1007/s11368-016-1360-2
+   Janik A, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12030779
+   Jeffery S, 2011, AGR ECOSYST ENVIRON, V144, P175, DOI 10.1016/j.agee.2011.08.015
+   Jones DL, 2012, SOIL BIOL BIOCHEM, V45, P113, DOI 10.1016/j.soilbio.2011.10.012
+   Kambo HS, 2015, RENEW SUST ENERG REV, V45, P359, DOI 10.1016/j.rser.2015.01.050
+   Kavitha B, 2018, J ENVIRON MANAGE, V227, P146, DOI 10.1016/j.jenvman.2018.08.082
+   Keiluweit M, 2010, ENVIRON SCI TECHNOL, V44, P1247, DOI 10.1021/es9031419
+   Kong SH, 2019, J OIL PALM RES, V31, P508, DOI 10.21894/jopr.2019.0041
+   Köseoglu MA, 2018, J HOSP MARKET MANAG, V27, P561, DOI 10.1080/19368623.2018.1399192
+   Kuzyakov Y, 2009, SOIL BIOL BIOCHEM, V41, P210, DOI 10.1016/j.soilbio.2008.10.016
+   Laird D, 2010, GEODERMA, V158, P436, DOI 10.1016/j.geoderma.2010.05.012
+   Lebrun M, 2018, CHEMOSPHERE, V194, P316, DOI 10.1016/j.chemosphere.2017.11.113
+   Lehmann J, 2007, FRONT ECOL ENVIRON, V5, P381, DOI 10.1890/1540-9295(2007)5[381:BITB]2.0.CO;2
+   Lehmann J, 2007, NATURE, V447, P143, DOI 10.1038/447143a
+   Lehmann J, 2011, SOIL BIOL BIOCHEM, V43, P1812, DOI 10.1016/j.soilbio.2011.04.022
+   Li G, 2018, J HAZARD MATER, V348, P100, DOI 10.1016/j.jhazmat.2018.01.031
+   [梁轩 Liang Xuan], 2013, [生态学报, Acta Ecologica Sinica], V33, P3031
+   Liu SW, 2016, GCB BIOENERGY, V8, P392, DOI 10.1111/gcbb.12265
+   Liu X, 2019, SCI TOTAL ENVIRON, V656, P969, DOI 10.1016/j.scitotenv.2018.11.396
+   Liu XR, 2019, APPL SOIL ECOL, V135, P44, DOI 10.1016/j.apsoil.2018.11.006
+   Liu XY, 2022, SCI TOTAL ENVIRON, V851, DOI 10.1016/j.scitotenv.2022.158322
+   Luo L, 2021, CATENA, V205, DOI 10.1016/j.catena.2021.105478
+   Major J, 2010, PLANT SOIL, V333, P117, DOI 10.1007/s11104-010-0327-0
+   Malghani S, 2013, SOIL BIOL BIOCHEM, V62, P137, DOI 10.1016/j.soilbio.2013.03.013
+   McHenry MP, 2009, AGR ECOSYST ENVIRON, V129, P1, DOI 10.1016/j.agee.2008.08.006
+   Md Khudzari J, 2018, BIOCHEM ENG J, V136, P51, DOI 10.1016/j.bej.2018.05.002
+   Mentges MI, 2016, GEODERMA, V263, P47, DOI 10.1016/j.geoderma.2015.08.042
+   Meschewski E, 2019, CHEMOSPHERE, V228, P565, DOI 10.1016/j.chemosphere.2019.04.031
+   Mohan D, 2014, BIORESOURCE TECHNOL, V160, P191, DOI 10.1016/j.biortech.2014.01.120
+   Mongeon P, 2016, SCIENTOMETRICS, V106, P213, DOI 10.1007/s11192-015-1765-5
+   Chagas JKM, 2022, J ENVIRON MANAGE, V305, DOI 10.1016/j.jenvman.2021.114403
+   Müssigmann B, 2020, IEEE T ENG MANAGE, V67, P988, DOI 10.1109/TEM.2020.2980733
+   Murtaza G, 2021, J PLANT NUTR, V44, P1677, DOI 10.1080/01904167.2021.1871746
+   Myhre G., 2019, CLIMATE CHANGE LAND, DOI [DOI 10.1017/S2047102524000049, 10.1017/CBO9781107415324.016]
+   Nasir A, 2020, IEEE ACCESS, V8, P133377, DOI 10.1109/ACCESS.2020.3008733
+   Novak JM, 2009, SOIL SCI, V174, P105, DOI 10.1097/SS.0b013e3181981d9a
+   Opejin AK, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12031112
+   Pan XY, 2021, AGRICULTURE-BASEL, V11, DOI 10.3390/agriculture11030223
+   Panahi HKS, 2020, J CLEAN PROD, V270, DOI 10.1016/j.jclepro.2020.122462
+   Pandian K, 2016, ARCH AGRON SOIL SCI, V62, P1293, DOI 10.1080/03650340.2016.1139086
+   Park JH, 2011, PLANT SOIL, V348, P439, DOI 10.1007/s11104-011-0948-y
+   Peng J, 2021, BIOCHAR, V3, P367, DOI 10.1007/s42773-021-00090-6
+   Perianes-Rodriguez A, 2016, J INFORMETR, V10, P1178, DOI 10.1016/j.joi.2016.10.006
+   Pokharel P, 2020, BIOCHAR, V2, P65, DOI 10.1007/s42773-020-00039-1
+   Qin XB, 2016, SCI TOTAL ENVIRON, V569, P1390, DOI 10.1016/j.scitotenv.2016.06.222
+   Que W, 2019, ECOL ENG, V127, P519, DOI 10.1016/j.ecoleng.2018.10.005
+   Rasul M, 2022, SCI TOTAL ENVIRON, V805, DOI 10.1016/j.scitotenv.2021.150304
+   Raupach MR, 2007, P NATL ACAD SCI USA, V104, P10288, DOI 10.1073/pnas.0700609104
+   Ren NN, 2018, PROCESS SAF ENVIRON, V115, P70, DOI 10.1016/j.psep.2017.11.006
+   Rhodes CJ, 2017, SCI PROGRESS-UK, V100, P428, DOI 10.3184/003685017X15105820753148
+   Rodríguez-Sabiote C, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12198012
+   Rubin RL, 2020, WETLANDS, V40, P1981, DOI 10.1007/s13157-020-01380-8
+   Sarma B, 2018, J CLEAN PROD, V201, P471, DOI 10.1016/j.jclepro.2018.08.004
+   Sheng H, 2015, SOIL BIOL BIOCHEM, V88, P148, DOI 10.1016/j.soilbio.2015.05.015
+   Shi DP, 2021, INT J ENV RES PUB HE, V18, DOI 10.3390/ijerph18147358
+   Shi SW, 2021, SOIL USE MANAGE, V37, P95, DOI 10.1111/sum.12655
+   Sigua GC, 2014, CHEMOSPHERE, V103, P313, DOI 10.1016/j.chemosphere.2013.12.024
+   Smyrnova-Trybulska E, 2017, DISTANCE LEARNING, SIMULATION AND COMMUNICATION 'DLSC 2017', P189
+   Sohi SP, 2010, ADV AGRON, V105, P47, DOI 10.1016/S0065-2113(10)05002-9
+   Sun HJ, 2019, PLANT SOIL ENVIRON, V65, P83, DOI [10.17221/525/2018-pse, 10.17221/525/2018-PSE]
+   Tan H, 2021, J ENVIRON MANAGE, V297, DOI 10.1016/j.jenvman.2021.113382
+   Uchimiya M, 2011, J AGR FOOD CHEM, V59, P2501, DOI 10.1021/jf104206c
+   Uribe-Toril J, 2019, FORESTS, V10, DOI 10.3390/f10010072
+   Van Eck NJ, 2007, STUD CLASS DATA ANAL, P299
+   van Eck NJ, 2010, SCIENTOMETRICS, V84, P523, DOI 10.1007/s11192-009-0146-3
+   Vogel R, 2012, ORGAN STUD, V33, P1015, DOI 10.1177/0170840612448028
+   Waltman L, 2010, J INFORMETR, V4, P629, DOI 10.1016/j.joi.2010.07.002
+   Wang HT, 2020, J SOIL SEDIMENT, V20, P3340, DOI 10.1007/s11368-020-02662-8
+   Wang HH, 2020, ENVIRON SCI POLLUT R, V27, P37432, DOI 10.1007/s11356-020-10081-y
+   Wang JY, 2016, GCB BIOENERGY, V8, P512, DOI 10.1111/gcbb.12266
+   Wang JY, 2012, PLANT SOIL, V360, P287, DOI 10.1007/s11104-012-1250-3
+   [王梦雅 Wang Mengya], 2018, [中国烟草学报, Acta Tabacaria Sinica], V24, P65, DOI 10.16472/j.chinatobacco.2017.331
+   Wang MH, 2011, DESALIN WATER TREAT, V28, P353, DOI 10.5004/dwt.2011.2412
+   Wang wei, 2021, Journal of Beijing Normal University (Natural Science), P76, DOI 10.12202/j.0476-0301.2020438
+   Wang YueLing Wang YueLing, 2017, Research of Environmental Sciences, V30, P920
+   Warnock DD, 2007, PLANT SOIL, V300, P9, DOI 10.1007/s11104-007-9391-5
+   Woolf D, 2010, NAT COMMUN, V1, DOI 10.1038/ncomms1053
+   Wu Z, 2019, AGR FOREST METEOROL, V278, DOI 10.1016/j.agrformet.2019.107625
+   Xiao L, 2020, ENVIRON GEOCHEM HLTH, V42, P1569, DOI 10.1007/s10653-019-00458-5
+   Xie HL, 2020, LANDSCAPE ECOL, V35, P2381, DOI 10.1007/s10980-020-01002-y
+   Xie ZB, 2013, PLANT SOIL, V370, P527, DOI 10.1007/s11104-013-1636-x
+   Xin Y, 2022, J PLANT NUTR, V45, P1393, DOI 10.1080/01904167.2021.2014884
+   Xu HJ, 2014, ENVIRON SCI TECHNOL, V48, P9391, DOI 10.1021/es5021058
+   Xu Xue-chi, 2019, Huanjing Kexue, V40, P1965, DOI 10.13227/j.hjkx.201807213
+   Asiri FY, 2020, MOLECULES, V25, DOI 10.3390/molecules25204747
+   Yang L, 2022, ECOTOX ENVIRON SAFE, V234, DOI 10.1016/j.ecoenv.2022.113403
+   Yang SH, 2019, ATMOS ENVIRON, V200, P69, DOI 10.1016/j.atmosenv.2018.12.003
+   Yang W, 2020, SCI TOTAL ENVIRON, V729, DOI 10.1016/j.scitotenv.2020.138752
+   Yang X, 2019, FRESEN ENVIRON BULL, V28, P4171
+   Yu LL, 2020, APPL SOIL ECOL, V155, DOI 10.1016/j.apsoil.2020.103653
+   Yuan P, 2019, SCI TOTAL ENVIRON, V659, P473, DOI 10.1016/j.scitotenv.2018.12.400
+   Zhang AF, 2010, AGR ECOSYST ENVIRON, V139, P469, DOI 10.1016/j.agee.2010.09.003
+   Zhang DX, 2016, CHEMOSPHERE, V142, P106, DOI 10.1016/j.chemosphere.2015.04.088
+   Zhang Q, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12083436
+   Zhang YY, 2018, J SOIL SEDIMENT, V18, P1590, DOI 10.1007/s11368-017-1889-8
+   Zhou GY, 2017, FOREST ECOL MANAG, V405, P339, DOI 10.1016/j.foreco.2017.09.038
+   Zhou JZ, 2012, NAT CLIM CHANGE, V2, P106, DOI 10.1038/NCLIMATE1331
+   Zhu JW, 2020, SCIENTOMETRICS, V123, P321, DOI 10.1007/s11192-020-03387-8
+   Zimmerman AR, 2011, SOIL BIOL BIOCHEM, V43, P1169, DOI 10.1016/j.soilbio.2011.02.005
+NR 142
+TC 31
+Z9 35
+U1 9
+U2 136
+PU ACADEMIC PRESS INC ELSEVIER SCIENCE
+PI SAN DIEGO
+PA 525 B ST, STE 1900, SAN DIEGO, CA 92101-4495 USA
+SN 0147-6513
+EI 1090-2414
+J9 ECOTOX ENVIRON SAFE
+JI Ecotox. Environ. Safe.
+PD OCT 1
+PY 2023
+VL 264
+AR 115438
+DI 10.1016/j.ecoenv.2023.115438
+EA SEP 2023
+PG 15
+WC Environmental Sciences; Toxicology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology; Toxicology
+GA S6SJ7
+UT WOS:001072443600001
+PM 37683427
+OA Green Submitted, gold
+DA 2026-11-19
+ER
+
+PT J
+AU Liu, L
+   Memon, MZ
+   Xie, YB
+   Gao, ST
+   Guo, Y
+   Dong, JL
+   Gao, Y
+   Li, AM
+   Ji, GZ
+AF Liu, Li
+   Memon, Muhammad Zaki
+   Xie, Yuanbo
+   Gao, Shitie
+   Guo, You
+   Dong, Jingliang
+   Gao, Yuan
+   Li, Aimin
+   Ji, Guozhao
+TI Recent advances of research in coal and biomass co-firing for
+   electricity and heat generation
+SO CIRCULAR ECONOMY
+LA English
+DT Review
+DE Coal; Biomass; Co-firing; Synergistic effect; Antagonistic effect
+ID OXY-FUEL COMBUSTION; BITUMINOUS COAL; PULVERIZED COAL; ASH DEPOSITION;
+   SEWAGE-SLUDGE; FUSION CHARACTERISTICS; TORREFIED BIOMASS; WOODY BIOMASS;
+   FLY-ASH; COCOMBUSTION
+AB Coal-fired power generation resulted in a shortage of conventional fossil fuels and an increase in greenhouse gas emissions. The co-firing of coal and biomass waste in coal-fired boilers was a promising strategy to supplement the energy source and reduce greenhouse gases. However, the co-firing mechanism and potential problems were not well understood. Therefore, the differences between coal and biomass in properties such as proximate and ultimate composition, components in ash and the calorific value were first discussed. Next, compared with the combustion of coal alone, this review analyzed the discrepancies and corresponding issues of co-firing in combustion behaviors and products such as ash and gaseous pollutants. Finally, this review outlined how operational conditions could affect the co-firing performance. (c) 2023 The Author(s). Published by Elsevier B.V. on behalf of Tsinghua University Press. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Liu, Li; Gao, Yuan; Li, Aimin; Ji, Guozhao] Dalian Univ Technol, Sch Environm Sci & Technol, Key Lab Ind Ecol & Environm Engn, Dalian 116024, Peoples R China.
+   [Memon, Muhammad Zaki] Quaid E Awam Univ Engn Sci & Technol, Dept Energy Syst Engn, Nawabshah 67480, Pakistan.
+   [Xie, Yuanbo] Tianyun Low carbon New Energy Technol Co Ltd, Dalian 116033, Peoples R China.
+   [Gao, Shitie] Shenyang Yunyuan Robot Technol Co Ltd, Shenyang 110065, Peoples R China.
+   [Guo, You] Fushun Supervis & Inspect Inst Special Equipment, Fushun 113009, Peoples R China.
+   [Dong, Jingliang] Victoria Univ, Inst Sustainable Ind & Liveable Cities, POB 14428, Melbourne, Vic 3011, Australia.
+C3 Dalian University of Technology; Victoria University
+RP Ji, GZ (corresponding author), Dalian Univ Technol, Sch Environm Sci & Technol, Key Lab Ind Ecol & Environm Engn, Dalian 116024, Peoples R China.
+EM guozhaoji@dlut.edu.cn
+RI ; Li, Aimin/AFT-4739-2022; Dong, Jingliang/L-2149-2017
+OI Memon, Muhammad Zaki/0000-0002-7108-4868; 
+FU Liao Ning Revitalization Talents Program [XLYC2007179]
+FX The authors appreciate the financial support from the Liao Ning
+   Revitalization Talents Program (Grant No. XLYC2007179) .
+CR Abdullah Nurhayati, 2017, Solid State Phenomena, V268, P387, DOI [10.4028/www.scientific.net/ssp.268.387, 10.4028/www.scientific.net/SSP.268.387]
+   Adeleke AA, 2022, SCI REP-UK, V12, DOI 10.1038/s41598-022-12685-5
+   Agbor E, 2014, RENEW SUST ENERG REV, V40, P930, DOI 10.1016/j.rser.2014.07.195
+   Ahn S, 2014, BIOMASS BIOENERG, V71, P144, DOI 10.1016/j.biombioe.2014.10.014
+   Akhtar J, 2018, ENERG SOURCE PART A, V40, P1010, DOI 10.1080/15567036.2018.1468513
+   Akhtar J, 2017, ENERG SOURCE PART A, V39, P1063, DOI 10.1080/15567036.2017.1289283
+   [Anonymous], 2021, China Statistical Yearbook 2021
+   [Anonymous], 2016, Paris Agreement
+   Asadullah M, 2014, ENERG CONVERS MANAGE, V88, P1086, DOI 10.1016/j.enconman.2014.04.071
+   ASKCI, 2021, ANN DEV REP CHIN POW
+   Barzegar R, 2022, ENERG SOURCE PART A, DOI 10.1080/15567036.2022.2038313
+   Boumanchar I, 2019, WASTE MANAGE, V97, P10, DOI 10.1016/j.wasman.2019.07.033
+   Cai HM, 2021, SCI TOTAL ENVIRON, V794, DOI 10.1016/j.scitotenv.2021.148667
+   Chen MJ, 2020, BIORESOURCES, V15, P9490, DOI 10.15376/biores.15.4.9490-9506
+   Demirbas A, 2008, ENERG SOURCE PART A, V30, P917, DOI 10.1080/10826070601082625
+   Deng L, 2013, FUEL PROCESS TECHNOL, V106, P712, DOI 10.1016/j.fuproc.2012.10.006
+   Duan F, 2012, ASIA-PAC J CHEM ENG, V7, P822, DOI 10.1002/apj.640
+   Galina NR, 2019, J ENERGY INST, V92, P741, DOI 10.1016/j.joei.2018.02.008
+   Gao RD, 2023, FUEL, V334, DOI 10.1016/j.fuel.2022.126515
+   Garcia E, 2022, FUEL, V326, DOI 10.1016/j.fuel.2022.125008
+   Gil MV, 2015, BIORESOURCE TECHNOL, V191, P205, DOI 10.1016/j.biortech.2015.04.117
+   Gil MV, 2010, BIORESOURCE TECHNOL, V101, P5601, DOI 10.1016/j.biortech.2010.02.008
+   GIVEN PH, 1986, FUEL, V65, P849, DOI 10.1016/0016-2361(86)90080-3
+   Gungor A, 2013, ENERG CONVERS MANAGE, V65, P574, DOI 10.1016/j.enconman.2012.09.023
+   Guo FH, 2020, ENERGY, V197, DOI 10.1016/j.energy.2020.117147
+   Guo FH, 2018, ENVIRON POLLUT, V239, P21, DOI 10.1016/j.envpol.2018.04.004
+   Guo L, 2019, J ENERGY INST, V92, P802, DOI 10.1016/j.joei.2018.02.004
+   Hansen PFB, 1998, FUEL PROCESS TECHNOL, V54, P207, DOI 10.1016/S0378-3820(97)00070-2
+   Haykiri-Acma H, 2010, FUEL, V89, P3063, DOI 10.1016/j.fuel.2010.06.003
+   Haykiri-Acma H., 2016, P 2016 IEEE SMART EN
+   Howell A, 2018, J ENERG RESOUR-ASME, V140, DOI 10.1115/1.4038406
+   Huang LM, 2018, BIORESOURCE TECHNOL, V247, P217, DOI 10.1016/j.biortech.2017.09.039
+   IEA, 2021, Coal-fired power
+   IEA Bioenergy, 2022, IEA Bioenergy annual Report 2021
+   Ikeda M, 2003, FUEL, V82, P1851, DOI 10.1016/S0016-2361(03)00170-4
+   Isaac K, 2020, HELIYON, V6, DOI 10.1016/j.heliyon.2020.e03309
+   Jenkins BM, 1998, FUEL PROCESS TECHNOL, V54, P17, DOI 10.1016/S0378-3820(97)00059-3
+   Jerzak W, 2018, COMBUST SCI TECHNOL, V190, P707, DOI 10.1080/00102202.2017.1406929
+   Jiahu Li, 2022, MATEC Web of Conferences, V355, DOI [10.1051/matecconf/202235502013, 10.1051/matecconf/202235502013]
+   Jiang D., 2009, P 2009 INT C SUST PO
+   Jiang YC, 2022, FUEL, V316, DOI 10.1016/j.fuel.2022.123244
+   Jing NJ, 2016, FUEL, V186, P830, DOI 10.1016/j.fuel.2016.09.041
+   Jun Zhou, 2020, Journal of Fuel Chemistry and Technology, P929, DOI [10.1016/s1872-5813(20)30065-7, 10.1016/S1872-5813(20)30065-7]
+   Junga R, 2020, RENEW ENERG, V147, P1239, DOI 10.1016/j.renene.2019.09.060
+   Kai X., 2011, P 2011 2 INT C
+   Kanwal F, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13094881
+   Kim DW, 2007, KOREAN J CHEM ENG, V24, P461, DOI 10.1007/s11814-007-0080-0
+   Kong DL, 2020, CHEM ENG SCI, V220, DOI 10.1016/j.ces.2020.115612
+   Kopczynski M, 2017, ENERGY, V140, P1316, DOI 10.1016/j.energy.2017.04.036
+   Krzywanski J, 2014, CHEM PROCESS ENG-INZ, V35, P217, DOI 10.2478/cpe-2014-0017
+   Li FH, 2022, FUEL, V323, DOI 10.1016/j.fuel.2022.124446
+   Li FH, 2021, FUEL, V293, DOI 10.1016/j.fuel.2021.120378
+   Li FH, 2019, ENERGY, V174, P724, DOI 10.1016/j.energy.2019.02.154
+   Li SY, 2017, APPL ENERG, V197, P203, DOI 10.1016/j.apenergy.2017.03.028
+   Li Y, 2018, ASIA-PAC J CHEM ENG, V13, DOI 10.1002/apj.2198
+   Liang W, 2022, RENEW ENERG, V194, P1119, DOI 10.1016/j.renene.2022.05.157
+   Lin YL, 2022, RENEW SUST ENERG REV, V155, DOI 10.1016/j.rser.2021.111857
+   Lin YL, 2021, ENERGY, V225, DOI 10.1016/j.energy.2021.120213
+   Lin YL, 2021, ENERGY, V223, DOI 10.1016/j.energy.2021.120101
+   Lin YL, 2021, J CLEAN PROD, V284, DOI 10.1016/j.jclepro.2020.124676
+   Liu H, 2015, ENERG SOURCE PART A, V37, P2451, DOI 10.1080/15567036.2012.659374
+   Liu HM, 2020, FUEL, V281, DOI 10.1016/j.fuel.2020.118712
+   Liu J. H., 2012, P AS PAC POW EN ENG
+   Liu JL, 2021, IOP C SER EARTH ENV, V632, DOI 10.1088/1755-1315/632/4/042024
+   Liu L, 2022, ENERGY, V251, DOI 10.1016/j.energy.2022.123950
+   Liu QW, 2022, POWDER TECHNOL, V395, P43, DOI 10.1016/j.powtec.2021.09.049
+   Liu QW, 2020, POWDER TECHNOL, V373, P522, DOI 10.1016/j.powtec.2020.06.092
+   Liu X, 2016, RENEW ENERG, V92, P428, DOI 10.1016/j.renene.2016.02.035
+   Liu X, 2015, FUEL, V143, P577, DOI 10.1016/j.fuel.2014.11.085
+   Liu XP, 2018, FUEL, V222, P269, DOI 10.1016/j.fuel.2018.02.034
+   Liu Z, 2022, RENEW ENERG, V191, P842, DOI 10.1016/j.renene.2022.03.053
+   Liu ZJ, 2016, RENEW ENERG, V87, P346, DOI 10.1016/j.renene.2015.10.039
+   Lu GJ, 2018, J ENERGY INST, V91, P797, DOI 10.1016/j.joei.2017.05.001
+   Lv Y, 2022, J ENERGY INST, V100, P148, DOI 10.1016/j.joei.2021.11.009
+   Ma LY, 2022, J CLEAN PROD, V366, DOI 10.1016/j.jclepro.2022.132991
+   Mazumder S, 2022, BIOMASS CONVERS BIOR, V12, P3, DOI 10.1007/s13399-020-00771-5
+   Mehmood S, 2012, SUSTAINABILITY-BASEL, V4, P462, DOI 10.3390/su4040462
+   Mikulcic H, 2019, CHEM ENG TECHNOL, V42, P2539, DOI 10.1002/ceat.201900086
+   Mostafa ME, 2021, FUEL, V303, DOI 10.1016/j.fuel.2021.121249
+   Mu Lin, 2022, Kezaisheng Nengyuan / Renewable Energy Resources, V40, P143, DOI 10.13941/j.cnki.21-1469/tk.2022.02.020
+   Munir S, 2009, BIORESOURCE TECHNOL, V100, P1413, DOI 10.1016/j.biortech.2008.07.065
+   Namkung H, 2018, FUEL, V225, P266, DOI 10.1016/j.fuel.2018.03.109
+   National Energy Administration, 2018, The first pilot coal-fired coupling technical transformation completed 72-hour trial operation
+   Ni ZS, 2022, SCI TOTAL ENVIRON, V843, DOI 10.1016/j.scitotenv.2022.156983
+   Nowak K, 2021, ENERGIES, V14, DOI 10.3390/en14092520
+   Otero M, 2007, CHEMOSPHERE, V69, P1740, DOI 10.1016/j.chemosphere.2007.05.077
+   Patil A, 2022, FUEL, V324, DOI 10.1016/j.fuel.2022.124598
+   Pérez A, 2021, RENEW ENERG, V169, P178, DOI 10.1016/j.renene.2021.01.015
+   Ping Cai, 2014, Advanced Materials Research, V978, P3, DOI 10.4028/www.scientific.net/AMR.978.3
+   Priyanto DE, 2018, J JPN I ENERGY, V97, P216, DOI 10.3775/jie.97.216
+   Priyanto DE, 2017, FUEL, V208, P714, DOI 10.1016/j.fuel.2017.07.053
+   Riaza J, 2012, ENERGY, V41, P429, DOI 10.1016/j.energy.2012.02.057
+   Sahu S.G., 2013, INT J EMERGING TECHN, V3, P131
+   Sakthivel C, 2018, J APPL FLUID MECH, V11, P75
+   Saleem M, 2022, HELIYON, V8, DOI 10.1016/j.heliyon.2022.e08905
+   Selvakumaran P, 2015, APPL THERM ENG, V85, P135, DOI 10.1016/j.applthermaleng.2015.03.007
+   Shi KQ, 2019, ENERGY, V179, P129, DOI 10.1016/j.energy.2019.05.008
+   Soka O, 2020, HELIYON, V6, DOI 10.1016/j.heliyon.2020.e04346
+   Spiegl N, 2021, FUEL, V306, DOI 10.1016/j.fuel.2021.121671
+   Standardization Administration, 2009, Chinese classification of coals
+   Stephan A, 2017, ENRGY PROCED, V120, P309, DOI 10.1016/j.egypro.2017.07.224
+   Szufa S, 2023, ENERGY, V263, DOI 10.1016/j.energy.2022.125918
+   Tao GC, 2012, RENEW SUST ENERG REV, V16, P3481, DOI 10.1016/j.rser.2012.02.039
+   Toptas A, 2015, BIORESOURCE TECHNOL, V177, P328, DOI 10.1016/j.biortech.2014.11.072
+   Torres R, 2023, BIOMASS CONVERS BIOR, V13, P4831, DOI 10.1007/s13399-021-01498-7
+   Uguz O, 2020, J ENERG RESOUR-ASME, V142, DOI 10.1115/1.4046080
+   Umar D. F., 2021, IOP Conference Series: Earth and Environmental Science, V749, DOI [10.1088/1755-1315/749/1/012016, 10.1088/1755-1315/749/1/012016]
+   Vamvuka D, 2011, THERMOCHIM ACTA, V526, P192, DOI 10.1016/j.tca.2011.09.021
+   Wang CA, 2021, ENERGY, V217, DOI 10.1016/j.energy.2020.119345
+   Wang CA, 2019, INT J GREENH GAS CON, V91, DOI 10.1016/j.ijggc.2019.102832
+   [王春波 Wang Chunbo], 2013, [动力工程学报, Journal of Power Engineering], V33, P218
+   Wang G., 2016, Thermal behavior and kinetic analysis of co-combustion of waste biomass/ low rank coal
+   Wang GW, 2014, THERMOCHIM ACTA, V591, P68, DOI 10.1016/j.tca.2014.07.019
+   Wang H, 2017, FUEL PROCESS TECHNOL, V155, P134, DOI 10.1016/j.fuproc.2016.05.010
+   Wang H, 2015, FUEL PROCESS TECHNOL, V132, P24, DOI 10.1016/j.fuproc.2014.12.021
+   Wang Q, 2020, ENERGY, V195, DOI 10.1016/j.energy.2020.116987
+   [王一坤 Wang Yikun], 2021, [热力发电, Thermal Power Generation], V50, P80
+   Wang YA, 2022, SCI TOTAL ENVIRON, V838, DOI 10.1016/j.scitotenv.2022.156489
+   Wen ST, 2021, FUEL, V293, DOI 10.1016/j.fuel.2021.120439
+   Wolf C., 2017, P 11 EUR C IND FURN
+   Wu JQ, 2020, ENERG FUEL, V34, P890, DOI 10.1021/acs.energyfuels.9b03129
+   Wu WQ, 2023, FUEL, V337, DOI 10.1016/j.fuel.2022.127235
+   Xiaorui L, 2021, FUEL, V291, DOI 10.1016/j.fuel.2021.120264
+   Xie LC, 2021, J ENERGY INST, V95, P52, DOI 10.1016/j.joei.2020.12.005
+   Xu JY, 2014, ENERG FUEL, V28, P678, DOI 10.1021/ef401545d
+   Xu Y, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12093692
+   Xue ZY, 2020, CHEMOSPHERE, V240, DOI 10.1016/j.chemosphere.2019.124853
+   Yan P, 2020, RENEW SUST ENERG REV, V127, DOI 10.1016/j.rser.2020.109857
+   Yang LC, 2021, J IRON STEEL RES INT, V28, P949, DOI 10.1007/s42243-021-00564-8
+   Yang W, 2022, FUEL PROCESS TECHNOL, V228, DOI 10.1016/j.fuproc.2022.107166
+   Yang XD, 2021, FUEL, V287, DOI 10.1016/j.fuel.2020.119383
+   Yao XW, 2020, RENEW ENERG, V147, P1453, DOI 10.1016/j.renene.2019.09.103
+   Yao XW, 2020, RENEW ENERG, V145, P835, DOI 10.1016/j.renene.2019.06.087
+   Yin K, 2012, REACT KINET MECH CAT, V106, P369, DOI 10.1007/s11144-012-0444-2
+   Yu D, 2016, ENERG SOURCE PART A, V38, P994, DOI 10.1080/15567036.2013.860506
+   Yu DX, 2011, INT J GREENH GAS CON, V5, pS159, DOI 10.1016/j.ijggc.2011.04.003
+   Yun Gang Li, 2020, Key Engineering Materials, V837, P89, DOI [10.4028/www.scientific.net/kem.837.89, 10.4028/www.scientific.net/KEM.837.89]
+   Zhakupov D, 2022, INT J COAL SCI TECHN, V9, DOI 10.1007/s40789-022-00531-y
+   Zhang B, 2013, ADV MATER RES-SWITZ, V805-806, P200, DOI 10.4028/www.scientific.net/AMR.805-806.200
+   Zhang XT, 2020, WASTE MANAGE, V105, P84, DOI 10.1016/j.wasman.2020.01.039
+   [张雅欣 Zhang Yaxin], 2021, [气候变化研究进展, Progressus Inquisitiones de Mutatione Climatis], V17, P88, DOI 10.12006/j.issn.1673-1719.2020.241
+   Zhang ZL, 2019, FUEL, V254, DOI 10.1016/j.fuel.2019.06.019
+   Zhao Y, 2013, ENERGY, V56, P25, DOI 10.1016/j.energy.2013.04.053
+   Zheng NY, 2020, PROCESS SAF ENVIRON, V144, P273, DOI 10.1016/j.psep.2020.07.032
+   Zhou AQ, 2020, ENERGY, V194, DOI 10.1016/j.energy.2019.116868
+   Zhou MM, 2022, ENERGY, V247, DOI 10.1016/j.energy.2022.123496
+   Zhuang XZ, 2019, RENEW ENERG, V140, P380, DOI 10.1016/j.renene.2019.03.070
+NR 147
+TC 67
+Z9 74
+U1 8
+U2 31
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2773-1685
+EI 2773-1677
+J9 CIRC ECON-PRC
+JI Circ. Econ.
+PD DEC
+PY 2023
+VL 2
+IS 4
+AR 100063
+DI 10.1016/j.cec.2023.100063
+EA DEC 2023
+PG 22
+WC Engineering, Environmental; Environmental Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering; Environmental Sciences & Ecology
+GA 6IT3V
+UT WOS:001554337800004
+OA Green Submitted, gold
+DA 2026-11-19
+ER
+
+PT J
+AU Zawacki-Richter, O
+   Cefa, B
+AF Zawacki-Richter, Olaf
+   Cefa, Berrin
+TI Is Open, Distance, and Digital Education (ODDE) good for the
+   environment? A systematic review of carbon footprint studies
+SO ONLINE LEARNING
+LA English
+DT Review
+DE Open, distance, and digital education; ODDE; Sustainability; Carbon
+   footprint; Greenhouse gas emissions; Systematic review
+ID EMISSIONS
+AB This study presents a systematic review of research on the environmental sustainability of Open, Distance, and Digital Education (ODDE), focusing on its carbon footprint. Although higher education institutions (HEIs) are expected to reduce greenhouse gas emissions, the environmental impacts of teaching and learning modes remain underexplored compared to campus operations. To address this gap, 17 studies published between 2002 and 2025 were examined. The evidence shows that ODDE typically generates far lower emissions than campusbased education, mainly through reduced travel and campus energy use and the benefits of centralized delivery. Landmark studies reported reductions of more than 80% compared to faceto-face teaching. Studies conducted during the COVID-19 pandemic confirmed significant savings but also highlighted rebound effects, as household energy use increased while campus facilities continued to consume resources. Emerging technologies, particularly generative AI, further complicate the picture due to their high energy demands. Overall, the evidence suggests that ODDE can contribute positively to reducing the carbon footprint of higher education. However, the small number of studies, lack of standardized methodologies for carbon footprint assessment (CFA), and limited attention to rebound effects constrain broader generalizability. Future research should systematically compare different delivery models across diverse institutional contexts and develop shared CFA guidelines. Strengthening the sustainability profile of ODDE is of critical importance, not only for the higher education sector but also for advancing global climate goals.
+C1 [Zawacki-Richter, Olaf; Cefa, Berrin] Carl von Ossietzky Univ Oldenburg, Oldenburg, Germany.
+C3 Carl von Ossietzky Universitat Oldenburg
+RP Zawacki-Richter, O (corresponding author), Carl von Ossietzky Univ Oldenburg, Oldenburg, Germany.
+RI Cefa, Berrin/JEO-2327-2023; /K-9194-2019
+CR Alvarez-Risco A., 2022, CIRCULAR EC IMPACT C, DOI [10.1007/978-981-19-0549-0, DOI 10.1007/978-981-19-0549-0]
+   Basheer N, 2024, SUSTAINABILITY-BASEL, V16, DOI 10.3390/su16135799
+   Bozkurt A, 2025, OPEN PRAX, V17, P638, DOI 10.55982/openpraxis.17.4.1058
+   Brundtland G.H., 1987, OUR COMMON FUTURE BR, P374
+   BYRT T, 1993, J CLIN EPIDEMIOL, V46, P423, DOI 10.1016/0895-4356(93)90018-V
+   Caird S, 2015, INT J SUST HIGHER ED, V16, P96, DOI 10.1108/IJSHE-06-2013-0065
+   Campbell J. E., 2011, ONLINE J DISTANCE LE, V14, P5
+   Carr A, 2019, CLIM CHANG MANAG, P107, DOI 10.1007/978-3-030-32898-6_7
+   Cefa B, 2025, OPEN PRAX, V17, P227, DOI 10.55982/openpraxis.17.2.872
+   COHEN J, 1960, EDUC PSYCHOL MEAS, V20, P37, DOI 10.1177/001316446002000104
+   Cortes A, 2022, ENVIRON RES-INFRASTR, V2, DOI 10.1088/2634-4505/acaa52
+   Cox VK., 2010, Ubiquitous Learning: An International Journal, V2, P65, DOI [10.18848/1835-9795/cgp/v02i02/40456, DOI 10.18848/1835-9795/CGP/V02I02/40456]
+   Crawford K, 2024, NATURE, V626, P693, DOI 10.1038/d41586-024-00478-x
+   ELKINGTON J, 1994, CALIF MANAGE REV, V36, P90, DOI 10.2307/41165746
+   Filimonau V, 2021, SCI TOTAL ENVIRON, V756, DOI 10.1016/j.scitotenv.2020.143964
+   Findler F, 2019, INT J SUST HIGHER ED, V20, P23, DOI 10.1108/IJSHE-07-2017-0114
+   FLEISS JL, 1971, PSYCHOL BULL, V76, P378, DOI 10.1037/h0031619
+   Gough D., 2017, INTRO SYSTEMATIC REV, V2nd
+   Heller Richard F, 2021, F1000Res, V10, P849, DOI 10.12688/f1000research.55156.1
+   Herring H., 2002, Envi

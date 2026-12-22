@@ -1,0 +1,1472 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Zhou, D
+   Guo, ZH
+   Xie, YZ
+   Hu, YH
+   Jiang, D
+   Feng, YB
+   Liu, D
+AF Zhou, Dan
+   Guo, Zhonghao
+   Xie, Yuzhe
+   Hu, Yuheng
+   Jiang, Da
+   Feng, Yibin
+   Liu, Dong
+TI Using Bayesian Deep Learning for Electric Vehicle Charging Station Load
+   Forecasting
+SO ENERGIES
+LA English
+DT Article
+DE electric vehicle charging station; load forecasting; Bayesian deep
+   learning; long short-term memory (LSTM) network; capture uncertainty
+AB In recent years, replacing internal combustion engine vehicles with electric vehicles has been a significant option for supporting reducing carbon emissions because of fossil fuel shortage and environmental contamination. However, the rapid growth of electric vehicles (EVs) can bring new and uncertain load conditions to the electric network. Precise load forecasting for EV charging stations becomes vital to reduce the negative influence on the grid. To this end, a novel day-ahead load forecasting method is proposed to forecast loads of EV charging stations with Bayesian deep learning techniques. The proposed methodological framework applies long short-term memory (LSTM) network combined with Bayesian probability theory to capture uncertainty in forecasting. Based on the actual operational data of the EV charging station collected on the Caltech campus, the experiment results show the superior performance of the proposed method compared with other methods, indicating significant potential for practical applications.
+C1 [Zhou, Dan; Guo, Zhonghao; Jiang, Da] Zhejiang Univ Technol, Coll Informat Engn, Hangzhou 310023, Peoples R China.
+   [Xie, Yuzhe; Feng, Yibin] State Grid Ningbo Power Supply Co, Ningbo 315033, Peoples R China.
+   [Hu, Yuheng] Univ Nottingham Ningbo China, Fac Sci & Engn, Ningbo 315100, Peoples R China.
+   [Liu, Dong] Candela New Energy Technol Yangzhou Co Ltd, Yangzhou 225200, Jiangsu, Peoples R China.
+C3 Zhejiang University of Technology; University of Nottingham; University
+   of Nottingham Ningbo China
+RP Zhou, D (corresponding author), Zhejiang Univ Technol, Coll Informat Engn, Hangzhou 310023, Peoples R China.
+EM zhoudan@zjut.edu.cn
+RI xie, yuzhe/HTS-7041-2023
+FU Key Research and Development Program of Zhejiang Province [2019C01149]
+FX This research was partly funded by the Key Research and Development
+   Program of Zhejiang Province under Grant 2019C01149.
+CR Abadi M, 2016, ACM SIGPLAN NOTICES, V51, P1, DOI [10.1145/2951913.2976746, 10.1145/3022670.2976746]
+   [Anonymous], Global Electric Vehicle Market Valued at 7.23 Billion in 2018
+   Boshnakov G.N., 2015, Introduction to Time Series Analysis and Forecasting, V2nd ed., P672, DOI [10.1111/jtsa.12203, DOI 10.1111/JTSA.12203]
+   Buzna L, 2021, APPL ENERG, V283, DOI 10.1016/j.apenergy.2020.116337
+   Chen KJ, 2019, IEEE T SMART GRID, V10, P3943, DOI 10.1109/TSG.2018.2844307
+   Cui J, 2019, IEEE INT SYMP POWER, P711, DOI [10.1109/pedg.2019.8807523, 10.1109/PEDG.2019.8807523]
+   Dabbaghjamanesh M, 2021, IEEE T IND INFORM, V17, P4229, DOI 10.1109/TII.2020.2990397
+   Dai Q, 2014, IEEE T POWER DELIVER, V29, P1909, DOI 10.1109/TPWRD.2014.2308990
+   Das HS, 2020, RENEW SUST ENERG REV, V120, DOI 10.1016/j.rser.2019.109618
+   Dinghao Liu, 2020, 2020 IEEE 9th Joint International Information Technology and Artificial Intelligence Conference (ITAIC), P1760, DOI 10.1109/ITAIC49862.2020.9338988
+   Dong XH, 2017, ENRGY PROCED, V142, P2171, DOI 10.1016/j.egypro.2017.12.584
+   Feng CS, 2023, IEEE T SMART GRID, V14, P1441, DOI 10.1109/TSG.2022.3162876
+   Gal Yarin., 2016, UNCERTAINTY DEEP LEA
+   Gan Z, 2015, PR MACH LEARN RES, V37, P1823
+   Garthwaite PH, 2005, J AM STAT ASSOC, V100, P680, DOI 10.1198/016214505000000105
+   Han JY, 2021, IEEE T POWER SYST, V36, P5294, DOI 10.1109/TPWRS.2021.3072904
+   Henao R, 2016, J MACH LEARN RES, V17
+   Hu JL, 2018, MANAG ENVIRON QUAL, V29, P34, DOI 10.1108/MEQ-07-2016-0053
+   Huang XS, 2020, 2020 IEEE ELECTRIC POWER AND ENERGY CONFERENCE (EPEC), DOI 10.1109/EPEC48502.2020.9319916
+   Islam MS, 2018, IEEE T SUSTAIN ENERG, V9, P741, DOI 10.1109/TSTE.2017.2759781
+   Koyanagi F, 1998, IEEE T POWER SYST, V13, P1179, DOI 10.1109/59.709117
+   Krishnan RG, 2017, AAAI CONF ARTIF INTE, P2101
+   Lee B, 2020, ENERGIES, V13, DOI 10.3390/en13184893
+   Lee ZJ, 2019, E-ENERGY'19: PROCEEDINGS OF THE 10TH ACM INTERNATIONAL CONFERENCE ON FUTURE ENERGY SYSTEMS, P139, DOI 10.1145/3307772.3328313
+   Liao XQ, 2019, 2019 INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION, BIG DATA & SMART CITY (ICITBS), P305, DOI 10.1109/ICITBS.2019.00080
+   Mackay D.J.C., 1992, Bayesian methods for adaptive methods
+   Majidpour M, 2016, APPL ENERG, V163, P134, DOI 10.1016/j.apenergy.2015.10.184
+   Pedregosa F, 2011, J MACH LEARN RES, V12, P2825, DOI 10.1145/2786984.2786995
+   Shi H, 2018, IEEE T SMART GRID, V9, P5271, DOI 10.1109/TSG.2017.2686012
+   Sigurdsson GA, 2017, PROC CVPR IEEE, P5650, DOI 10.1109/CVPR.2017.599
+   Sun QM, 2016, ASIA-PAC POWER ENERG, P1777, DOI 10.1109/APPEEC.2016.7779794
+   Swiader M, 2018, MANAG ENVIRON QUAL, V29, P1059, DOI 10.1108/MEQ-03-2018-0049
+   Tansey W, 2018, PR MACH LEARN RES, V80
+   Tran Dustin., 2019, Advances in Neural Information Processing Systems, V32
+   Wang H, 2019, AAAI CONF ARTIF INTE, P766
+   Wang H, 2015, KDD'15: PROCEEDINGS OF THE 21ST ACM SIGKDD INTERNATIONAL CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING, P1235, DOI 10.1145/2783258.2783273
+   Wu CS, 2022, ENERGY, V247, DOI 10.1016/j.energy.2022.123475
+   Wu D, 2017, LECT NOTES ARTIF INT, V10536, P39, DOI 10.1007/978-3-319-71273-4_4
+   Wu D, 2017, IEEE T TRANSP ELECTR, V3, P225, DOI 10.1109/TTE.2017.2659626
+   Xie Feixiang, 2011, 2011 IEEE International Conference on Advanced Power System Automation and Protection (APAP), P2055, DOI 10.1109/APAP.2011.6180772
+   Xue M., 2020, P 2020 INT C COMPUTE
+   Zhang X, 2021, IEEE T CYBERNETICS, V51, P3157, DOI 10.1109/TCYB.2020.2975134
+   Zheng YC, 2020, SUSTAIN CITIES SOC, V56, DOI 10.1016/j.scs.2020.102084
+   Zhu JC, 2019, APPL SCI-BASEL, V9, DOI 10.3390/app9091723
+NR 44
+TC 61
+Z9 67
+U1 3
+U2 86
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1996-1073
+J9 ENERGIES
+JI Energies
+PD SEP
+PY 2022
+VL 15
+IS 17
+AR 6195
+DI 10.3390/en15176195
+PG 15
+WC Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels
+GA 4J1NG
+UT WOS:000851036700001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU He, YC
+   Zhang, YQ
+   Zhao, ZG
+   Sun, XQ
+   Zhang, XF
+   Li, SH
+   Deng, Q
+   Sun, J
+AF He, Yecong
+   Zhang, Yuqian
+   Zhao, Zhigang
+   Sun, Xiao qin
+   Zhang, Xiaofeng
+   Li, Sihui
+   Deng, Qi
+   Sun, Jie
+TI Electrical characteristics and economic study of PV-BESS teaching
+   building based on spatial and temporal distribution of personnel
+SO RENEWABLE ENERGY
+LA English
+DT Article
+DE Universities; Solar photovoltaic (PV); Battery energy storage
+   system(BESS); Economic analysis; Electric characteristics
+ID BATTERY SYSTEMS
+AB High energy consumption in university buildings has a huge potential for energy saving. Combining photovoltaics and buildings (PV-BESS) is one of the essential ways to achieve carbon neutrality in buildings. However, the current research on PV-BESS focuses on the economics of office, residential, and commercial buildings, optimization of battery capacity, etc. The research on the impact of the spatial and temporal distribution of personnel on PV-BESS in university buildings needs to be strengthened in order to minimize operating costs and improve energy utilization. Therefore, based on the spatial and temporal distribution of personnel, this paper studies the power characteristics and economy of DAC and CAC' integrated photovoltaic storage' systems in colleges and universities and simulation studies of 36 different scenarios of the two kinds of integrated photovoltaic storage systems are carried out by using DesignBuilder and TRNSYS. The results show that compared with the DAC system, the power consumption of the CAC system is reduced by 3.2-13.96 % in June, while the power consumption of the DAC system is reduced by 23 % and 20.58-41.01 % in (July, August) and (December-14 January), respectively; the SF of the CAC system is 17 % higher than that of the DAC system, which indicates that the system is more self-sufficient and the system is more capable of matching the load. When recovering the cost of the PV + BESS + AC system, the NPV of the DAC system is 2 % less, the PBP is 18.86 % shorter (2.1 years) than that of the CAC system, and the ROI of the two systems is only 1 % different. Therefore, we recommend the DAC system for PV-battery storage integrated university buildings to match personnel's spatial and temporal distribution characteristics. The school adopts PV-BESS with little risk and stable returns, demonstrating and promoting significance and providing a theoretical basis and data support for the design and application of zerocarbon university microgrids.
+C1 [He, Yecong; Zhang, Yuqian; Sun, Xiao qin; Zhang, Xiaofeng; Li, Sihui; Deng, Qi; Sun, Jie] Changsha Univ Sci & Technol, Sch Energy & Power Engn, Changsha 410114, Hunan, Peoples R China.
+   [Zhao, Zhigang] GREE Elect Appliances Inc of Zhuhai, Zhuhai 519070, Guangdong, Peoples R China.
+   [Deng, Qi] Nanjing T Climate Solut Co Ltd, Nanjing 210046, Jiangsu, Peoples R China.
+   [Sun, Jie] FOTILE, Ningbo 315204, Zhejiang, Peoples R China.
+C3 Changsha University of Science & Technology
+RP Zhang, YQ (corresponding author), Changsha Univ Sci & Technol, Sch Energy & Power Engn, Changsha 410114, Hunan, Peoples R China.
+EM 2589286724@qq.com
+RI ; Zhang, Xiaofeng/IWD-9099-2023; sihui, Li/JTU-1205-2023
+OI sihui, Li/0009-0005-1600-2523; he, yecong/0000-0001-5702-858X; 
+FU National Natural Science Foundation of China Youth Program [51806021];
+   Natural Science Foundation of Hunan Province [2023JJ40038]; Youth
+   Project of Hunan Provincial Natural Science Foundation [2020JJ5597]
+FX <STRONG>This work is supported by the National Natural Science
+   Foundation </STRONG>of China Youth Program (Study on the integration of
+   distributed energy supply coupled with biomass and shallow geothermal
+   energy and rural energy integration system, No.51806021).This work is
+   supported by the Natural Science Foundation of Hunan Province (Research
+   on dynamic thermoelectric coupling mechanism and optimization design of
+   building photovoltaic air-conditioning system, NO.2023JJ40038)This work
+   is supported by the Youth Project of Hunan Provincial Natural Science
+   Foundation (Study on integrated optimization of coupled cold, heat and
+   power generation system of biomass and shallow geothermal energy in
+   rural areas with hot summer and cold winter, No. 2020JJ5597) .
+CR Aelenei D, 2019, RENEW ENERG, V137, P189, DOI 10.1016/j.renene.2018.07.140
+   Beijing Baidu Netcom Science and Technology Co. Ltd, Baidu love purchasingEB/ OL
+   Chaianong A, 2020, RENEW ENERG, V146, P297, DOI 10.1016/j.renene.2019.06.159
+   Duman AC, 2022, ENERG BUILDINGS, V267, DOI 10.1016/j.enbuild.2022.112164
+   Fan C, 2018, ENERGY, V164, P536, DOI 10.1016/j.energy.2018.09.018
+   Fan S.Y., 2019, Study on the Influence of Phase Change Materials on the Performance of Lightweight Enclosure Structures, DOI [10.26985/d.cnki.gcsjc.2019.001140, DOI 10.26985/D.CNKI.GCSJC.2019.001140]
+   Han Zhen, 2020, Science and Technology Innovation and Application, V13, P63
+   He YC, 2023, RENEW ENERG, V218, DOI 10.1016/j.renene.2023.119264
+   Heine K, 2019, RENEW ENERG, V139, P176, DOI 10.1016/j.renene.2019.02.033
+   Hernández JC, 2019, ENERGY, V186, DOI 10.1016/j.energy.2019.07.157
+   Hoppmann J, 2014, RENEW SUST ENERG REV, V39, P1101, DOI 10.1016/j.rser.2014.07.068
+   Hu J, 2022, ENERGY REP, V8, P622, DOI 10.1016/j.egyr.2022.02.169
+   [贾禾 Jia He], 2021, [太阳能学报, Acta Energiae Solaris Sinica], V42, P187
+   Jiang Y., 2021, Heat. Vent. Air Cond., V51, P1
+   Kaewnukultorn T, 2024, RENEW ENERG, V236, DOI 10.1016/j.renene.2024.121402
+   Li DHW, 2014, BUILD ENVIRON, V75, P236, DOI 10.1016/j.buildenv.2014.02.009
+   Li SJ, 2022, ENERG BUILDINGS, V270, DOI 10.1016/j.enbuild.2022.112255
+   Li Y, 2022, J ENERGY STORAGE, V50, DOI 10.1016/j.est.2022.104557
+   Li ZP, 2022, ENERGY BUILT ENVIRON, V3, P424, DOI [10.1016/j.enbenv.2021.04.004, 10.1016/j.enbenv.2021.04.004, DOI 10.1016/J.ENBENV.2021.04.004]
+   Mendes Ferreira Gomes Amanda, 2024, Solar Energy, V267, DOI 10.1016/j.solener.2023.112238
+   Nejat P, 2015, RENEW SUST ENERG REV, V43, P843, DOI 10.1016/j.rser.2014.11.066
+   Pinto GXA, 2024, RENEW ENERG, V225, DOI 10.1016/j.renene.2024.120252
+   Ramos A, 2023, ENERGY REP, V10, P3197, DOI 10.1016/j.egyr.2023.09.178
+   Simola A, 2018, SOL ENERGY, V170, P113, DOI 10.1016/j.solener.2018.05.058
+   State Grid Hunan Electric Power Co, 2018, Notice on the Implementation of PV Power Generation Subsidy Adjustment, P12
+   Sun XQ, 2022, APPL ENERG, V306, DOI 10.1016/j.apenergy.2021.118010
+   Wang RT, 2021, APPL ENERG, V303, DOI 10.1016/j.apenergy.2021.117606
+   Wu YL, 2022, RENEW ENERG, V181, P10, DOI 10.1016/j.renene.2021.09.036
+   Zhang R.C, 2021, J. Xi'an Univ. Archit. Technol., V53, P828
+   [张星 Zhang Xing], 2021, [中国农业大学学报, Journal of China Agricultural University], V26, P196
+   Zhao GL, 2023, ENERG BUILDINGS, V284, DOI 10.1016/j.enbuild.2023.112885
+   Zou B, 2022, APPL ENERG, V319, DOI 10.1016/j.apenergy.2022.119243
+NR 32
+TC 8
+Z9 8
+U1 2
+U2 8
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0960-1481
+EI 1879-0682
+J9 RENEW ENERG
+JI Renew. Energy
+PD MAR
+PY 2025
+VL 241
+AR 122343
+DI 10.1016/j.renene.2025.122343
+EA JAN 2025
+PG 15
+WC Green & Sustainable Science & Technology; Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics; Energy & Fuels
+GA S4U0Y
+UT WOS:001398180800001
+DA 2026-11-18
+ER
+
+PT J
+AU Govindarajan, L
+   Batcha, MFB
+   Abdullah, MKB
+AF Govindarajan, Logeswaran
+   Batcha, Mohd Faizal Bin Mohideen
+   Abdullah, Mohammad Kamil Bin
+TI Performance assessment of large-scale rooftop solar PV system: a case
+   study in a Malaysian Public University
+SO DISCOVER APPLIED SCIENCES
+LA English
+DT Article
+DE Malaysia renewable energy initiatives; Rooftop solar systems;
+   Performance assessment; Supply agreement of renewable energy contract;
+   Self-consumption scheme
+ID CONNECTED PHOTOVOLTAIC SYSTEM; POWER-PLANT; INSTALLATION; ENERGY
+AB Adopting rooftop solar PV systems in various domestic and non-domestic sectors (including commercial, industrial, and agricultural) exhibits their commitment to green energy ventures. This study intends to evaluate the effectiveness of a grid-connected solar system that has been installed so far: a 6.9 MWp photovoltaic (PV) system implemented at University Tun Hussein Onn (UTHM) in Batu Pahat, Johor. This green energy system was installed as a part of the Self-Consumption (SELCO) program utilizing a Supply Agreement for Renewable Energy (SARE) contract. To assess the mounted energy system's efficiency, performance monitoring was carried out between December 2021 and November 2022. By evaluating the enactment of the 6.9 MWp solar system at UTHM, this present work has attempted to compile the achievement of implementation of self-consumption in terms of performance analysis and financial benefits to consumer. Based on International Electrotechnical Commission (IEC) 61724 standard, this study also investigates several performance characteristics of the PV system, such as final yield, clearness index (CI), array yield, PV module efficiency, inverter efficiency, reference yield, and capacity factor (CF) performance ratio (PR). Moreover, an assessment of Carbon Dioxide ( CO 2 ) \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${CO}_{2})$$\end{document} avoidance was also conducted to quantify the amount of CO 2 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${CO}_{2}$$\end{document} reduction achieved. In addition, the self-consumption ratio and self-sufficiency ratio pattern for solar power plant in UTHM has been assessed. The monthly clearness index at the project location from December 2021 to November 2022 ranges from 0.63 to 0.66. The PV system was monitored throughout this time and generated 8529 MWh of energy. The installed PV system has shown an efficiency of 11.86%, a final yield of 108.28%, and a PR of 0.78, respectively. Further, the installed 6.9 MWp PV system at UTHM will cut CO 2 \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${CO}_{2}$$\end{document} emissions by 5450 tons annually. The 6.9 MWp solar PV system is also estimated to reduce 25.1 RM mil in 25 years. Making the system larger to 6.9 MWp would reduce the consumption from the grid during the week, makes it possible to achieve self-consumption levels of up to 100% and self-sufficiency of this solar plant is relatively low ranges from 22 to 35%. The research finding bridges the gap between policy makers, investors, and the public regarding acceptance of the large-scale Self-Consumption (SELCO) and strengthen the strategic collaborations between solar service provider and educational bodies to support of the government's agenda to achieve carbon emission intensity reduction in Malaysia.
+   The study site's yearly average solar radiation of 133.83 kWh/m2 indicates the area's significant potential for solar energy harvesting. Technical performance analysis showed that the site is very favorable for the deployment of solar PV systems, with an annual average performance ratio of 78% derived from the collected data. The solar PV system has considerable environmental benefits, with an estimated annual decrease of 5450 tons of CO2 emissions.
+C1 [Govindarajan, Logeswaran] Univ Tun Hussein Onn Malaysia, Fac Mech & Mfg Engn, Parit Raja 86400, Johor, Malaysia.
+   [Batcha, Mohd Faizal Bin Mohideen; Abdullah, Mohammad Kamil Bin] Univ Tun Hussein Onn Malaysia, Ctr Energy & Ind Environm Studies, Parit Raja 86400, Malaysia.
+C3 University of Tun Hussein Onn Malaysia; University of Tun Hussein Onn
+   Malaysia
+RP Govindarajan, L (corresponding author), Univ Tun Hussein Onn Malaysia, Fac Mech & Mfg Engn, Parit Raja 86400, Johor, Malaysia.
+EM logeskvi@gmail.com
+RI Batcha, Mohd/AAP-7160-2021
+FU Centre for Graduate Studies, Universiti Tun Hussein Onn Malaysia
+FX No Statement Available
+CR Ameur A, 2022, RENEW ENERG, V188, P37, DOI 10.1016/j.renene.2022.02.025
+   Anang N, 2021, ENERG BUILDINGS, V248, DOI 10.1016/j.enbuild.2021.111182
+   [Anonymous], 2020, Renewables 2020 Global Status Report
+   Attari K, 2016, ENERGY REP, V2, P261, DOI 10.1016/j.egyr.2016.10.004
+   Ayompe L, 2011, Performance and policy evaluation of solar energy technologies for domestic application in Ireland, P381, DOI [10.21427/D7SW4T, DOI 10.21427/D7SW4T]
+   Ayompe LM, 2011, ENERG CONVERS MANAGE, V52, P816, DOI 10.1016/j.enconman.2010.08.007
+   Ayora E, 2023, RESULTS ENG, V19, DOI 10.1016/j.rineng.2023.101302
+   Azreen JAA, Review of the policies and development programs for renewable energy in Malaysia: Progress, achievements and challenges, DOI [10.1177/01445987241227509, DOI 10.1177/01445987241227509]
+   Banda MH, 2019, ENERGY SUSTAIN DEV, V51, P50, DOI 10.1016/j.esd.2019.05.005
+   Boottaraja P., 2019, IJERD Int J Environ Rural Dev, V10, P10
+   Chokmaviroj S, 2006, RENEW ENERG, V31, P19, DOI 10.1016/j.renene.2005.03.004
+   Cubukcu M, 2020, SUSTAIN ENERGY TECHN, V39, DOI 10.1016/j.seta.2020.100724
+   Cura D, 2022, SUSTAIN CITIES SOC, V80, DOI 10.1016/j.scs.2022.103804
+   D'Adamo I, 2022, ECOL ECON, V199, DOI 10.1016/j.ecolecon.2022.107480
+   de Lima LC, 2017, ENERGY SUSTAIN DEV, V37, P79, DOI 10.1016/j.esd.2017.01.004
+   De Miguel A, 2002, WORLD RENEWABLE ENER
+   Drif M, 2012, SOL ENERGY, V86, P2397, DOI 10.1016/j.solener.2012.05.008
+   FiT - Renewable Energy Malaysia, US
+   Halperin EC, 2015, PRACT RADIAT ONCOL, V5, P357, DOI 10.1016/j.prro.2015.02.016
+   Hua TP, 2016, Faculty of electrical engineering design and performance evaluation of solar pv system in Malaysia, V29, P9
+   Humada AM, 2016, ENERG BUILDINGS, V119, P233, DOI 10.1016/j.enbuild.2016.03.052
+   ICADE, 2018, Methodological guide to quantifying avoided greenhouse gas emissions
+   Islam MA, 2017, Design and analysis of PV power plant at different location in Malaysia, DOI [10.1088/1757-899X/358/1/012019, DOI 10.1088/1757-899X/358/1/012019]
+   Jayaraman K, 2017, RENEW SUST ENERG REV, V80, P562, DOI 10.1016/j.rser.2017.05.213
+   Kassim M. Pauzi M., 2015, American Journal of Engineering and Applied Sciences, V8, P210, DOI [10.3844/ajeassp.2015.210.222, 10.3844/ajeassp.2015.210.222]
+   Kumar N, 2022, SUSTAIN ENERGY TECHN, V52, DOI 10.1016/j.seta.2022.102138
+   Lara EG, 2022, ENERGY SUSTAIN DEV, V68, P490, DOI 10.1016/j.esd.2022.05.005
+   Truong LP, 2020, ENERGIES, V13, DOI 10.3390/en13102583
+   Malik SA, 2020, TECHNOL SOC, V63, DOI 10.1016/j.techsoc.2020.101416
+   Mansur T.M.N.T., 2017, J Eng Res Educ, V9, P95
+   McKenna E, 2018, ENERG POLICY, V118, P482, DOI 10.1016/j.enpol.2018.04.006
+   Mensah LD, 2019, ENERGY SUSTAIN DEV, V48, P82, DOI 10.1016/j.esd.2018.11.003
+   Mishra PR, 2024, ENERGY SUSTAIN DEV, V79, DOI 10.1016/j.esd.2024.101413
+   Mohammad ST, 2020, CASE STUD THERM ENG, V18, DOI 10.1016/j.csite.2020.100591
+   Mondol JD, 2006, ENERG CONVERS MANAGE, V47, P2925, DOI 10.1016/j.enconman.2006.03.026
+   N. E. M. Overview, 2014, Net Energy Metering (NEM), P9
+   Nur II, An optimal compensation schemes decision framework for solar PV distributed generation trading: Assessing economic and energy used for prosumers in Malaysia, DOI [10.1016/j.egyr.2022.05.220, DOI 10.1016/J.EGYR.2022.05.220]
+   Okello D, 2015, ENERG CONVERS MANAGE, V100, P10, DOI 10.1016/j.enconman.2015.04.064
+   Omkar K, 2015, 2015 INTERNATIONAL CONFERENCE ON INDUSTRIAL INSTRUMENTATION AND CONTROL (ICIC), P761, DOI 10.1109/IIC.2015.7150844
+   Pietruszko SM, 2003, APPL ENERG, V74, P177, DOI 10.1016/S0306-2619(02)00144-7
+   Pramanick D, 2024, e-Prime - Advances in Electrical Engineering Electronics and Energy, V7, P100432, DOI [10.1016/j.prime.2024.100432, 10.1016/j.prime.2024.100432, DOI 10.1016/J.PRIME.2024.100432]
+   Raj MN, 2020, Indonesian Journal of Electrical Engineering and Computer Science, V20, P9, DOI [10.11591/ijeecs.v20.i1.pp9-15, 10.11591/ijeecs.v20.i1.pp9-15, DOI 10.11591/IJEECS.V20.I1.PP9-15]
+   Raxmatov Ilhom Ismatovich, 2024, E3S Web of Conferences, V491, DOI [10.1051/e3sconf/202449102011, 10.1051/e3sconf/202449102011]
+   Saleheen MZ, 2021, RENEW ENERG, V171, P371, DOI 10.1016/j.renene.2021.02.108
+   Samsudin M., 2022, Malaysia. Des Sustain Environ, V3, P1
+   Sharma R, 2017, ENERGY REP, V3, P76, DOI 10.1016/j.egyr.2017.05.001
+   Sidrach-de-Cardona M, 1999, ENERGY, V24, P93, DOI 10.1016/S0360-5442(98)00084-X
+   Sopian K, 2007, INTJ ENG TECHNOL, V4, P57, DOI DOI 10.1109/PEOCO.2010.5559155
+   Sugiartha N., 2020, Journal of Physics: Conference Series, V1450, DOI [10.1088/1742-6596/1450/1/012105, 10.1088/1742-6596/1450/1/012105]
+   Sukumaran S, 2018, ENERGY, V149, P1000, DOI 10.1016/j.energy.2018.02.095
+   Sulaima MF, 2019, RENEW SUST ENERG REV, V110, P348, DOI 10.1016/j.rser.2019.04.075
+   Tan RHG, 2016, ENRGY PROCED, V100, P86, DOI 10.1016/j.egypro.2016.10.136
+   Tonmoy C, Carbon emissions, environmental distortions, and impact on growth, DOI [10.1016/j.eneco.2023.107040, DOI 10.1016/J.ENECO.2023.107040]
+   Ulgen K, 2002, ENERG SOURCE, V24, P773, DOI 10.1080/00908310290086680
+   Vasisht MS, 2016, SOL ENERGY, V131, P39, DOI 10.1016/j.solener.2016.02.013
+   Wittkopf S, 2012, RENEW ENERG, V47, P9, DOI 10.1016/j.renene.2012.03.034
+   Yadav SK, 2018, ENERGY SUSTAIN DEV, V43, P130, DOI 10.1016/j.esd.2018.01.006
+   Zaimah ZA, 2024, Unveiling Perspectives on Carbon Tax in the Carbon Emissions Industry, DOI [10.59953/paperasia.v40i3b.108, DOI 10.59953/PAPERASIA.V40I3B.108]
+   Zublie MFM, 2023, ENERGIES, V16, DOI 10.3390/en16020723
+NR 59
+TC 11
+Z9 13
+U1 1
+U2 4
+PU SPRINGER
+PI NEW YORK
+PA ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+EI 3004-9261
+J9 DISCOV APPL SCI
+JI DISCOV. APPL. SCI.
+PD JUN 14
+PY 2024
+VL 6
+IS 6
+AR 328
+DI 10.1007/s42452-024-06007-9
+PG 26
+WC Multidisciplinary Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Science & Technology - Other Topics
+GA UK9R3
+UT WOS:001248076000001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT C
+AU Barzola-Monteses, J
+   Parrales-Bravo, F
+   Macas-Espinosa, V
+   Bórquez-Vargas, G
+   Espinoza-Andaluz, M
+AF Barzola-Monteses, Julio
+   Parrales-Bravo, Franklin
+   Macas-Espinosa, Vicente
+   Borquez-Vargas, Gabriel
+   Espinoza-Andaluz, Mayken
+GP IEEE
+TI Energy Consumption of a Building Using the XGBoost Algorithm: A
+   Forecasting Study
+SO 2024 43RD INTERNATIONAL CONFERENCE OF THE CHILEAN COMPUTER SCIENCE
+   SOCIETY, SCCC
+SE Proceedings of the International Conference of the Chilean Computer
+   Science Society
+LA English
+DT Proceedings Paper
+CT 43rd International Conference of the Chilean Computer Science Society
+CY OCT 28-30, 2024
+CL Universidad De La Frontera, Temuco, CHILE
+HO Universidad De La Frontera
+DE energy efficiency building; electric load time series; random forest;
+   extreme gradient boosting; stacking methods; ensemble learning
+ID LOAD PREDICTION; ENSEMBLE
+AB Buildings are crucial for achieving decarbonization by 2050. In 2022, they represented 34% of global energy demand and 37% of CO2 emissions related to energy and processes. Consequently, there has been significant interest in evaluating building energy efficiency from various perspectives over the past decade. In this paper, machine learning (ML) methods based on a meta-approach known as ensemble learning are proposed to predict the energy consumption of a university building. For this purpose, multivariate time series and multi-step prediction horizons are considered in two scenarios with different timestep resolutions. Ensemble learning methods such as Bagging (Random Forest), Boosting (Extreme Gradient Boosting), and Stacking are analyzed. The results show that Extreme Gradient Boosting achieves the best prediction error metrics RMSE, MAE, and MAPE in both scenarios. These models enhance predictive control systems in buildings for accurate short-term energy consumption forecasts.
+C1 [Barzola-Monteses, Julio] Univ Bolivariana Ecuador, Ctr Estudios Tecnol Aplicadas, Duran, Ecuador.
+   [Barzola-Monteses, Julio; Parrales-Bravo, Franklin; Borquez-Vargas, Gabriel] Univ Guayaquil, Artificial Intelligence Res Grp, Guayaquil, Ecuador.
+   [Macas-Espinosa, Vicente] Univ Guayaquil, Fac Arquitectura & Urbanismo, Guayaquil, Ecuador.
+   [Espinoza-Andaluz, Mayken] Escuela Super Politecn Litoral, Ctr Energias Renovables Alternat, Fac Ingn Mecan & Ciencias Producc, Guayaquil, Ecuador.
+C3 Universidad Bolivariana del Ecuador; Universidad de Guayaquil;
+   Universidad de Guayaquil; Escuela Superior Politecnica del Litoral
+RP Barzola-Monteses, J (corresponding author), Univ Bolivariana Ecuador, Ctr Estudios Tecnol Aplicadas, Duran, Ecuador.; Barzola-Monteses, J (corresponding author), Univ Guayaquil, Artificial Intelligence Res Grp, Guayaquil, Ecuador.
+EM jjbarzolam@ube.edu.ec
+RI Espinoza-Andaluz, Mayken/C-3749-2019; PARRALES-BRAVO,
+   FRANKLIN/LDE-5186-2024; Barzola-Monteses, Julio/L-9152-2018
+OI PARRALES-BRAVO, FRANKLIN/0000-0002-6283-8197; Barzola-Monteses,
+   Julio/0000-0003-2732-979X
+CR Al-Rakhami M, 2019, IEEE ACCESS, V7, P48328, DOI 10.1109/ACCESS.2019.2909470
+   Arendt K, 2018, ASHRAE IBPSA USA BUI, P173
+   Asamblea Nacional Republica del Ecuador, 2019, Ley organica de eficiencia energetica, P8
+   Barzola-Monteses J., 2022, 2022 IEEE INT C MACH, P2
+   Bergmeir C, 2012, INFORM SCIENCES, V191, P192, DOI 10.1016/j.ins.2011.12.028
+   Boodi A, 2022, ENERGIES, V15, DOI 10.3390/en15041328
+   Cao LY, 2020, ENERGY REP, V6, P2751, DOI 10.1016/j.egyr.2020.10.005
+   Chen TQ, 2016, KDD'16: PROCEEDINGS OF THE 22ND ACM SIGKDD INTERNATIONAL CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING, P785, DOI 10.1145/2939672.2939785
+   Chen YG, 2020, IEEE ACCESS, V8, P123673, DOI 10.1109/ACCESS.2020.2994119
+   Cordeiro-Costas M, 2023, APPL SCI-BASEL, V13, DOI 10.3390/app13137933
+   Cupeiro Figueroa I., 2018, State Observer for Optimal Control using White-box Building Models
+   Ding Y, 2020, IEEE ACCESS, V8, P178733, DOI 10.1109/ACCESS.2020.3027061
+   Dong ZX, 2021, ENERG BUILDINGS, V241, DOI 10.1016/j.enbuild.2021.110929
+   Fotiou T, 2024, CLIMATE, V12, DOI 10.3390/cli12060085
+   Han H, 2020, ENERG BUILDINGS, V226, DOI 10.1016/j.enbuild.2020.110351
+   Huang Y, 2019, ENRGY PROCED, V158, P3411, DOI 10.1016/j.egypro.2019.01.935
+   James G., 2013, An Introduction to Statistical Learning with Applications in R, Second, V112, DOI [10.1007/978-1-0716-1418-11, DOI 10.1007/978-1-0716-1418-11]
+   Li KJ, 2021, ENERG BUILDINGS, V231, DOI 10.1016/j.enbuild.2020.110558
+   Macas-Espinosa V., 2022, Analysis and Evaluation of Energy Efficiency in Buildings Based on Building Information Modeling, V7, P137
+   Melo E., Smart Innovation, Systems and Technologies, V252
+   Ministerio de Energia y Minas (MEM), 2022, Balance energetico nacional 2022
+   Mu SD, 2024, MANAGE DECIS, V62, P2599, DOI 10.1108/MD-10-2022-1462
+   Ngo NT, 2022, ARAB J SCI ENG, V47, P4105, DOI 10.1007/s13369-021-05927-7
+   Ortiz-Aguirre I, 2022, 2022 IEEE LATIN AMERICAN CONFERENCE ON COMPUTATIONAL INTELLIGENCE (LA-CCI), P119, DOI 10.1109/LA-CCI54402.2022.9981839
+   Pachauri N, 2022, BUILD SIMUL-CHINA, V15, P2003, DOI 10.1007/s12273-022-0908-x
+   Papadopoulos S, 2018, J BUILD PERFORM SIMU, V11, P322, DOI 10.1080/19401493.2017.1354919
+   Recarey Fernandez R., 2021, Metodos de ensamblado en Machine Learning
+   Tian J, 2021, SUSTAIN CITIES SOC, V66, DOI 10.1016/j.scs.2020.102654
+   United National Enviroment Programme, 2024, Global Status Report for Buildings and Construction: Beyond foundations-Mainstreaming sustainable solutions to cut emissions from the buildings sector, DOI [10.59117/20.500.11822/45095, DOI 10.59117/20.500.11822/45095]
+   Vafaei N, 2022, INT J DECIS SUPPORT, V14, DOI 10.4018/IJDSST.286184
+   Wang ZY, 2018, ENERG BUILDINGS, V159, P109, DOI 10.1016/j.enbuild.2017.10.085
+   Yan L, 2020, SUSTAIN CITIES SOC, V60, DOI 10.1016/j.scs.2020.102194
+   Zhang Z., Towards Data Science
+   Zhou Z.-H., 2021, Machine Learning, P181, DOI [DOI 10.1007/978-981-15-1967-3, 10.1007/978-981-15-1967-3]
+NR 34
+TC 3
+Z9 3
+U1 1
+U2 2
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 1522-4902
+BN 979-8-3315-2790-7; 979-8-3315-2789-1
+J9 P INT C CHIL COMPUT
+PY 2024
+DI 10.1109/SCCC63879.2024.10767630
+PG 7
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications; Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BY5JR
+UT WOS:001458245200020
+DA 2026-11-18
+ER
+
+PT J
+AU Palo, E
+   Cosentino, V
+   Iaquaniello, G
+   Piemonte, V
+   Busillo, E
+AF Palo, Emma
+   Cosentino, Vittoria
+   Iaquaniello, Gaetano
+   Piemonte, Vincenzo
+   Busillo, Emmanuel
+TI Thermal Methane Cracking on Molten Metal: Kinetics Modeling for Pilot
+   Reactor Design
+SO PROCESSES
+LA English
+DT Article
+DE hydrogen; methane cracking; molten metal process; modeling; CO2 free
+   process
+ID BUBBLE-COLUMN REACTOR; HYDROGEN-PRODUCTION; PYROLYSIS; DECOMPOSITION;
+   DECARBONIZATION
+AB Up to 80% of hydrogen production is currently carried out through CO2 emission-intensive natural gas reforming and coal gasification. Water-splitting electrolysis using renewable energy (green H-2) is the only process that does not emit greenhouses gases, but it is a quite energy-demanding process. To significantly contribute to the clean energy transition, it is critical that low-carbon hydrogen production routes that can replace current production methods and can expand production capacity to meet new demands are developed. A new path, alternative to steam reforming coupled with CCS (blue H-2) that is based on methane cracking, in which H-2 production is associated with solid carbon instead of CO2 (turquoise H-2), has received increasing attention recent years. The reaction takes place inside the liquid bath, a molten metal reactor. The aim of this article is to model the main kinetic mechanisms involved in the methane cracking reaction with molten metals. The model developed was validated using experimental data produced by the University of La Sapienza. Finally, such a model was used to scale up the reactor architecture.
+C1 [Palo, Emma; Cosentino, Vittoria; Iaquaniello, Gaetano] NextChem Spa, Via Vannina 88-94, I-00156 Rome, Italy.
+   [Piemonte, Vincenzo] Univ Campus Biomed Roma, Dept Sci & Technol Sustainable Dev & One Hlth, Via Alvaro Portillo 21, I-00128 Rome, Italy.
+   [Busillo, Emmanuel] Univ Sapienza Roma, Dept Chem Engn, Via Eudossiana 18, I-00184 Rome, Italy.
+C3 University Campus Bio-Medico - Rome Italy; Sapienza University Rome
+RP Cosentino, V (corresponding author), NextChem Spa, Via Vannina 88-94, I-00156 Rome, Italy.
+EM v.cosentino@nextchem.it
+RI piemonte, vincenzo/L-2123-2019; Iaquaniello, Gaetano/LXW-1512-2024
+OI piemonte, vincenzo/0000-0002-2421-3938; 
+CR Abánades A, 2012, ENERGY, V46, P359, DOI 10.1016/j.energy.2012.08.015
+   [Anonymous], 2021, Hydrogen.
+   [Anonymous], 2023, Energy Technology Perspectives 2023 - Analysis [WWW Document]
+   Bartholomew CH, 2001, APPL CATAL A-GEN, V212, P17, DOI 10.1016/S0926-860X(00)00843-7
+   Borgogna, 2022, CHEM ENG TRANS, V96, P427
+   Catalan LJJ, 2022, INT J HYDROGEN ENERG, V47, P7547, DOI 10.1016/j.ijhydene.2021.12.089
+   Catalan LJJ, 2020, INT J HYDROGEN ENERG, V45, P2486, DOI 10.1016/j.ijhydene.2019.11.143
+   Epstein M., 2022, Patent, Patent No. [PTC/IB2022/060932, 2022060932]
+   Geissler T, 2015, INT J HYDROGEN ENERG, V40, P14134, DOI 10.1016/j.ijhydene.2015.08.102
+   Harrison S. B., 2021, Turquoise hydrogen production by methane pyrolysis, V2, P9
+   Kulkarni AA, 2005, IND ENG CHEM RES, V44, P5873, DOI 10.1021/ie049131p
+   Msheik M, 2021, ENERGIES, V14, DOI 10.3390/en14113107
+   Ojha A, 2018, INT J MULTIPHAS FLOW, V102, P1, DOI 10.1016/j.ijmultiphaseflow.2017.12.001
+   Parfenov VE, 2020, RUSS J APPL CHEM+, V93, P625, DOI 10.1134/S1070427220050018
+   Paxman D, 2017, INT J HYDROGEN ENERG, V42, P25166, DOI 10.1016/j.ijhydene.2017.08.134
+   Pérez BJL, 2021, INT J HYDROGEN ENERG, V46, P4917, DOI 10.1016/j.ijhydene.2020.11.079
+   Rahimi N, 2019, CARBON, V151, P181, DOI 10.1016/j.carbon.2019.05.041
+   Rodat S, 2009, CHEM ENG J, V146, P120, DOI 10.1016/j.cej.2008.09.008
+   Sánchez-Bastardo N, 2020, CHEM-ING-TECH, V92, P1596, DOI 10.1002/cite.202000029
+   Serban M, 2003, ENERG FUEL, V17, P705, DOI 10.1021/ef020271q
+   Silva JA, 2021, INT J HYDROGEN ENERG, V46, P35137, DOI 10.1016/j.ijhydene.2021.08.065
+   Steinberg M, 1999, INT J HYDROGEN ENERG, V24, P771, DOI 10.1016/S0360-3199(98)00128-1
+   Suelves I, 2007, INT J HYDROGEN ENERG, V32, P3320, DOI 10.1016/j.ijhydene.2007.05.028
+   Trommer D, 2004, INT J HYDROGEN ENERG, V29, P627, DOI 10.1016/j.ijhydene.2003.07.001
+   Tyrer D., 1931, USA Patent, Patent No. [US1803221A, 1803221]
+   Upham DC, 2017, SCIENCE, V358, P917, DOI 10.1126/science.aao5023
+NR 26
+TC 10
+Z9 12
+U1 3
+U2 38
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2227-9717
+J9 PROCESSES
+JI Processes
+PD MAY 17
+PY 2023
+VL 11
+IS 5
+AR 1537
+DI 10.3390/pr11051537
+PG 12
+WC Engineering, Chemical
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering
+GA H7XY4
+UT WOS:000998059000001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Kilkis, B
+   Kilkis, S
+AF Kilkis, Birol
+   Kilkis, Siir
+TI Rational Exergy Management Model based metrics for minimum carbon
+   dioxide emissions and decarbonization in Glasgow
+SO ENERGY
+LA English
+DT Article
+DE Climate mitigation; Exergy; Emissions; Urban areas; Rational Exergy
+   Management Model; Heat pumps; District energy
+ID ENERGY-SYSTEMS; DISTRICT; BUILDINGS; STRATEGIES; CONTEXT
+AB Addressing climate change is an urgent issue that requires effective and sustainable solutions at multiple scales from the building to the district and city scales. This study focuses on the avoidable carbon dioxide emissions responsibilities due to exergy mismatches between supply and demand at multiple scales based on the Rational Exergy Management Model. Nine key metrics for decarbonization are presented with analyses of three case studies in Glasgow, including a university campus area, and urban emissions scenarios. The existing campus district system involves 42 MW boiler capacity for heat supply and 3.35 MW electric power and heat supply with a combined heat and power system that is responsible for 80.97 kg carbon dioxide per operating hour at design conditions. The system may shift towards carbon neutrality if the combined heat and power system capacity increases to at least 27.3 MW electric power and the boiler is eventually banned. A potential expansion of the district network with solar prosumer buildings indicates that the optimum number of Exergy Stars as a new rating is four out of five when embodiments for solar prosumer buildings are considered. Urban emissions scenarios for Glasgow indicate about 20 MtCO(2)eq of urban consumption-based emissions in 2020 that are analyzed up to 2030 and 2050 under different decarbonization scenarios. Remaining urban emissions are linked to inefficiencies where exergy mismatches cause emissions responsibilities in the energy system. In comparison to the decarbonization index in the urban emissions scenarios for Glasgow, the increased exergy match at 0.87 is closest to its 2045-year value in the renewable energy based green-growth scenario. The results are useful for guiding other urban areas to embark on an effective approach for mitigation and bring society to a better balance with the planet. Districts and cities can utilize these metrics to upscale climate mitigation and minimize emissions more rapidly.
+C1 [Kilkis, Birol] Ostim Tech Univ, Mech Engn Dept, TR-06374 Ankara, Turkiye.
+   [Kilkis, Siir] Sci & Technol Res Council Turkey, Ataturk Bulvari 221, TR-06100 Ankara, Turkiye.
+   [Kilkis, Siir] Univ Mahallesi, Middle East Tech Univ, Dumlupinar Bulvari 1, TR-06800 Ankara, Turkiye.
+C3 Ostim Technical University; Turkiye Bilimsel ve Teknolojik Arastirma
+   Kurumu (TUBITAK); Middle East Technical University; Ministry of Energy &
+   Natural Resources - Turkey
+RP Kilkis, B (corresponding author), Ostim Tech Univ, Mech Engn Dept, TR-06374 Ankara, Turkiye.
+EM birol.kilkis@ostimteknik.edu; siir.kilkis@tubitak.gov.tr
+RI KILKIS, Siir/E-5934-2015; /AAJ-2321-2020
+OI KILKIS, Siir/0000-0003-3466-3593; 
+CR Atikkalp E, 2023, J BUILD ENG, V68, DOI 10.1016/j.jobe.2023.106095
+   Ahmadi MM, 2022, RENEW ENERG, V197, P747, DOI 10.1016/j.renene.2022.07.142
+   Akbar D, 2024, ENERG EFFIC, V17, DOI 10.1007/s12053-023-10184-8
+   Alabbasi A, 2024, ENERGY, V304, DOI 10.1016/j.energy.2024.131999
+   [Anonymous], 2024, Goggle Earth
+   Bogdanov D, 2021, ENERGY, V227, DOI 10.1016/j.energy.2021.120467
+   Bogdanovics R, 2024, ENERGY, V298, DOI 10.1016/j.energy.2024.131260
+   Büyükalaca O, 2001, APPL ENERG, V69, P269, DOI 10.1016/S0306-2619(01)00017-4
+   Cabeza L F., 2022, BUILDINGS CONTRIBUTI, DOI [DOI 10.1017/9781009157926.012, 10.1017/9781009157926.011, DOI 10.1017/9781009157926.011, DOI 10.1017/9781009157926, 10.1017/9781009157926]
+   Capone M, 2024, ENERGY, V302, DOI 10.1016/j.energy.2024.131871
+   Chen S, 2019, ENERGIES, V12, DOI 10.3390/en12183408
+   City Council of Glasgow, Energy and Carbon Master Plan, Sustainable Glasgow
+   Crippa M, 2021, ENVIRON RES LETT, V16, DOI 10.1088/1748-9326/ac00e2
+   Economidou M, 2020, ENERG BUILDINGS, V225, DOI 10.1016/j.enbuild.2020.110322
+   European Commission, 2022, EU Mission on Climate-Neutral and Smart Cities
+   Gjoka K, 2024, ENERGY, V286, DOI 10.1016/j.energy.2023.129525
+   Harde H, 2017, GLOBAL PLANET CHANGE, V152, P19, DOI 10.1016/j.gloplacha.2017.02.009
+   Heat Glasgow, 2024, Work package content
+   Heat Glasgow, 2024, The project stage 1 feasibility study results
+   Hua PM, 2024, ENERGY, V289, DOI 10.1016/j.energy.2023.129866
+   IEA, 2023, Energy SystemTransport
+   IEA, 2023, Energy system/space cooling
+   IEA, 2023, Energy System/Buildings
+   Interreg D2Grids, 2021, 5th generation district heating and cooling showcased in Glasgow during COP26
+   Interreg D2Grids, 2023, Solar PV panels to supply electricity of the Glasgow heating and cooling grids
+   Interreg D2Grids, 2024, D2Grids, Rolling out 5th generation district heating and cooling
+   Isaac M, 2009, ENERG POLICY, V37, P507, DOI 10.1016/j.enpol.2008.09.051
+   Jansen S., 2019, Lowex communities-optimized performance of energy supply systems with exergy principles (annex 64)-final report
+   Khosravani A, 2024, ENERGY, V302, DOI 10.1016/j.energy.2024.131893
+   Kii M, 2021, NPJ URBAN SUSTAIN, V1, DOI 10.1038/s42949-020-00007-5
+   Kilkis B., 2022, IOP Conference Series: Earth and Environmental Science, DOI [10.1088/1755-1315/1085/1/012029, 10.1088/1755-1315/1085/1/012029]
+   Kilkis B, 2022, J SUSTAIN DEV ENERGY, V10, DOI 10.13044/j.sdewes.d10.0434
+   Kilkis B, 2020, 4 SEE SDEWES C SAR S
+   Kilkis B, 2024, Int J Glob Warming
+   Kilkis B, 2019, Sunr. Conc. Sol. Therm. Turkey
+   Kilkis B, 2023, ENERG CONVERS MAN-X, V20, DOI 10.1016/j.ecmx.2023.100439
+   Kilkis B, 2023, ASHRAE TRAN, V129, P782
+   Kilkis B, 2022, ENERGY, V256, DOI 10.1016/j.energy.2022.124442
+   Kilkis B, 2021, ENERGY, V236, DOI 10.1016/j.energy.2021.121339
+   Kilkis B, 2021, ENERGIES, V14, DOI 10.3390/en14175398
+   Kilkis B, 2020, THERM SCI, V24, P3685, DOI 10.2298/TSCI200412287K
+   Kilkis B, 2020, J SUSTAIN DEV ENERGY, V8, P815, DOI 10.13044/j.sdewes.d7.0316
+   Kilkis B, 2020, SOL ENERGY, V200, P89, DOI 10.1016/j.solener.2019.10.075
+   Kilkis S., 2011, A Rational Exergy Management Model to Curb CO2 Emissions in the Exergy-Aware Built Environments of the Future
+   Kilkis S, 2008, 9 IEA HEAT PUMP C 20
+   Kilkis S, 2022, RENEW SUST ENERG REV, V167, DOI 10.1016/j.rser.2022.112733
+   Kilkis S, 2019, ENERGY, V179, P392, DOI 10.1016/j.energy.2019.04.065
+   Kilkis S, 2017, J SUSTAIN DEV ENERGY, V5, P101, DOI 10.13044/j.sdewes.d5.0136
+   Kilkis S, 2015, ENERGY, V92, P515, DOI 10.1016/j.energy.2015.02.009
+   Kilkis S, 2014, ENERG CONVERS MANAGE, V87, P1077, DOI 10.1016/j.enconman.2014.05.014
+   Kilkis S, 2012, ENERG CONVERS MANAGE, V63, P208, DOI 10.1016/j.enconman.2012.02.029
+   Kilpatrick R, 2023, Developing district heating systems
+   Kuntuarova S, 2024, ENERGY, V305, DOI 10.1016/j.energy.2024.132189
+   Lagoeiro H, 2024, ENERGY, V304, DOI 10.1016/j.energy.2024.132190
+   Lund H, 2024, Renewable energy systems: a smart energy systems approach to the choice and modeling of fully decarbonized societies, DOI [10.1016/C2022-0-02551-4, DOI 10.1016/C2022-0-02551-4]
+   Lund H, 2018, ENERGY, V151, P94, DOI 10.1016/j.energy.2018.03.010
+   Luo HZ, 2024, ENERGY, V305, DOI 10.1016/j.energy.2024.131722
+   McConkey A, 2014, REFR SCI T, V2014, P631
+   Moran D, 2018, ENVIRON RES LETT, V13, DOI 10.1088/1748-9326/aac72a
+   Munc V, 2024, ENERGY, V304, DOI 10.1016/j.energy.2024.132191
+   NASA, 2023, Earth orbit environmental heating
+   NASA SEDAC, 2024, Environmental Sustainability Index (ESI)
+   NeoCarbon, 2024, Upgrading industries to negative emissions
+   Nielsen S, 2012, ENERGY, V48, P23, DOI 10.1016/j.energy.2012.04.012
+   Petersen NH, 2024, ENERGY, V289, DOI 10.1016/j.energy.2023.129733
+   Prando D, 2015, SCI TECHNOL BUILT EN, V21, P876, DOI 10.1080/23744731.2015.1040343
+   Sady H, 2024, ENERGY, V294, DOI 10.1016/j.energy.2024.130703
+   Schmidt D, 2011, IEA ECBCS Annex 49 Final Report: Low Exergy Systems for High-Performance Buildings and Communities
+   Scottish Government, 2020, Scotland heat map: information
+   Sondergaard HAN, 2024, ENERGY, V302, DOI 10.1016/j.energy.2024.131766
+   Stock J, 2024, ENERGY, V303, DOI 10.1016/j.energy.2024.131872
+   Stockholm Exergi, 2023, This is how district heating contributes to a sustainable city
+   The Engineering Toolbox, Adiabatic Flame Temperatures
+   Trabert U, 2024, ENERGY, V301, DOI 10.1016/j.energy.2024.131690
+   UNEP (United Nations Environment Programme), 2024, Cities and climate change
+   van der Leer J, 2023, ENERGY RES SOC SCI, V101, DOI 10.1016/j.erss.2023.103118
+   van Vuuren DP, 2017, GLOBAL ENVIRON CHANG, V42, P237, DOI 10.1016/j.gloenvcha.2016.05.008
+   van Vuuren DP, 2014, CLIMATIC CHANGE, V122, P373, DOI 10.1007/s10584-013-0906-1
+   Vannahme A, 2024, ENERGY, V297, DOI 10.1016/j.energy.2024.131226
+   Wu JN, 2020, ENERGY, V206, DOI 10.1016/j.energy.2020.118246
+   Xu H, 2024, ENERGY, V304, DOI 10.1016/j.energy.2024.131970
+   Yang TR, 2024, ENERGY, V305, DOI 10.1016/j.energy.2024.132334
+   Yuan M, 2024, ENERGY, V294, DOI 10.1016/j.energy.2024.130788
+   Zhang H, 2024, ENERGY, V304, DOI 10.1016/j.energy.2024.132049
+   Zhang YC, 2022, ENERG CONVERS MANAGE, V268, DOI 10.1016/j.enconman.2022.116038
+   Zhu TT, 2024, ENERGY, V305, DOI 10.1016/j.energy.2024.132292
+NR 86
+TC 5
+Z9 6
+U1 1
+U2 12
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0360-5442
+EI 1873-6785
+J9 ENERGY
+JI Energy
+PD NOV 30
+PY 2024
+VL 310
+AR 132622
+DI 10.1016/j.energy.2024.132622
+EA SEP 2024
+PG 19
+WC Thermodynamics; Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Thermodynamics; Energy & Fuels
+GA H0Z1Q
+UT WOS:001320803100001
+OA Green Submitted
+DA 2026-11-18
+ER
+
+PT J
+AU Chen, BW
+   Wei, XY
+   Lou, SH
+   Zhang, HF
+   Ngan, IH
+   Wong, KU
+AF Chen, Bowen
+   Wei, Xiaoyu
+   Lou, Shenghua
+   Zhang, Hongfeng
+   Ngan, Iek Hang
+   Wong, Kei Un
+TI Governing Collaborative Technological Innovation for Net-Zero Transition
+   in Micro-Jurisdictions: Evidence from Macao's New Qualitative
+   Productivity Framework
+SO SUSTAINABILITY
+LA English
+DT Article
+DE collaborative innovation; net-zero emissions; green innovation;
+   decarbonization; Macao's technological ecosystem; new qualitative
+   productivity; polycentric governance
+ID HIGH-TECH; GROWTH; MODEL
+AB Against the backdrop of China's dual-carbon goals and the global push toward net-zero emissions, Macao faces not only an innovation deficit but also the urgent need to reconfigure its economic structure toward green and low-carbon development. This study investigates collaborative innovation mechanisms within Macao's technological ecosystem through the lens of new qualitative productivity, a paradigm emphasizing structural optimization and systemic innovation capacity. As a micro-jurisdiction within the Guangdong-Hong Kong-Macao Greater Bay Area (GBA), Macao faces challenges due to its tourism-dependent economy and spatial constraints. Employing a qualitative methodology grounded in collaborative governance theory, the research combines theoretical framework construction with empirical case studies of technology enterprises, notably Enterprise B, to analyze stakeholder interactions, resource integration, and institutional dynamics. This study examines how collaborative technological innovation governance in a micro-jurisdiction can underpin net-zero and green supply chain transitions by mobilizing cross-border resources and institutional synergies. Key findings reveal a polycentric governance model involving government, enterprises, academic institutions, and civil society organizations. This model leverages cross-border synergies, platformization, and adaptive recalibration to overcome structural limitations. Results highlight tripartite drivers-policy incentives, market forces, and corporate strategies-that enhance innovation throughput. Despite advancements in institutional coordination, challenges persist, including low enterprise absorption of government funding, talent attrition, and fragmented academic-industrial linkages. The study proposes strategic recalibrations, such as refining policy architectures, strengthening industry-academia-research symbiosis, and optimizing transnational collaboration through Macao's Lusophone networks. The findings provide governance insights for micro-jurisdictions seeking to align new qualitative productivity with decarbonization, renewable energy integration, and participation in regional green supply chains.
+C1 [Chen, Bowen; Lou, Shenghua; Zhang, Hongfeng; Ngan, Iek Hang; Wong, Kei Un] Macao Polytech Univ, Fac Humanities & Social Sci, Macau 999078, Peoples R China.
+   [Wei, Xiaoyu] Beijing Inst Technol, Sch Appl Sci & Civil Engn, Zhuhai 519088, Peoples R China.
+C3 Macao Polytechnic University; Beijing Institute of Technology
+RP Lou, SH (corresponding author), Macao Polytech Univ, Fac Humanities & Social Sci, Macau 999078, Peoples R China.; Wei, XY (corresponding author), Beijing Inst Technol, Sch Appl Sci & Civil Engn, Zhuhai 519088, Peoples R China.
+EM hbfcwxy@163.com; shlou@mpu.edu.mo; hfengzhang@mpu.edu.mo
+RI ZHANG, HONGFENG/ABG-3102-2021
+FU Macao Polytechnic University [RP/FCHS-02/2025]; Macao Foundation
+   Academic Research Programme [0611/DGAF/2025]; Philosophy and Social
+   Science Planning Project of Guangdong Province, China [GD22XJY16]
+FX This research was supported by the 2025 Research Project of the Research
+   Office of the Central People's Government Liaison Office in the Macao
+   Special Administrative Region, "A Systematic Review of the Legal
+   Framework for Science and Technology Innovation in Macao"; the Macao
+   Foundation Academic Research Programme (Approval No. 0611/DGAF/2025), "A
+   Study on the Practical Pathways of Collaborative Science and Technology
+   Innovation in the Guangdong-Macao In-Depth Cooperation Zone in Hengqin";
+   the Philosophy and Social Science Planning Project of Guangdong
+   Province, China (Grant No. GD22XJY16) and the Macao Polytechnic
+   University (RP/FCHS-02/2025).
+CR Agranoff R., 2003, COLLABORATIVE PUBLIC
+   Ansell C, 2008, J PUBL ADM RES THEOR, V18, P543, DOI 10.1093/jopart/mum032
+   Bao LP, 2024, J KNOWL ECON, DOI 10.1007/s13132-024-02315-y
+   Bianchini S, 2023, ENVIRON RESOUR ECON, V84, P877, DOI 10.1007/s10640-022-00741-7
+   Borrás S, 2013, TECHNOL FORECAST SOC, V80, P1513, DOI 10.1016/j.techfore.2013.03.002
+   Bradley S, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su142315566
+   Cahyono Y., 2026, J LAW POLICY GOV, V1, P14
+   Cai KH, 2022, ENVIRON IMPACT ASSES, V93, DOI 10.1016/j.eiar.2021.106717
+   Callens C, 2022, PUBLIC POLICY ADMIN, DOI 10.1177/09520767221135686
+   CHAKRABARTI AK, 1987, TECHNOVATION, V6, P103, DOI 10.1016/0166-4972(87)90014-9
+   Chen CQ, 2021, REV DEV ECON, V25, P2433, DOI 10.1111/rode.12789
+   Chen SY, 2014, ENERG ECON, V44, P89, DOI 10.1016/j.eneco.2014.04.002
+   Chen W, 2024, BUS STRATEG ENVIRON, V33, P3832, DOI 10.1002/bse.3672
+   Chen XL, 2024, J INFRASTRUCT POLICY, V8, P4229, DOI [10.24294/jipd.v8i5.4229, 10.24294/jipd.v8i5.4229, DOI 10.24294/JIPD.V8I5.4229]
+   Chesbrough H, 2006, R&D MANAGE, V36, P229, DOI 10.1111/j.1467-9310.2006.00428.x
+   Chu SH, 2017, 2017 4TH INTERNATIONAL CONFERENCE ON INDUSTRIAL ECONOMICS SYSTEM AND INDUSTRIAL SECURITY ENGINEERING (IEIS)
+   Chursin AA, 2022, J KNOWL ECON, V13, P264, DOI 10.1007/s13132-020-00715-4
+   Cinar E, 2023, GOVERNANCE, V36, P379, DOI 10.1111/gove.12673
+   CORDEN WM, 1982, ECON J, V92, P825, DOI 10.2307/2232670
+   Djalil MA, 2025, Revista de Gestão Social e Ambiental, V19, pe010755, DOI [10.24857/rgsa.v19n1-030, 10.24857/rgsa.v19n1-030, DOI 10.24857/RGSA.V19N1-030]
+   dos Santos P. P., 2023, PORTUGAL LU SOPHONE, P535
+   Du MZ, 2022, J ENVIRON PLANN MAN, V65, P1727, DOI 10.1080/09640568.2021.1945552
+   Emerson K, 2012, J PUBL ADM RES THEOR, V22, P1, DOI 10.1093/jopart/mur011
+   Fang D, 2024, RESOUR POLICY, V88, DOI 10.1016/j.resourpol.2023.104501
+   Fu L., 2024, Rev. Ind. Econ, V4, P5
+   Garcia R, 2002, J PROD INNOVAT MANAG, V19, P110, DOI 10.1016/S0737-6782(01)00132-1
+   Goldsmith S., 2004, GOVERNING NETWORK NE
+   Gontareva I, 2022, Eastern-European Journal of Enterprise Technologies, V1, P59, DOI [10.15587/1729-4061.2022.251799, 10.15587/1729-4061.2022.251799, DOI 10.15587/1729-4061.2022.251799]
+   Guan JC, 2005, INT J TECHNOL MANAGE, V32, P225, DOI 10.1504/IJTM.2005.007331
+   He YJ, 2025, J URBAN AFF, V47, P1309, DOI 10.1080/07352166.2023.2211274
+   Huxham Chris., 2000, PUBLIC MANAGEMENT IN, V2, P337, DOI [DOI 10.1080/14719030000000021, 10.1080/14719030000000021]
+   Jin M., 2025, RES CONSTRUCTION MOD, DOI [10.2139/ssrn.5087551, DOI 10.2139/SSRN.5087551]
+   Jung J, 2017, J REGIONAL SCI, V57, P266, DOI 10.1111/jors.12304
+   Lang A, 2019, ADMIN SOC, V51, P272, DOI 10.1177/0095399716664163
+   Li JR, 2024, SUSTAINABILITY-BASEL, V16, DOI 10.3390/su16114843
+   Liu Chengkun, 2022, Bus Econ, P1, DOI [10.1057/s11369-022-00260-9, 10.1057/s11369-022-00260-9]
+   Liu K, 2025, SUSTAINABILITY-BASEL, V17, DOI 10.3390/su17062666
+   Liu LJ, 2023, J ENTERP INF MANAG, V36, P553, DOI 10.1108/JEIM-01-2022-0033
+   Lopes AV, 2022, INT REV ADM SCI, V88, P114, DOI 10.1177/0020852319893444
+   Mao QL, 2018, REV DEV ECON, V22, P685, DOI 10.1111/rode.12361
+   Margerum RD, 2002, J PLAN EDUC RES, V21, P237, DOI 10.1177/0739456X0202100302
+   Mariani L, 2022, J BUS ETHICS, V180, P1075, DOI 10.1007/s10551-022-05193-z
+   McAdam M, 2008, TECHNOVATION, V28, P277, DOI 10.1016/j.technovation.2007.07.012
+   Midgley G, 2021, SYST RES BEHAV SCI, V38, P635, DOI 10.1002/sres.2819
+   Nabatchi T., 2015, COLLABORATIVE GOVERN
+   Paraskevopoulou E, 2012, RES POLICY, V41, P1058, DOI 10.1016/j.respol.2012.03.018
+   Phillips R., 2003, STAKEHOLDER THEORY O
+   Rosenberg N., 1984, TECHNOL CULT, V25, P165, DOI [10.2307/3104626, DOI 10.2307/3104626]
+   Schilling M.A., 2016, STRATEG MANAG
+   Schot J, 2018, RES POLICY, V47, P1554, DOI 10.1016/j.respol.2018.08.011
+   Shen F, 2021, J ENVIRON MANAGE, V292, DOI 10.1016/j.jenvman.2021.112765
+   Sheng EL, 2023, CITIES, V140, DOI 10.1016/j.cities.2023.104431
+   Sheng MJ, 2018, CITIES, V75, P72, DOI 10.1016/j.cities.2018.01.003
+   Sheng N, 2017, ISL STUD J, V12, P199, DOI 10.24043/isj.25
+   Song XM, 1998, J PROD INNOVAT MANAG, V15, P124, DOI 10.1016/S0737-6782(97)00077-5
+   Stojcic N, 2021, J TECHNOL TRANSFER, V46, P531, DOI 10.1007/s10961-020-09792-8
+   Teng Y, 2026, ENERGY GEOSCI, V7, DOI 10.1016/j.engeos.2025.100437
+   Trein P, 2025, GOV INFORM Q, V42, DOI 10.1016/j.giq.2025.102080
+   Tseng FC, 2020, J TECHNOL TRANSFER, V45, P560, DOI 10.1007/s10961-018-9656-6
+   Vaivode I, 2015, PROCD SOC BEHV, V213, P1063, DOI 10.1016/j.sbspro.2015.11.526
+   van Gestel N, 2021, POLICY POLIT, V49, P249, DOI 10.1332/030557321X16123785900606
+   Vivona R, 2023, J TECHNOL TRANSFER, V48, P873, DOI 10.1007/s10961-022-09933-1
+   Wang G, 2026, PUBLIC MANAG REV, V28, P307, DOI 10.1080/14719037.2024.2437527
+   Wang SF, 2025, RENEW ENERG, V245, DOI 10.1016/j.renene.2025.122855
+   Wang X.H., 2024, Ph.D. Thesis
+   Wang X, 2018, SUSTAINABILITY-BASEL, V10, DOI 10.3390/su10041243
+   Wang YF, 2024, COMPUT IND ENG, V190, DOI 10.1016/j.cie.2024.110003
+   Welsh M, 2014, GEOGR J, V180, P15, DOI 10.1111/geoj.12012
+   Youtie J, 2008, RES POLICY, V37, P1188, DOI 10.1016/j.respol.2008.04.012
+   Yu LY, 2024, J CLEAN PROD, V476, DOI 10.1016/j.jclepro.2024.143787
+   Yu X, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12020624
+   Yuan N, 2024, TECHNOL FORECAST SOC, V206, DOI 10.1016/j.techfore.2024.123508
+   Zhao X, 2024, SYSTEMS-BASEL, V12, DOI 10.3390/systems12120553
+NR 73
+TC 0
+Z9 0
+U1 5
+U2 10
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD FEB 2
+PY 2026
+VL 18
+IS 3
+AR 1509
+DI 10.3390/su18031509
+PG 21
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA DO1UA
+UT WOS:001688078900001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Tafone, A
+   Thangavelu, SR
+   Morita, S
+   Romagnoli, A
+AF Tafone, Alessio
+   Thangavelu, Sundar Raj
+   Morita, Shigenori
+   Romagnoli, Alessandro
+TI Multi-objective design optimization of cryo-polygeneration systems for
+   urban microgrids: Balancing cost-effectiveness and sustainability
+SO ENERGY
+LA English
+DT Article
+DE Polygeneration; Design optimization; Multiple business goals; Electrical
+   energy storage; Thermal energy storage; Renewables
+AB Small- and medium-scale polygeneration systems provide multiple energy services to urban districts, including business parks, universities, and hospitals, offering significant energy, economic, and environmental benefits. These systems enhance energy efficiency, reduce cost, and lower emissions, especially in tropical urban areas with year-round cooling demand. This paper presents a multi-objective design methodology for polygeneration systems in tropical climates, integrating distributed energy technologies such as medium-scale gas turbines, solar photovoltaic, chillers, and energy storage. The proposed methodology adopts optimization approach to determine the optimal configuration and capacities of distributed energy systems to achieve various business goals, such as economic and sustainability objectives. The multi-objective design methodology employs a three-level optimization approach: simulation using the Transient System Simulation Tool, Pareto-based search conducted in Matrix Laboratory software, and an interface connecting the simulation tool with the optimization platform. This process generates a Pareto front of design solutions, balancing economic and environmental objectives. The proposed design methodology was applied to a case study of a polygeneration system at the Nanyang Technological University campus in Singapore, optimized across four superstructure configurations. Results show significant reductions in energy costs and CO2 emissions compared to the baseline, with a comparative analysis of various scenarios. The findings provide a comprehensive view of design options, allowing energy experts to balance economic and sustainability objectives for optimal system performance.
+C1 [Tafone, Alessio] Nanyang Technol Univ, Surbana Jurong NTU Corp Lab, Singapore, Singapore.
+   [Thangavelu, Sundar Raj] Nanyang Technol Univ, Energy Res Inst, Singapore, Singapore.
+   [Morita, Shigenori] Surbana Jurong Pte Ltd, Singapore, Singapore.
+   [Romagnoli, Alessandro] Nanyang Technol Univ, Sch Mech & Aerosp Engn, Singapore, Singapore.
+C3 Nanyang Technological University; Nanyang Technological University;
+   Nanyang Technological University
+RP Thangavelu, SR (corresponding author), Nanyang Technol Univ, Energy Res Inst, Singapore, Singapore.
+EM sundar.rt@ntu.edu.sg
+RI Romagnoli, Alessandro/N-1975-2014; /ABJ-1211-2022; THANGAVELU, SUNDAR
+   RAJ/MSZ-3782-2025
+OI THANGAVELU, SUNDAR RAJ/0000-0001-6109-2357
+FU RIE2020 Industry Alignment Fund - Industry Collaboration Projects
+   (IAF-ICP) Funding Initiative
+FX This study is supported under the RIE2020 Industry Alignment Fund -
+   Industry Collaboration Projects (IAF-ICP) Funding Initiative, as well as
+   cash and in-kind contribution from Surbana Jurong Pte Ltd.
+CR Aflaki A, 2017, CITIES, V62, P131, DOI 10.1016/j.cities.2016.09.003
+   Ahmadi P, 2012, ENERGY, V46, P21, DOI 10.1016/j.energy.2012.02.005
+   Alex Mengden, 2024, Carbon taxes in Europe
+   [Anonymous], 2012, Transient System Simulation Tool
+   [Anonymous], 2024, Tariff Information
+   [Anonymous], 2018, RENEWABLE POWER GENE, DOI DOI 10.26180/5EDDB6216-35F
+   Atienza-Márquez A, 2020, THERM SCI ENG PROG, V20, DOI 10.1016/j.tsep.2020.100677
+   bakerhughes, NovaLT5 | baker hughes
+   Cabral C, 2021, ENERGY, V234, DOI 10.1016/j.energy.2021.121302
+   Cimmino L, 2024, RENEW ENERG, V236, DOI 10.1016/j.renene.2024.121438
+   Comodi G, 2017, ENERGY, V121, P676, DOI 10.1016/j.energy.2017.01.038
+   DeForest N, 2014, APPL ENERG, V119, P488, DOI 10.1016/j.apenergy.2014.01.047
+   dnv, LNG as marine fuel-DNV
+   Dominkovic DF, 2017, APPL ENERG, V208, P49, DOI 10.1016/j.apenergy.2017.09.052
+   Dong J, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su131810173
+   DOWFROST, 2024, Heat Transfer Fluid
+   Duffie JA, 2013, SOLAR ENGINEERING OF THERMAL PROCESSES, 4TH EDITION, P1, DOI 10.1002/9781118671603
+   Electricity maps, About Us
+   Energy Market Authority, Grid emission factor
+   Energy Market Authority, 2024, Singapore energy statistics 2024
+   Froggatt A, 2020, DECENTRALISED ENERGY, P1, DOI 10.5334/bcf
+   Gabrielli P, 2018, APPL ENERG, V219, P408, DOI 10.1016/j.apenergy.2017.07.142
+   greenplan.gov, Singapore green plan 2030
+   Gu W, 2014, INT J ELEC POWER, V54, P26, DOI 10.1016/j.ijepes.2013.06.028
+   Jana K, 2017, APPL ENERG, V202, P88, DOI 10.1016/j.apenergy.2017.05.129
+   Kumar GP, 2023, ENERGY, V262, DOI 10.1016/j.energy.2022.125300
+   Lei M, 2024, ENERGY, V307, DOI 10.1016/j.energy.2024.132728
+   Liu Y, 2015, APPL ENERG, V141, P96, DOI 10.1016/j.apenergy.2014.12.032
+   Masip X, 2020, ENERGIES, V13, DOI 10.3390/en13246576
+   Meiers J, 2024, Interfacing TRNSYS to MATLAB for building energy system optimization, DOI [10.20944/preprints202411.2027.v1, DOI 10.20944/PREPRINTS202411.2027.V1]
+   Mitterrutzner B, 2023, ENERGY, V284, DOI 10.1016/j.energy.2023.129252
+   Murugan S, 2016, RENEW SUST ENERG REV, V60, P1032, DOI 10.1016/j.rser.2016.01.127
+   National environment agency, 2023, Carbon tax
+   nea, NEA | carbon tax
+   ntu.edu, Cryo-Polygeneration | Surbana Jurong-NTU Corporate Laboratory | NTU Singapore
+   Pepermans G, 2005, ENERG POLICY, V33, P787, DOI 10.1016/j.enpol.2003.10.004
+   Pinto ES, 2022, ENERG BUILDINGS, V273, DOI 10.1016/j.enbuild.2022.112375
+   Raj TS, 2008, IND ENG CHEM RES, V47, P6661, DOI 10.1021/ie800153z
+   Raj TS, 2013, IND ENG CHEM RES, V52, P16267, DOI 10.1021/ie400742s
+   Ray A, 2018, CLEAN TECHNOL ENVIR, V20, P1323, DOI 10.1007/s10098-018-1562-y
+   Serra LM, 2009, ENERGY, V34, P575, DOI 10.1016/j.energy.2008.08.013
+   Sharma R, 2022, ENERGY, V258, DOI 10.1016/j.energy.2022.124869
+   Sigarchian SG, 2018, ENERGIES, V11, DOI 10.3390/en11051071
+   Sigarchian SG, 2018, ENERG CONVERS MANAGE, V163, P278, DOI 10.1016/j.enconman.2018.02.066
+   Tabriz ZH, 2024, INT J HYDROGEN ENERG, V58, P1486, DOI 10.1016/j.ijhydene.2024.01.350
+   Tafone A, 2023, 36 INT C EFF COST OP, P3171
+   Tafone A, 2023, APPL ENERG, V330, DOI 10.1016/j.apenergy.2022.119916
+   Thangavelu SR, 2025, APPL ENERG, V383, DOI 10.1016/j.apenergy.2025.125361
+   Thangavelu SR, 2022, 2022 6TH INTERNATIONAL CONFERENCE ON GREEN ENERGY AND APPLICATIONS (ICGEA 2022), P86, DOI 10.1109/ICGEA54406.2022.9792003
+   Thangavelu SR, 2017, ENERGY, V123, P64, DOI 10.1016/j.energy.2017.01.116
+   Thangavelu SR, 2015, ENERGIES, V8, P10082, DOI 10.3390/en80910082
+   Thangavelu SR, 2015, APPL ENERG, V154, P959, DOI 10.1016/j.apenergy.2015.05.087
+   Wirtz M, 2021, ENERG CONVERS MANAGE, V240, DOI 10.1016/j.enconman.2021.114249
+   Wu ZC, 2024, ENERGY, V311, DOI 10.1016/j.energy.2024.133359
+NR 54
+TC 1
+Z9 1
+U1 0
+U2 10
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0360-5442
+EI 1873-6785
+J9 ENERGY
+JI Energy
+PD AUG 1
+PY 2025
+VL 328
+AR 136550
+DI 10.1016/j.energy.2025.136550
+EA MAY 2025
+PG 14
+WC Thermodynamics; Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Thermodynamics; Energy & Fuels
+GA 3JW3S
+UT WOS:001502089700004
+DA 2026-11-18
+ER
+
+PT J
+AU Kumar, S
+   Sami, S
+   Agarwal, S
+   Yadav, D
+AF Kumar, Sharad
+   Sami, Saif
+   Agarwal, Seema
+   Yadav, Dharmendra
+TI Sustainable fuzzy inventory model for deteriorating item with partial
+   backordering along with social and environmental responsibility under
+   the effect of learning
+SO ALEXANDRIA ENGINEERING JOURNAL
+LA English
+DT Article
+DE Preservation technology; Green technology; Carbon cap and tax; Learning
+   effect; Deterioration; Selling price and advertisement dependent
+   imprecise demand; Partial backlogging
+ID PRICE-DEPENDENT DEMAND; SUPPLY CHAIN; PRESERVATION TECHNOLOGY; HOLDING
+   COST; EOQ MODEL; MANAGEMENT
+AB Mitigating carbon emissions and waste, along with economic objectives, are the major concerns for businesses and industries today. Current studies have underlined the requirement to shift the company from entrepreneur to ecopreneur with three goals, i.e., social, economic, and environmental sustainability. This paper investigates an economic order quantity model for deteri-orating items with partial backordering on integrating the factors that affect the environment and society. Carbon emissions linked to operational activities of inventory can be reduced with the help of investment in green technology. Deterioration is controlled here with the help of investment in preservation technology. Dumping of waste without the proper mechanism has a hazardous effect on society. So, the cost is also included in this study to adopt the appropriate means to dispose of the wastage. Here, imprecise demand with selling price and advertisement cost-dependent demand is considered. This paper provides some theoretical results related to the concavity of the objective function and solution algorithm to obtain the optimal values of decision variables. A numerical analysis is presented to validate the model. Concavity is demonstrated graphically by considering the decision variables in a pair. Results indicate that as the capital investment in preservation tech-nology rises from 3 to 8 units, around 83% and 90% declines in deterioration rate and disposable cost are observed, respectively. Due to the investment in preservation technology, the disposable cost reduces and profit increases to a certain level. A decline of 4% in carbon footprints is observed due to enhancing the investment in green technology by 33%. In the end, sensitivity analysis has been performed and managerial insights have been provided.(c) 2022 THE AUTHORS. Published by Elsevier BV on behalf of Faculty of Engineering, Alexandria University. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/ licenses/by-nc-nd/4.0/).
+C1 [Kumar, Sharad; Agarwal, Seema] SSV Coll, Dept Math, Hapur, Uttar Pradesh, India.
+   [Sami, Saif] AI Yamamah Univ, Coll Business Adm, Riyadh, Saudi Arabia.
+   [Yadav, Dharmendra] Vardhaman Coll, Dept Math, Bijnor, Uttar Pradesh, India.
+C3 Al-Yamamah University
+RP Yadav, D (corresponding author), Vardhaman Coll, Dept Math, Bijnor, Uttar Pradesh, India.
+EM dharmendra.yadav@vcb.ac.in
+RI Yadav, Dharmendra/P-9999-2019
+OI Yadav, Dharmendra/0000-0002-8365-4899
+CR Akbar Shaikh Ali, 2017, International Journal of Logistics Systems and Management, V28, P375, DOI 10.1504/ijlsm.2017.086949
+   Alfares HK, 2016, COMPUT IND ENG, V94, P170, DOI 10.1016/j.cie.2016.02.009
+   Ali SS, 2021, MATHEMATICS-BASEL, V9, DOI 10.3390/math9172093
+   Aneja Sonal, 2021, Advances in Manufacturing and Industrial Engineering. Select Proceedings of ICAPIE 2019. Lecture Notes in Mechanical Engineering (LNME), P907, DOI 10.1007/978-981-15-8542-5_80
+   Çaliskan C, 2021, APPL MATH MODEL, V89, P1373, DOI 10.1016/j.apm.2020.08.037
+   Cambini A., 2008, Generalized convexity and optimization: Theory and applications, V616
+   Chen X, 2013, OPER RES LETT, V41, P172, DOI 10.1016/j.orl.2012.12.003
+   Choudhury KD, 2015, OPSEARCH, V52, P55, DOI 10.1007/s12597-013-0166-x
+   Daryanto Yosef, 2021, International Journal of Manufacturing Technology and Management, V35, P1, DOI [10.1504/ijmtm.2021.114697, 10.1504/IJMTM.2021.114697]
+   Das SK, 2023, ANN OPER RES, V324, P283, DOI [10.5089/9781513587905.001, 10.1007/s10479-020-03809-z]
+   Das SC, 2020, ALEX ENG J, V59, P1359, DOI 10.1016/j.aej.2020.03.006
+   Dong CW, 2016, ANN OPER RES, V240, P509, DOI 10.1007/s10479-013-1514-1
+   Garai A, 2022, J CLEAN PROD, V334, DOI 10.1016/j.jclepro.2021.129977
+   Ghosh S, 2022, COMPLEX INTELL SYST, V8, P4115, DOI 10.1007/s40747-022-00686-w
+   HARRIS FW, 1990, OPER RES, V38, P947, DOI 10.1287/opre.38.6.947
+   Hoen KMR, 2014, FLEX SERV MANUF J, V26, P170, DOI 10.1007/s10696-012-9151-6
+   Hovelaque V, 2015, INT J PROD ECON, V164, P285, DOI 10.1016/j.ijpe.2014.11.022
+   Jaber MY, 2019, APPL MATH MODEL, V75, P627, DOI 10.1016/j.apm.2019.05.042
+   Kaufmann A., 1985, Introduction to Fuzzy Arithmetic : Theory and Applications
+   Kazemi N, 2018, INT J SYST SCI-OPER, V5, P99, DOI 10.1080/23302674.2016.1240254
+   Kropat E, 2018, NUMER ALGEBR CONTROL, V8, P135, DOI 10.3934/naco.2018008
+   Kugele ASH, 2022, RAIRO-OPER RES, V56, P1013, DOI 10.1051/ro/2022028
+   Kumar S, 2022, RAIRO-OPER RES, V56, P831, DOI 10.1051/ro/2021189
+   Lin HJ, 2018, J APPL SCI ENG, V21, P291, DOI 10.6180/jase.201809_21(3).0001
+   Maity G, 2016, INT J COMPUT INT SYS, V9, P839, DOI 10.1080/18756891.2016.1237184
+   Mashud Abu Hashan Md, 2020, International Journal of Logistics Systems and Management, V36, P16
+   Mishra RK, 2022, ARAB J SCI ENG, V47, P3929, DOI 10.1007/s13369-021-06402-z
+   Mishra U, 2021, MATHEMATICS-BASEL, V9, DOI 10.3390/math9050495
+   Mishra U, 2021, J CLEAN PROD, V279, DOI 10.1016/j.jclepro.2020.123699
+   Mishra U, 2018, INT J MANAG SCI ENG, V13, P295, DOI 10.1080/17509653.2018.1445046
+   Mishra U, 2017, ANN OPER RES, V254, P165, DOI 10.1007/s10479-017-2419-1
+   Moon I., 2022, EUR J IND ENG
+   Nobil AH, 2019, ARAB J SCI ENG, V44, P2653, DOI 10.1007/s13369-018-3322-z
+   Palanivel M, 2015, INT J SYST SCI, V46, P1762, DOI 10.1080/00207721.2013.835001
+   Panda S, 2009, CENT EUR J OPER RES, V17, P31, DOI 10.1007/s10100-008-0073-z
+   Papargyropoulou E, 2016, WASTE MANAGE, V49, P326, DOI 10.1016/j.wasman.2016.01.017
+   Pervin M, 2018, ANN OPER RES, V260, P437, DOI 10.1007/s10479-016-2355-5
+   Pervin M, 2016, INT J MANAG SCI ENG, V11, P243, DOI 10.1080/17509653.2015.1081082
+   Rajan RS, 2017, J MANAG ANAL, V4, P159, DOI 10.1080/23270012.2017.1280423
+   San-José LA, 2015, OMEGA-INT J MANAGE S, V54, P147, DOI 10.1016/j.omega.2015.01.007
+   San-José LA, 2021, COMPUT OPER RES, V128, DOI 10.1016/j.cor.2020.105169
+   Sarkar B, 2022, EXPERT SYST APPL, V202, DOI 10.1016/j.eswa.2022.117154
+   Sarkar B, 2022, J CLEAN PROD, V332, DOI 10.1016/j.jclepro.2021.129813
+   Sarkar B, 2022, J CLEAN PROD, V332, DOI 10.1016/j.jclepro.2021.129869
+   Sarkar B, 2021, INT J PROD ECON, V231, DOI 10.1016/j.ijpe.2020.107867
+   Sarkar B, 2017, INT T OPER RES, V24, P1197, DOI 10.1111/itor.12177
+   Sarkar B, 2013, ECON MODEL, V30, P924, DOI 10.1016/j.econmod.2012.09.049
+   Sarkar M, 2019, ENERGIES, V12, DOI 10.3390/en12152857
+   Sepehri A, 2021, J CLEAN PROD, V310, DOI 10.1016/j.jclepro.2021.127332
+   Shah NH, 2013, OMEGA-INT J MANAGE S, V41, P421, DOI 10.1016/j.omega.2012.03.002
+   Shaikh AA, 2019, RAIRO-OPER RES, V53, P903, DOI 10.1051/ro/2017052
+   Shaikh AA, 2019, INT T OPER RES, V26, P1365, DOI 10.1111/itor.12632
+   Shastri Aditya, 2014, International Journal of Procurement Management, V7, P695, DOI 10.1504/IJPM.2014.064978
+   Shaw BK., 2020, Optim. Inventory Manag., P195, DOI [10.1007/978-981-13-9698-4_11., DOI 10.1007/978-981-13-9698-4_11.]
+   Sundararajan R, 2022, INT J SYST SCI-OPER, V9, P384, DOI 10.1080/23302674.2021.1905908
+   Taleizadeh AA, 2022, OPER RES-GER, V22, P4471, DOI 10.1007/s12351-021-00683-w
+   Taleizadeh AA, 2020, ANN OPER RES, V290, P95, DOI 10.1007/s10479-018-2968-y
+   Tayyab M, 2019, MATHEMATICS-BASEL, V7, DOI 10.3390/math7010013
+   Tirkolaee EB, 2021, SCI TOTAL ENVIRON, V756, DOI 10.1016/j.scitotenv.2020.143607
+   Tiwari S, 2019, J CLEAN PROD, V240, DOI 10.1016/j.jclepro.2019.118183
+   Xu XP, 2017, INT J PROD ECON, V183, P433, DOI 10.1016/j.ijpe.2016.08.029
+   Yadav D, 2021, International Journal of Applied and Computational Mathematics, V7, DOI [10.1007/s40819-021-00951-5, 10.1007/s40819-021-00951-5, DOI 10.1007/S40819-021-00951-5]
+   Yadav D, 2021, J CLEAN PROD, V297, DOI 10.1016/j.jclepro.2021.126298
+   Yadav D, 2016, COGENT ENG, V3, DOI 10.1080/23311916.2016.1272159
+   Yang CT, 2015, COMPUT IND ENG, V87, P356, DOI 10.1016/j.cie.2015.05.027
+   Zhang JX, 2015, OMEGA-INT J MANAGE S, V56, P37, DOI 10.1016/j.omega.2015.03.004
+   Zimmermann HJ, 1996, 1996 BIENNIAL CONFERENCE OF THE NORTH AMERICAN FUZZY INFORMATION PROCESSING SOCIETY - NAFIPS, P65, DOI 10.1109/NAFIPS.1996.534705
+NR 67
+TC 37
+Z9 43
+U1 0
+U2 10
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 1110-0168
+EI 2090-2670
+J9 ALEX ENG J
+JI Alex. Eng. J.
+PD APR 15
+PY 2023
+VL 69
+BP 221
+EP 241
+DI 10.1016/j.aej.2022.11.023
+EA FEB 2023
+PG 21
+WC Engineering, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering
+GA 9S2XN
+UT WOS:000946209500001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Jin, HM
+   Li, H
+   Zhao, TB
+   Pang, Y
+AF Jin, Hongmei
+   Li, Hui
+   Zhao, Tengbiao
+   Pang, Yu
+TI Role of the sharing economy in the achievement of energy efficiency and
+   sustainable economic development: Evidence from China
+SO JOURNAL OF INNOVATION & KNOWLEDGE
+LA English
+DT Article
+DE Sharing economy; Sustainable economic development; Exports; Population
+   growth; Energy efficiency
+ID CO2 EMISSIONS; GROWTH; CONSUMPTION; FUTURE; UNIVERSITY; IMPACT; TRADE
+AB Globally, the sharing economy is considered a significant factor in achieving energy efficiency and sustain-able economic development (SED) which needs regulatory and academic focus. This article investigates the impact of the sharing economy, including sharing economy users and sharing economy values, on efficient energy use and SED in China. The research uses exports, population growth, and foreign direct investment (FDI) as control variables. The article uses secondary data extracted from Statista, the sustainable develop-ment solution network, and World Development Indicators (WDI), from 1986 to 2020. The research applies the nonlinear autoregressive distributed lagged (NARDL) model to examine the associations among the vari-ables. The results reveal that sharing economy users, sharing economy values, exports, population growth, and FDI have a positive association with efficient energy use and SED in China. This article guides policy-makers establishing policies related to the achievement of SED and energy efficiency using the sharing econ-omy. Governments, in particular, are recommended to actively encourage the growth of the sharing economy and create governance structures that support this growth.& COPY; 2023 The Authors. Published by Elsevier Espana, S.L.U. on behalf of Journal of Innovation & Knowledge. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/)
+C1 [Jin, Hongmei; Li, Hui; Zhao, Tengbiao] Seoul Sch Integrated Sci & Technol, Seoul 03767, South Korea.
+   [Pang, Yu] Hebei GEO Univ, Sch Management, Shijiazhuang 050031, Peoples R China.
+   [Pang, Yu] Hebei GEO Univ, Res Ctr Nat Resources Assets, Shijiazhuang 050031, Peoples R China.
+   [Pang, Yu] Hebei Prov Mineral Resources Dev & Management & Tr, Shijiazhuang 050031, Peoples R China.
+C3 Hebei GEO University; Hebei GEO University
+RP Pang, Y (corresponding author), Hebei GEO Univ, Sch Management, Shijiazhuang 050031, Peoples R China.; Pang, Y (corresponding author), Hebei GEO Univ, Res Ctr Nat Resources Assets, Shijiazhuang 050031, Peoples R China.; Pang, Y (corresponding author), Hebei Prov Mineral Resources Dev & Management & Tr, Shijiazhuang 050031, Peoples R China.
+EM pangyu@hgu.edu.cn
+FU Humanities Youth Top-notch Project of Hebei Education Department
+   [BJ2020066]
+FX This paper was supported by the Humanities Youth Top-notch Project of
+   Hebei Education Department (Grant No.: BJ2020066) .
+CR Akalpler E, 2019, ENERGY, V168, P1081, DOI 10.1016/j.energy.2018.12.012
+   Al-masaeed S, 2021, CROAT INT RELAT REV, V27, P32, DOI DOI 10.2478/CIRR-2021-0001
+   Al-Shammari M M., 2021, International Journal of EBusiness and EGovernment Studies, V13, P1, DOI [10.1177/18479790211072373, DOI 10.1177/18479790211072373]
+   Ashraf SA, 2021, SCI TOTAL ENVIRON, V768, DOI 10.1016/j.scitotenv.2021.144990
+   Boar A, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12176744
+   Caffaro F, 2019, SUSTAIN DEV, V27, P1049, DOI 10.1002/sd.1956
+   Cheng MM, 2016, INT J HOSP MANAG, V57, P60, DOI 10.1016/j.ijhm.2016.06.003
+   Curtis SK, 2020, J CLEAN PROD, V266, DOI 10.1016/j.jclepro.2020.121519
+   Curtis SK, 2019, SUSTAINABILITY-BASEL, V11, DOI 10.3390/su11030567
+   Darity W Jr, 2021, CONTEMP ECON POLICY, V39, P494, DOI 10.1111/coep.12476
+   Dong KY, 2018, ENERG ECON, V75, P180, DOI 10.1016/j.eneco.2018.08.017
+   Faran M, 2021, EURASIAN J EDUC RES, P36, DOI 10.14689/ejer.2021.95.3
+   Filipovic S, 2019, ENERGY RES SOC SCI, V58, DOI 10.1016/j.erss.2019.101258
+   Frenken K, 2017, PHILOS T R SOC A, V375, DOI 10.1098/rsta.2016.0367
+   Gazzola P, 2019, CORP SOC RESP ENV MA, V26, P741, DOI 10.1002/csr.1715
+   Ge J, 2018, J BUILD ENG, V18, P321, DOI 10.1016/j.jobe.2018.03.022
+   Geissinger A, 2019, J CLEAN PROD, V206, P419, DOI 10.1016/j.jclepro.2018.09.196
+   Gold L., 2003, Int J Entrepreneurial Behav Res, V9, P166, DOI [10.1108/13552550310488910, DOI 10.1108/13552550310488910]
+   Govindan K, 2020, INT J PROD ECON, V227, DOI 10.1016/j.ijpe.2019.107575
+   Handoyo E., 2021, EDUC SCI-THEOR PRACT, V21, P138
+   Hao JJ, 2022, INZ EKON, V33, P47, DOI 10.5755/j01.ee.33.1.25899
+   Harun SA, 2022, Asian Economic and Financial Review, V12, P212, DOI [10.55493/5002.v12i3.4463, 10.55493/5002.v12i3.4463]
+   Henni S, 2021, APPL ENERG, V301, DOI 10.1016/j.apenergy.2021.117351
+   Hidayat Z., 2021, 2 SE AS AC FOR SUST
+   Hu JY, 2019, RESOUR CONSERV RECY, V149, P177, DOI 10.1016/j.resconrec.2019.05.042
+   Hussain S, 2021, ASIAN J ECON EMPIR R, V8, P58, DOI [10.20448/journal.501.2021.82.58.66, 10.20448/journal.501.2021.82.58.66, DOI 10.20448/JOURNAL.501.2021.82.58.66]
+   Ibrahim C, 2021, CONTEMP ECON, V15, P187, DOI 10.5709/ce.1897-9254.443
+   Jabbour CJC, 2020, RESOUR POLICY, V66, DOI 10.1016/j.resourpol.2020.101596
+   Jedrzejczyk W, 2021, CONTEMP ECON, V15, P457, DOI 10.5709/ce.1897-9254.460
+   Jeffrey A, 2021, EUR J PHILOS RELIG, V13, P25, DOI 10.24204/EJPR.V13I1.2884
+   Jelinkova M, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13179886
+   Jermsittiparsert K., 2021, INT J EC FINANCE STU, V13, P1, DOI [10.34111/ijefs.20212001, DOI 10.34111/IJEFS.20212001, DOI 10.34109/IJEFS.20212001]
+   Jin G, 2021, REV PSICOL DEPORTE, V30, P62
+   Jin ST, 2018, CITIES, V76, P96, DOI 10.1016/j.cities.2018.01.012
+   Josaiman SK, 2021, International Journal of Operations and Quantitative Management, V27, P61, DOI [10.46970/2021.27.1.4, 10.46970/2021.27.1.4, DOI 10.46970/2021.27.1.4]
+   Khalid A, 2018, ENERGIES, V11, DOI 10.3390/en11123500
+   Khoma N., 2021, Przestrze Spoeczna, V1, P97
+   Kurniawan R, 2018, B INDONES ECON STUD, V54, P339, DOI 10.1080/00074918.2018.1450962
+   Laukkanen M, 2020, J CLEAN PROD, V253, DOI 10.1016/j.jclepro.2020.120004
+   Leung XY, 2019, TOURISM MANAGE, V71, P44, DOI 10.1016/j.tourman.2018.09.021
+   Lyaskovskaya E, 2021, Bulletin of South Ural State University series Economics and management, V15, P45, DOI [10.14529/em210105, 10.14529/em210105, DOI 10.14529/EM210105]
+   Lyaskovskaya E, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su131911056
+   Ma LH, 2022, COMBUST SCI TECHNOL, V194, P3259, DOI 10.1080/00102202.2021.1925657
+   Ma YG, 2019, J CLEAN PROD, V208, P1148, DOI 10.1016/j.jclepro.2018.10.135
+   Ma Y, 2018, J CLEAN PROD, V197, P356, DOI 10.1016/j.jclepro.2018.06.213
+   Maheswaranathan S, 2022, Asian Development Policy Review, V10, P165, DOI [10.55493/5008.v10i3.4547, 10.55493/5008.v10i3.4547, DOI 10.55493/5008.V10I3.4547]
+   Malakauskas A, 2021, INZ EKON, V32, P4, DOI 10.5755/j01.ee.32.1.27382
+   Mamghaderi M., 2022, The Journal of Modern Project Management, V9, P6, DOI [10.19255/JMPM02701, DOI 10.19255/JMPM02701]
+   Marques AC, 2019, J CLEAN PROD, V239, DOI 10.1016/j.jclepro.2019.118045
+   Mattayaphutron S, 2021, CUAD ECON-SPAIN, V44, P34, DOI 10.32826/cude.v1i126.504
+   Melo S, 2019, TRANSPORT POLICY, V73, P143, DOI 10.1016/j.tranpol.2018.07.003
+   Mi ZF, 2019, NAT COMMUN, V10, DOI 10.1038/s41467-019-09260-4
+   Hieu VM, 2021, International Journal of Management and Sustainability, V10, P22, DOI [10.18488/journal.11.2021.101.22.32, 10.18488/journal.11.2021.101.22.32, DOI 10.18488/JOURNAL.11.2021.101.22.32]
+   Mohsin M, 2019, ENVIRON SCI POLLUT R, V26, P32824, DOI 10.1007/s11356-019-06372-8
+   Mont O, 2020, J CLEAN PROD, V269, DOI 10.1016/j.jclepro.2020.122215
+   Muhammad B, 2019, ENERGY REP, V5, P1305, DOI 10.1016/j.egyr.2019.09.004
+   Mukhtarov S, 2021, INT J SUST DEV WORLD, V28, P246, DOI [10.36106/ijsr/0130708, 10.1080/13504509.2020.1804479]
+   Mullan B, 2019, FUTURES, V106, P4, DOI 10.1016/j.futures.2018.06.009
+   Na YK, 2018, SUSTAINABILITY-BASEL, V10, DOI 10.3390/su10103416
+   Nazir S, 2022, ECON FINANCE LETT, V9, P257, DOI 10.18488/29.v9i2.3180
+   Hoa NV, 2022, CUAD ECON-SPAIN, V45, P1, DOI 10.32826/cude.v1i127.600
+   Nikolaou D, 2022, CONTEMP ECON POLICY, V40, P162, DOI 10.1111/coep.12554
+   Nikpay SS, 2020, CONTEMP ECON POLICY, V38, P30, DOI 10.1111/coep.12424
+   Nurunnabi M, 2020, GEOJOURNAL, V85, P363, DOI 10.1007/s10708-018-09965-x
+   Pan XF, 2020, ENERGY, V192, DOI 10.1016/j.energy.2019.116463
+   Peternel I, 2021, ECON RES-EKON ISTRAZ, V34, P109, DOI 10.1080/1331677X.2020.1774788
+   Plat J, 2019, PROG LIPID RES, V74, P87, DOI 10.1016/j.plipres.2019.02.003
+   Pouri MJ, 2018, SUSTAINABILITY-BASEL, V10, DOI 10.3390/su10124453
+   Radchenko O, 2020, INZ EKON, V31, P178, DOI 10.5755/j01.ee.31.2.24340
+   Rahman MM, 2021, ENVIRON SCI POLICY, V121, P24, DOI 10.1016/j.envsci.2021.03.017
+   Rauf A, 2018, ENVIRON SCI POLLUT R, V25, P32066, DOI 10.1007/s11356-018-3052-5
+   Rebelatto BG, 2019, INT J SUST HIGHER ED, V20, P842, DOI 10.1108/IJSHE-01-2019-0023
+   Rehman A, 2022, ENVIRON SCI POLLUT R, V29, P17319, DOI 10.1007/s11356-021-16998-2
+   Rehman FU, 2021, CHINA ECON J, V14, P350, DOI 10.1080/17538963.2020.1840014
+   Ren SY, 2022, RESOUR POLICY, V76, DOI 10.1016/j.resourpol.2022.102587
+   Saifan Sobhia, 2021, AgBioForum, V23, P72
+   Sauvat KP, 2021, J WORLD TRADE, V55, P261
+   Serban AC, 2022, TECHNOL ECON DEV ECO, V28, P290, DOI 10.3846/tede.2021.15918
+   Shih HJ, 2019, International Education Studies, V12, P24, DOI [10.5539/ies.v12n3p24, 10.5539/ies.v12n3p24, DOI 10.5539/IES.V12N3P24]
+   Sigalat-Signes E, 2020, J INNOV KNOWL, V5, P96, DOI 10.1016/j.jik.2019.06.002
+   Siuskaite D, 2019, INZ EKON, V30, P373, DOI 10.5755/j01.ee.30.3.21253
+   Song ML, 2019, TECHNOL FORECAST SOC, V144, P512, DOI 10.1016/j.techfore.2018.02.017
+   Song ML, 2018, ENVIRON SCI POLLUT R, V25, P13745, DOI 10.1007/s11356-018-1574-5
+   Tiberius V, 2021, J INNOV KNOWL, V6, P145, DOI 10.1016/j.jik.2020.09.001
+   Treptow TM, 2022, Energy Economics Letters, V9, P67, DOI [10.55493/5049.v9i2.4577, 10.55493/5049.v9i2.4577, DOI 10.55493/5049.V9I2.4577]
+   University of Muhammadiyah Jember Indonesia, 2022, Tamansiswa Accounting Journal International, V4, P9, DOI [10.54204/taji/vol412022002, 10.54204/TAJI/Vol412022002, DOI 10.54204/TAJI/VOL412022002]
+   Vo DH, 2021, ENERGY SUSTAIN SOC, V11, DOI 10.1186/s13705-021-00304-6
+   Waheed R, 2021, ENERG ENVIRON-UK, V32, P803, DOI 10.1177/0958305X20954196
+   Wang L, 2020, TECHNOL ECON DEV ECO, V26, P186, DOI 10.3846/tede.2020.11263
+   Wawrzyniak D, 2020, ECON RES-EKON ISTRAZ, V33, P124, DOI 10.1080/1331677X.2019.1708770
+   Wu HT, 2020, ENERG ECON, V91, DOI 10.1016/j.eneco.2020.104880
+   Ye YF, 2022, J INNOV KNOWL, V7, DOI 10.1016/j.jik.2022.100164
+   Yilmaz I, 2022, INT J APPL ECON FINA, V12, P21, DOI [10.33094/ijaefa.v12i2.529, 10.33094/ijaefa.v12i2.529, DOI 10.33094/IJAEFA.V12I2.529]
+   Yu L., 2022, ECON RES-EKON ISTRAZ, V35, P1, DOI [10.1080/1331677X.2021.1986413, DOI 10.1080/1331677X.2021.1986413]
+   Yu T, 2019, COMPUT LAW SECUR REV, V35, P42, DOI 10.1016/j.clsr.2018.10.001
+   Yuan BL, 2020, J CLEAN PROD, V243, DOI 10.1016/j.jclepro.2019.118543
+   Zhao HR, 2019, ENERGY, V166, P96, DOI 10.1016/j.energy.2018.10.063
+   Zhu FJ, 2021, TECHNOL ECON DEV ECO, V27, P1413, DOI 10.3846/tede.2021.15337
+   Zhu XX, 2021, J CLEAN PROD, V290, DOI 10.1016/j.jclepro.2020.125209
+NR 99
+TC 14
+Z9 15
+U1 1
+U2 36
+PU ELSEVIER ESPANA
+PI MADRID
+PA CALLE DE ZURBANO, 76-4TH FLR LEFT, MADRID, 28010, SPAIN
+SN 2530-7614
+EI 2444-569X
+J9 J INNOV KNOWL
+JI J. Innov. Knowl.
+PD JAN-MAR
+PY 2023
+VL 8
+IS 1
+AR 100296
+DI 10.1016/j.jik.2022.100296
+EA JAN 2023
+PG 10
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA K6GV5
+UT WOS:001017413200001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT C
+AU Bento, AC
+   Torres, EYT
+   Viera, JPS
+   Flores, AG
+   Rivera, OAG
+   Solis, DL
+AF Carlos Bento, Antonio
+   Torres Torres, Elsa Yolanda
+   Saldivar Viera, Juan Pablo
+   Gonzalez Flores, Adan
+   Garcia Rivera, Omar Andres
+   Landin Solis, Daniela
+GP IEEE
+TI EstacionaTEC An IoT and AI based Smart Parking System Proposal
+SO 2025 12TH INTERNATIONAL CONFERENCE ON SOFT COMPUTING & MACHINE
+   INTELLIGENCE, ISCMI
+SE International Conference on Soft Computing & Machine Intelligence ISCMI
+LA English
+DT Proceedings Paper
+CT 12th International Conference on Soft Computing and Machine
+   Intelligence-ISCMI-Annual
+CY NOV 21-23, 2025
+CL Rio de Janeiro, BRAZIL
+SP Institute of Electrical and Electronics Engineers Inc
+DE Internet of Things (IoT); Artificial Intelligence (AI); Smart Parking;
+   Higher and Professional Education
+AB This paper presents EstacionaTEC, an innovative educational project that bridges theory and practice by engaging engineering students in developing a smart parking system based on IoT and AI. The project's core objective is aligned with Sustainable Development Goal (SDG) 11, aiming to make cities more sustainable by tackling parking inefficiencies on university campuses, thereby reducing vehicular emissions and optimizing resource use. The methodology involved a hands-on, project-based approach where students designed and integrated a network of sensors (ultrasonic, NFC, environmental) with NodeMCU ESP8266 microcontrollers, an Oracle database, and a real-time dashboard using Oracle APEX. A key innovative component was the implementation of Google's Gemini AI for visual validation of fire alerts, enhancing system intelligence. The results successfully demonstrate a functional prototype that provides real-time parking occupancy, automated access control, and environmental monitoring. This project serves as a model for how experiential learning in IoT and AI can produce tangible solutions for campus sustainability, proving its potential to decrease search time, lower CO2 emissions, and provide a scalable smart parking framework.
+C1 [Carlos Bento, Antonio; Torres Torres, Elsa Yolanda] Inst Tecnol & Estudios Super Monterrey, Sch Sci & Engn, Monterrey, Mexico.
+   [Saldivar Viera, Juan Pablo] Inst Tecnol & Estudios Super Monterrey, Robot & Digital Syst Engn, Monterrey, Mexico.
+   [Gonzalez Flores, Adan; Landin Solis, Daniela] Inst Tecnol & Estudios Super Monterrey, Comp Sci & Technol Engn, Monterrey, Mexico.
+   [Garcia Rivera, Omar Andres] Inst Tecnol & Estudios Super Monterrey, Robot & Digital Syst Engn, Monterrey, Mexico.
+C3 Tecnologico de Monterrey; Tecnologico de Monterrey; Tecnologico de
+   Monterrey; Tecnologico de Monterrey
+RP Bento, AC (corresponding author), Inst Tecnol & Estudios Super Monterrey, Sch Sci & Engn, Monterrey, Mexico.
+EM a.bento@tec.mx; elsa.torres@tec.mx; a01178319@tec.mx; a00841625@tec.mx;
+   a00838296@tec.mx; a00841757@tec.mx
+CR Abuarqoub A., 2022, IEEE INTERNET THINGS, P9345
+   [Anonymous], 2025, ESP32 SMOKE DETECTOR
+   Hanwei Electronics CO. LTD, TECHNICAL DATA MQ 2
+   Huzzat A, 2025, Digital Engineering, V4, P100040, DOI [10.1016/j.dte.2025.100040, DOI 10.1016/J.DTE.2025.100040, 10.1016/j.dte.2025.100040]
+   IBM, WHAT IS INTERNET THI
+   Li L, 2023, SENSORS-BASEL, V23, DOI 10.3390/s23052560
+   Li SH, 2025, IEEE ACCESS, V13, P66622, DOI 10.1109/ACCESS.2025.3558900
+   Min~ano M. P., 2014, ESTUDIO GESTIO N DIN
+   Moran M., 2024, DESARROLLO SOSTENIBL
+   Movilidad Tec, 2025, ESTACIONAMIENTOSTEC
+   Murugan T., 2025, 2025 INT C COMMUNICA, P55, DOI [10.1109/CCNCPS66785.2025.11135545, DOI 10.1109/CCNCPS66785.2025.11135545]
+   Paidi V, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su14073742
+   Santos R., 2025, ESP8266 NODEMCU MFRC
+   Shabani A, 2020, J NETW COMPUT APPL, V167, DOI 10.1016/j.jnca.2020.102713
+   United Nations, SUSTAINABLE DEV GOAL
+   Wang Zhong, 2021, CARBON EMISSION CALC
+   Xia XN, 2023, LAND-BASEL, V12, DOI 10.3390/land12071292
+NR 17
+TC 1
+Z9 1
+U1 1
+U2 1
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 2640-0154
+EI 2640-0146
+BN 979-8-3315-8692-8; 979-8-3315-8691-1
+J9 INT CONF SOFT COMP
+PY 2025
+BP 579
+EP 583
+DI 10.1109/ISCMI67495.2025.11358631
+PG 5
+WC Computer Science, Artificial Intelligence; Computer Science, Theory &
+   Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BA2NY
+UT WOS:001699548500108
+DA 2026-11-18
+ER
+
+PT J
+AU Daghsen, K
+   Gonzalez-Moreno, S
+   Picallo-Perez, A
+AF Daghsen, Khaoula
+   Gonzalez-Moreno, Sara
+   Picallo-Perez, Ana
+TI Energy rehabilitation of a university building system as a technical
+   response to the Spanish blackout
+SO BUILDING RESEARCH AND INFORMATION
+LA English
+DT Article
+DE Energy rehabilitation; thermoeconomics; self-consumption; grid
+   independence; renewable system
+AB This work from the AGORA project is framed within the need to increase the local energy autonomy and resilience of buildings to deal with critical events, such as the blackout of the electricity grid in Spain in 2025. It proposes to energetically renovate the heating system of a university building and to quantify the improvement of autonomy in thermoeconomic terms. The proposed system incorporates a hybrid heat pump with photovoltaic and autonomous control, and is evaluated, including the validated model of the building based on monitoring data. Based on the thermoeconomic results, the new system reduces energy consumption from 28,000 to 10,000 kWhex/year, with a renewable contribution of 36%. The average annual unit cost decreases from 807 to 575 c & euro;/kWhex, and CO2 emissions by 54%. These results confirm an improvement in efficiency, sustainability and energy sovereignty compared to the conventional system. The thermoeconomic approach highlights the adaptation of the different qualities of each exergy flow and is applicable to achieve energy sovereignty of buildings, to minimize the dependence on external resources and to favour local consumption. Furthermore, these applications implemented in renewable technologies allow the sustainability of systems to be assessed, contributing to a wider energy transition and climate change mitigation.
+C1 [Daghsen, Khaoula; Picallo-Perez, Ana] Univ Basque Country, AGORA Project Res Team, SIE Res Grp, Eibar, Spain.
+   [Gonzalez-Moreno, Sara] Univ Burgos, GITECA, Tecnol Edificac Construcc & Arquitectura, Burgos, Spain.
+C3 University of Basque Country; Universidad de Burgos
+RP Picallo-Perez, A (corresponding author), Univ Basque Country, AGORA Project Res Team, SIE Res Grp, Eibar, Spain.
+EM ana.picallo@ehu.eus
+RI /ABD-7044-2021
+FU European Union NextGenerationEU/PRTR; MCIN; University of Burgos
+FX The work in this publication is part of project reference
+   CPP2021-008975, funded by MCIN/AEI/10.13039/501100011033 and by the
+   European Union NextGenerationEU/PRTR. We are also grateful to colleagues
+   from the University of Burgos (UBU), also partners in this project, for
+   the data provided for the work.
+CR Abdelnour N, 2023, Solar Energy Advances, V3, P100044, DOI [10.1016/j.seja.2023.100044, 10.1016/j.seja.2023.100044, DOI 10.1016/J.SEJA.2023.100044, https://doi.org/10.1016/j.seja.2023.100044]
+   Ahmed AA, 2023, ENERGY SUSTAIN DEV, V76, DOI 10.1016/j.esd.2023.101262
+   Al-Ghaili AM, 2023, IEEE ACCESS, V11, P64968, DOI 10.1109/ACCESS.2023.3287641
+   Alarnaout GA, 2024, ENERG CONVERS MANAGE, V309, DOI 10.1016/j.enconman.2024.118424
+   Aziz S, 2024, ARAB J SCI ENG, V49, P6163, DOI 10.1007/s13369-023-08336-0
+   Bakare Mutiu Shola, 2023, Energy Informatics, DOI [10.1186/s42162-023-00262-7, 10.1186/s42162-023-00262-7]
+   Ballerini V, 2022, BUILDINGS-BASEL, V12, DOI 10.3390/buildings12111936
+   Battaglia V, 2024, ENERGY, V305, DOI 10.1016/j.energy.2024.132312
+   Bianchini G, 2019, APPL ENERG, V240, P327, DOI 10.1016/j.apenergy.2019.01.187
+   Calise F, 2023, ENERGY, V284, DOI 10.1016/j.energy.2023.128561
+   Calise F, 2022, APPL THERM ENG, V213, DOI 10.1016/j.applthermaleng.2022.118689
+   Chen WA, 2024, BUILD ENVIRON, V254, DOI 10.1016/j.buildenv.2024.111385
+   Chhugani B, 2023, Solar Energy Advances, V3, P100031, DOI [10.1016/j.seja.2022.100031, https://doi.org/10.1016/j.seja.2022.100031, 10.1016/j.seja.2022.100031, DOI 10.1016/J.SEJA.2022.100031]
+   Constantinou S, 2023, IEEE INTERNET COMPUT, V27, P34, DOI 10.1109/MIC.2022.3164581
+   Dokhaee E, 2022, INT J ENERGY ENVIR E, V13, P267, DOI 10.1007/s40095-021-00440-x
+   Echevarria Gonzalez T., 2025, THESIS U POLITECNICA
+   Fernandes MS, 2018, ENERG CONVERS MANAGE, V162, P90, DOI 10.1016/j.enconman.2018.02.027
+   Bandera CF, 2023, BUILD SIMUL-CHINA, V16, P317, DOI 10.1007/s12273-022-0933-9
+   Frangopoulos CA, 2024, ENERGY, V298, DOI 10.1016/j.energy.2024.131290
+   González-Torres M, 2022, ENERGY REP, V8, P626, DOI 10.1016/j.egyr.2021.11.280
+   Hamdane S, 2024, ENERGIES, V17, DOI 10.3390/en17225664
+   Hassan Q, 2024, ENERG BUILDINGS, P114354, DOI [10.1016/j.enbuild.2024.114354, https://doi.org/10.1016/j.enbuild.2024.114354]
+   Hernandez-Arizaga A., 2025, ENERG CONVERS MANAGE, V325, P4963274
+   Hernández-Arizaga A, 2026, ENERGY, V344, DOI 10.1016/j.energy.2025.139892
+   Jing T, 2024, ENERG BUILDINGS, V323, DOI 10.1016/j.enbuild.2024.114754
+   Kallio S, 2023, ENERGIES, V16, DOI 10.3390/en16031029
+   Khan U, 2023, CLEAN ENVIRON SYST, V8, DOI 10.1016/j.cesys.2022.100105
+   Kijo-Kleczkowska A, 2023, ENERGY, V280, DOI 10.1016/j.energy.2023.128184
+   Kul O, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su142114298
+   Lazzaretto A, 2024, ENERGY, V304, DOI 10.1016/j.energy.2024.132038
+   Li QX, 2025, APPL ENERG, V377, DOI 10.1016/j.apenergy.2024.124760
+   Liao Haolan, 2023, Int J Environ Res Public Health, V20, DOI [10.3390/ijerph20054058, 10.3390/ijerph20054058]
+   Lopez-Mesa B., 2024, ASSESSING PROGR DECA, DOI [https://doi.org/10.1007/978-3-031-51829-4_1, DOI 10.1007/978-3-031-51829-4_1]
+   LOZANO MA, 1993, ENERGY, V18, P939, DOI 10.1016/0360-5442(93)90006-Y
+   Lu SY, 2023, BUILDINGS-BASEL, V13, DOI 10.3390/buildings13102659
+   Marqusee J, 2020, APPL ENERG, V268, DOI 10.1016/j.apenergy.2020.114918
+   Mohammadi S, 2024, J CLEAN PROD, V471, DOI 10.1016/j.jclepro.2024.143410
+   Mohammadpourlima N, 2024, LECT NOTES COMPUT SC, V14820, P291, DOI 10.1007/978-3-031-65285-1_19
+   Musial M, 2023, ENERGIES, V16, DOI 10.3390/en16114442
+   Nadais M, 2026, ARCH COMPUT METHOD E, V33, P7117, DOI 10.1007/s11831-026-10528-4
+   Piredda G, 2025, ENERG BUILDINGS, V338, DOI 10.1016/j.enbuild.2025.115702
+   Pokhrel R, 2019, J SOL ENERG-T ASME, V141, DOI 10.1115/1.4041401
+   Pokhrel S, 2022, ENERG BUILDINGS, V259, DOI 10.1016/j.enbuild.2022.111892
+   Redpath D, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su141811549
+   Saloux E, 2025, BUILD ENVIRON, V269, DOI 10.1016/j.buildenv.2024.112346
+   Sciubba E, 2024, ENERGY, V310, DOI 10.1016/j.energy.2024.132731
+   Scrucca F, 2023, ENVIRON IMPACT ASSES, V100, DOI 10.1016/j.eiar.2023.107069
+   Si Q, 2023, BUILDINGS-BASEL, V13, DOI 10.3390/buildings13123057
+   Tanadecha P, 2025, ENERGY BUILT ENVIRON, V6, P80, DOI [10.1016/j.enbenv.2023.09.002, 10.1016/j.enbenv.2023.09.002]
+   Tifoura K, 2025, ENERG BUILDINGS, V345, DOI 10.1016/j.enbuild.2025.116107
+   Wang XY, 2025, APPL THERM ENG, V278, DOI 10.1016/j.applthermaleng.2025.127386
+   Zheng ZH, 2024, DEV BUILT ENVIRON, V17, DOI 10.1016/j.dibe.2024.100345
+NR 52
+TC 0
+Z9 0
+U1 0
+U2 0
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 0961-3218
+EI 1466-4321
+J9 BUILD RES INF
+JI Build. Res. Informat.
+PD AUG 18
+PY 2026
+VL 54
+IS 6
+BP 733
+EP 752
+DI 10.1080/09613218.2026.2676149
+EA MAY 2026
+PG 20
+WC Construction & Building Technology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Construction & Building Technology
+GA LX9PQ
+UT WOS:001787815400001
+DA 2026-11-18
+ER
+
+PT J
+AU Randrianantenaina, TA
+   La Salle, JL
+   Spataru, SV
+   David, M
+AF Randrianantenaina, Tina Arizo
+   La Salle, Josselin Le Gal
+   Spataru, Sergiu Viorel
+   David, Mathieu
+TI Increasing the self-sufficiency of a university campus by expanding the
+   PV capacity while minimizing the energy cost
+SO EPJ PHOTOVOLTAICS
+LA English
+DT Article
+DE Microgrid; self-sufficiency; cost of energy; optimization; PV capacity
+   expansion; PV system modelling
+AB Microgrids, which promote the production and consumption of renewable energy on site, are a relevant solution to reduce carbon emissions and the price of energy for end users. However, converting an existing building stock into a microgrid powered mainly by renewable energy requires finding a technical and economic optimum while taking into account strong constraints. This work proposes a methodology to achieve this objective on an existing university campus located in La Reunion, a French island in the Indian Ocean. The campus already has three photovoltaic (PV) systems and high-quality measurement data of weather, loads and energy production. The goal of the work is to find an optimal rooftop PV capacity that maximizes campus self-sufficiency while keeping energy price affordable for users. The results do not highlight a unique combination of roofs as a solution to the optimization problem. However, the analysis of possible combinations gives clear rules for defining the total photovoltaic capacity to be installed and selecting the most suitable roofs.
+C1 [Randrianantenaina, Tina Arizo; La Salle, Josselin Le Gal; David, Mathieu] Univ La Reunion, PIMENT Lab, 15 Ave Rene Cassin, F-97715 St Denis, La Reunion, France.
+   [Spataru, Sergiu Viorel] Tech Univ Denmark, Dept Elect & Photon Engn, Roskilde, Denmark.
+C3 University of La Reunion; Technical University of Denmark
+RP David, M (corresponding author), Univ La Reunion, PIMENT Lab, 15 Ave Rene Cassin, F-97715 St Denis, La Reunion, France.
+EM mathieu.david@univ-reunion.fr
+RI Spataru, Sergiu Viorel/HSA-8285-2023
+OI Spataru, Sergiu Viorel/0000-0001-8112-2779
+FU European Union [101076447]; Horizon Europe - Horizontal Pillar
+   [101076447] Funding Source: Horizon Europe - Horizontal Pillar
+FX This work received support from the TwInSolar project funded by the
+   European Union under Horizon Europe (grant number 101076447).
+CR Akindeji Kayode Timothy, 2022, Advanced Engineering Forum, V45, P77, DOI [10.4028/p-13gc8e, 10.4028/p-13gc8e]
+   Akindeji KT, 2023, B NATL RES CENT, V47, DOI [10.1186/s42269-023-01053-6, DOI 10.1186/S42269-023-01053-6, 10.1186/s42269-023-01053-6]
+   AlKassem A, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su14074175
+   Anderson KS, 2023, J OPEN SOURCE SOFTW, V8, P5994, DOI [10.21105/joss.05994, 10.21105/joss.05994, DOI 10.21105/JOSS.05994]
+   [Anonymous], Twinsolar
+   Blair Nate., 2018, SYSTEM ADVISOR MODEL
+   David M., 2023, in Solar World Congress 2023, DOI [10.18086/swc.2023.05.02, DOI 10.18086/SWC.2023.05.02]
+   Dobos A.P., 2013, PVWatts Version 1 Technical Reference. Contract
+   Dobos AronP., 2014, PVWatts version 5 manual, DOI [10.2172/1158421, DOI 10.2172/1158421]
+   Forstinger A., 2021, SWC 2021 ISES SOLAR, P1037, DOI [10.18086/swc.2021.38.02, DOI 10.18086/SWC.2021.38.02]
+   Guittet D.L., Tech. Rep. NREL/TP-6A20-7215 5
+   Jensen A.R., 2022, Quality assessment of solar irradiance data
+   Kelly-Pitou Katrina M., 2017, Electricity Journal, V30, P23, DOI [10.1016/j.tej.2017.11.008, 10.1016/j.tej.2017.11.008]
+   King D., 2004, Photovoltaic Array Performance Model, DOI [DOI 10.2172/919131, 10.2172/919131]
+   Kroposki B, 2008, IEEE POW ENER SOC GE, P1319
+   Le Gal La Salle J., 2024, 41st European Photovoltaic Solar Energy Conference and Exhibition
+   Lenoir A., Build. J, P43
+   Li X., IEEE Trans. Ind. Electron, P7096
+   Long C.N., BSRN GLOBAL NETWORK
+   nrel.gov, nrel.gov
+   Paspatis A, 2022, MATHEMATICS-BASEL, V10, DOI 10.3390/math10071065
+   Pelland S., 2013, IEA PVPS T14-01
+   Sanchez B.S., 2023, Modelling and optimization of a hybrid microgrid system for maximizing energy self-sufficiency
+   Short W., 2005, A manual for the economic evaluation of energy efficiency and renewable energy technologies
+   Stein JS, 2016, IEEE PHOT SPEC CONF, P3425, DOI 10.1109/PVSC.2016.7750303
+   Tarnini M, 2023, SUSTAINABILITY-BASEL, V15, DOI 10.3390/su15097695
+NR 26
+TC 1
+Z9 1
+U1 0
+U2 3
+PU EDP SCIENCES S A
+PI LES ULIS CEDEX A
+PA 17, AVE DU HOGGAR, PA COURTABOEUF, BP 112, F-91944 LES ULIS CEDEX A,
+   FRANCE
+SN 2105-0716
+J9 EPJ PHOTOVOLT
+JI EPJ Photovolt.
+PD JAN 8
+PY 2025
+VL 16
+AR 7
+DI 10.1051/epjpv/2024048
+PG 11
+WC Physics, Applied
+WE Emerging Sources Citation Index (ESCI)
+SC Physics
+GA R5B0F
+UT WOS:001391588800005
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Ghosh, S
+   Sarkar, B
+AF Ghosh, Suraj
+   Sarkar, Biplab
+TI Consumer adoption intention towards electric vehicles: Insights from
+   Bangalore, India
+SO TRANSPORTATION LETTERS-THE INTERNATIONAL JOURNAL OF TRANSPORTATION
+   RESEARCH
+LA English
+DT Article
+DE Electric vehicles; environmental sustainability; transport policy;
+   consumer behavior; adoption intention
+ID PLUG-IN HYBRID; ENVIRONMENTAL CONCERN; WIDESPREAD ADOPTION; ENERGY
+   VEHICLES; RANGE ANXIETY; PLS-SEM; POLICY; INCENTIVES; ATTITUDES;
+   TRANSPORTATION
+AB Electric Vehicles (EVs) are vital for reducing carbon emissions from the transportation sector. Despite various policy efforts in India, EV adoption remains limited. This study examines key factors influencing EV adoption intentions, focusing on demand incentive, and publicity & information policy measures, and perceived economic benefits. The moderating role of environmental concern is also examined. A cross-sectional survey of university students in Bengaluru, identified as potential early adopters, was conducte

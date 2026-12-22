@@ -1,0 +1,1473 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Telford, A
+   Valentine, A
+   Godby, S
+AF Telford, Andrew
+   Valentine, Annemarie
+   Godby, Steven
+TI The paradox of the 'sustainable fieldtrip'? Exploring the links between
+   geography fieldtrips and environmental sustainability
+SO JOURNAL OF GEOGRAPHY IN HIGHER EDUCATION
+LA English
+DT Article
+DE Fieldtrips; sustainability; geography; participation; climate emergency
+ID CARBON FOOTPRINTS AFFECT; HIGHER-EDUCATION; FIELDWORK; POLICY
+AB The global climate emergency raises important questions for the future of fieldtrips in geographical education. Building on a longer history of these debates in the discipline, geography educators are paying increased attention to the environmental impacts of field-based education, as demonstrated by the Royal Geographical Society-Institute of British Geographers' (RGS-IBG) recent Principles for Undergraduate Field Courses. However, as important as these steps are, there is relatively little study of student engagement with discussions on the environmental sustainability of geographical fieldtrips. Reporting on a research project involving a survey, learning intervention and semi-structured interviews with undergraduate geographers based at an East Midlands university in the UK, specifically exploring these students' perspectives on geography fieldtrips and environmental sustainability, we argue that participatory and collaborative dialogue between teachers, students and other geographical stakeholders is crucial as geographers continue to grapple with the ethical, political, and environmental implications of these debates.
+C1 [Telford, Andrew] Univ Amsterdam, Dept European Studies, Amsterdam, Netherlands.
+   [Valentine, Annemarie; Godby, Steven] Nottingham Trent Univ, Dept Environm Sci, Nottingham, England.
+C3 University of Amsterdam; Nottingham Trent University
+RP Telford, A (corresponding author), Univ Amsterdam, Dept European Studies, Amsterdam, Netherlands.
+EM a.j.telford@uva.nl
+CR Abbott D, 2006, SINGAPORE J TROP GEO, V27, P326, DOI 10.1111/j.1467-9493.2006.00265.x
+   Alshuwaikhat HM, 2008, J CLEAN PROD, V16, P1777, DOI 10.1016/j.jclepro.2007.12.002
+   [Anonymous], 2015, NATURE, V519, P261, DOI 10.1038/519261a
+   [Anonymous], GENDER PLACE CULT
+   [Anonymous], 1992, TEACHING GEOGRAPHY D
+   Atchison J, 2020, J UNIV TEACH LEARN P, V17
+   Attari SZ, 2019, CLIMATIC CHANGE, V154, P529, DOI 10.1007/s10584-019-02463-0
+   Attari SZ, 2016, CLIMATIC CHANGE, V138, P325, DOI 10.1007/s10584-016-1713-2
+   Berg LD, 2016, CAN GEOGR-GEOGR CAN, V60, P168, DOI 10.1111/cag.12261
+   Birnie J., 2001, GEOGRAPHY DISCIPLINE
+   Bos D, 2022, J GEOGR HIGHER EDUC, V46, P479, DOI 10.1080/03098265.2021.1901867
+   Boyle A, 2007, J GEOGR HIGHER EDUC, V31, P299, DOI 10.1080/03098260601063628
+   Bryson JR, 2020, J GEOGR HIGHER EDUC, V44, P608, DOI 10.1080/03098265.2020.1807478
+   Cliffe AD, 2017, INT J EDUC TECHNOL H, V14, DOI 10.1186/s41239-017-0066-x
+   Cook VA, 2006, AREA, V38, P413, DOI 10.1111/j.1475-4762.2006.00707.x
+   Dickinson S, 2020, J GEOGR HIGHER EDUC, V44, P441, DOI 10.1080/03098265.2020.1712686
+   Dunphy A, 2009, INT RES GEOGR ENVIRO, V18, P19, DOI 10.1080/10382040802591522
+   Elliott, 2015, ENV COST FIELDWORK
+   France D, 2018, J GEOGR HIGHER EDUC, V42, P498, DOI 10.1080/03098265.2018.1515187
+   Friess DA, 2016, J GEOGR HIGHER EDUC, V40, P546, DOI 10.1080/03098265.2016.1174818
+   Fuller IC, 2015, J GEOGR HIGHER EDUC, V39, P158, DOI 10.1080/03098265.2014.1003801
+   Gaillard JC, 2015, JAMBA-J DISASTER RIS, V7, DOI 10.4102/jamba.v7i1.120
+   Glavic P, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12166500
+   Greene S.E., 2021, EARTHARXIV, DOI DOI 10.31223/X53P6H
+   Hall T, 2004, J GEOGR HIGHER EDUC, V28, P251, DOI 10.1080/0309826042000242486
+   Hanson DJ, 2015, OCCUP THER HEALTH CA, V29, P223, DOI 10.3109/07380577.2015.1011297
+   Higher Education and Research for Sustainable Development (HESD), 2021, HIGH ED RES SUST DEV
+   Holton M, 2017, J GEOGR HIGHER EDUC, V41, P198, DOI 10.1080/03098265.2017.1290592
+   Hopkins D, 2016, J SUSTAIN TOUR, V24, P376, DOI 10.1080/09669582.2015.1071383
+   Hoppe R, 2013, WIRES CLIM CHANGE, V4, P283, DOI 10.1002/wcc.225
+   Hovorka AJ, 2009, J GEOGR HIGHER EDUC, V33, P89, DOI 10.1080/03098260802276383
+   KATZ C, 1994, PROF GEOGR, V46, P67, DOI 10.1111/j.0033-0124.1994.00067.x
+   Kent M, 1997, J GEOGR HIGHER EDUC, V21, P313, DOI 10.1080/03098269708725439
+   Le Quere C., 2015, 161 TYND
+   Luke TW, 2005, SUSTAIN DEV, V13, P228, DOI 10.1002/sd.284
+   Marvell A, 2018, J GEOGR HIGHER EDUC, V42, P515, DOI 10.1080/03098265.2018.1460806
+   Maxey L., 2013, PLANET, V27, P8, DOI [10.11120/plan.2013.27010008, DOI 10.11120/PLAN.2013.27010008]
+   McGuinness M, 2005, J GEOGR HIGHER EDUC, V29, P241, DOI 10.1080/03098260500130478
+   Mullens JB, 2012, J GEOGR HIGHER EDUC, V36, P223, DOI 10.1080/03098265.2011.619521
+   Nevins J, 2014, PROF GEOGR, V66, P298, DOI 10.1080/00330124.2013.784954
+   Parncutt R, 2019, ELEMENTA-SCI ANTHROP, V7, DOI 10.1525/elementa.393
+   Peacock J, 2018, J GEOGR HIGHER EDUC, V42, P531, DOI 10.1080/03098265.2018.1460805
+   People and Planet, 2021, PEOPL PLAN U LEAG SU
+   Quality Assurance Agency (QAA), 2022, SUBJ BENCHM STAT GEO
+   Quality Assurance Agency (QAA), 2019, SUBJ BENCHM STAT GEO
+   Quinton JN, 2020, NAT REV EARTH ENV, V1, P13, DOI 10.1038/s43017-019-0008-3
+   Redclift M., 1987, SUSTAINABLE DEV EXPL
+   Ribchester C., 2009, PLANET, V22, P27, DOI [10.11120/plan.2009.00220027, DOI 10.11120/PLAN.2009.00220027]
+   Royal Geographical Society-Institute of British Geographers (RGS-IBG), 2020, PRINC UND FIELD COUR
+   Schott C, 2017, J HOSP LEIS SPORT TO, V21, P13, DOI 10.1016/j.jhlste.2017.05.002
+   Sjögren H, 2019, ENVIRON EDUC RES, V25, P1620, DOI 10.1080/13504622.2019.1675595
+   Sneddon C, 2006, ECOL ECON, V57, P253, DOI 10.1016/j.ecolecon.2005.04.013
+   Spaiser V, 2017, INT J SUST DEV WORLD, V24, P457, DOI 10.1080/13504509.2016.1235624
+   Spector B., 2019, RETHINKING FIELD TRI
+   Sprenger S, 2018, J GEOGR HIGHER EDUC, V42, P157, DOI 10.1080/03098265.2017.1379057
+   Tucker F, 2019, AREA, V51, P84, DOI 10.1111/area.12437
+   Wall GP, 2012, J GEOGR HIGHER EDUC, V36, P421, DOI 10.1080/03098265.2011.641110
+   Whitmarsh L, 2020, GLOBAL ENVIRON CHANG, V65, DOI 10.1016/j.gloenvcha.2020.102184
+   Williams J, 2022, PROF GEOGR, V74, P41, DOI 10.1080/00330124.2021.1977156
+   Wilson H, 2017, J GEOGR HIGHER EDUC, V41, P94, DOI 10.1080/03098265.2016.1260098
+   World Commission on Environment and Development (WCED), 1987, OUR COMMON FUTURE
+   Zaleniene I, 2021, GEOGR SUSTAIN, V2, P99, DOI 10.1016/j.geosus.2021.05.001
+NR 62
+TC 5
+Z9 6
+U1 2
+U2 19
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 0309-8265
+EI 1466-1845
+J9 J GEOGR HIGHER EDUC
+JI J. Geogr. High. Educ.
+PD JAN 1
+PY 2024
+VL 48
+IS 1
+SI SI
+BP 115
+EP 132
+DI 10.1080/03098265.2023.2190961
+EA MAR 2023
+PG 18
+WC Education & Educational Research; Geography
+WE Social Science Citation Index (SSCI)
+SC Education & Educational Research; Geography
+GA LS5P7
+UT WOS:000950975500001
+OA Green Submitted, hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Bhalerao, V
+   Gadiya, K
+   Patil, G
+   Rao, PK
+AF Bhalerao, Vikrant
+   Gadiya, Kirtesh
+   Patil, Gopal
+   Rao, Prakash
+TI Temporal assessment of emission inventory model for Indian heavy
+   commercial vehicle segment: A top-down approach
+SO INTERNATIONAL JOURNAL OF TRANSPORTATION SCIENCE AND TECHNOLOGY
+LA English
+DT Article
+DE Transportation emission; Emission inventory & projection; Indian heavy
+   commercial vehicle (HCV); segment; segment
+ID AIR-POLLUTANT EMISSIONS; ROAD TRANSPORT; SPATIAL-DISTRIBUTION; EXHAUST
+   EMISSIONS; TECHNOLOGY; RESOLUTION; CHINA; FUELS
+AB Heavy commercial vehicles (HCVs) are pivotal to India's economy, but are also significant sources of air pollution. To address this issue, the Indian government implemented Bharat stage VI (BS-VI) emission standards in 2020. Research gap regarding realistic inputs for annual vehicle kilometres and survival rate of HCVs has been identified. The HCV sector is categorized into long-haul vehicles (32 t and above, with higher annual vehicle usage and survival rates) and pick-up and delivery HCV trucks (16-32 t, with relatively lower annual vehicle usage and survival rates). Based on the primary research by taking into account the inputs from various stakeholders regarding annual vehicle kilometres and survival rates subject to vehicle type and emission standards, an HCV emission inventory for India has been developed for regulated pollutants (NOx, PM2.5, and CO) till 2035. We assume no additional external technological or policy interventions, except the anticipated shift to Bharat stage VII (BS-VII) standards by 2027. Key findings reveal that the on-road HCV population is projected to marginally increase (6.5%) by 2035 compared to 2020. However, there is a notable 97% surge in goods transport tonnage by 2035, indicating more efficient commercial vehicle usage, especially in the heavier category (32 t and above). Crucially, annual emissions of NOx, PM2.5, and CO from the HCV segment are expected to peak in 2020, and decline significantly by 2035. Emissions are projected to decrease by 91.5% (NOx), 96.6% (PM2.5), and 97.6% (CO) compared to 2020 levels due to the introduction of BS-VI standards in 2020 and the anticipated adoption of BS-VII standards in 2027. This study is instrumental in defining base emission inventory till 2035 for any further policy evaluation for the HCV segment for reducing air pollution and enhancing environmental sustainability. (c) 2024 Tongji University and Tongji University Press. Publishing Services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd. This is an open access article under the CC BY NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Bhalerao, Vikrant] Govt Maharashtra, Maharashtra Pollut Control Board, Mumbai 400614, India.
+   [Rao, Prakash] Symbiosis Int Deemed Univ, Symbiosis Inst Int Business, Energy & Environm, Pune 411057, India.
+   [Gadiya, Kirtesh; Patil, Gopal] Indian Inst Technol, Mumbai 400076, India.
+C3 Symbiosis International University; Symbiosis Institute of International
+   Business (SIIB); Indian Institute of Technology System (IIT System);
+   Indian Institute of Technology (IIT) - Bombay
+RP Rao, PK (corresponding author), Symbiosis Int Deemed Univ, Symbiosis Inst Int Business, Energy & Environm, Pune 411057, India.
+EM dydirector@siib.ac.in
+RI ; Patil, Gopal/P-4567-2014; /AAP-5074-2021; Gadiya,
+   Kirtesh/OQL-3384-2025
+OI Gadiya, Kirtesh/0009-0004-0005-8701; 
+CR Aayog NITI, 2021, Fast Tracking Freight in India-A Roadmap for Clean and Cost-effective Goods Transport
+   Agrawal A.K., 2016, Tech. Report
+   Al-Shomrani AA, 2016, SPRINGERPLUS, V5, DOI 10.1186/s40064-016-3476-7
+   [Anonymous], 2013, EMEP/EEA Air Pollutant Emission Inventory Guidebook, P64
+   [Anonymous], 2010, Air quality monitoring, emission inventory and source apportionment study for Indian cities
+   [Anonymous], 2017, ITF Transport Outlook 2017, DOI [DOI 10.1787/9789282108000-EN, DOI 10.1787/TRANSPOUTLOOKEN-2019-EN]
+   [Anonymous], Matter of H-, 21 IN Dec. 337, 342-43 (BIA 1996). Retrieved from https://www.justice.gov/sites/default/files/eoir/legacy/2014/07/25/3276.pdf (accessed May 5, 2022)
+   [Anonymous], 2021, ICCT's comments and technical recommendations on future Euro 7 emission standards
+   Baidya S, 2009, ENERG POLICY, V37, P3812, DOI 10.1016/j.enpol.2009.07.010
+   CARBAJO JC, 1994, SCI TOTAL ENVIRON, V147, P11
+   Chandrasekhar S., 1982, INDIA AM BRIEF HIST
+   Chen YC, 2016, ENVIRON SCI TECHNOL, V50, P3327, DOI 10.1021/acs.est.5b04704
+   CII-NITI Aayog, 2018, Action Plan for Clean Transportation
+   Dey S, 2019, J CLEAN PROD, V213, P1115, DOI 10.1016/j.jclepro.2018.12.125
+   Deysher B., 1997, Transportation Research Record, V1587, P121
+   Dhar S., 2015, Transport Scenarios for India: Harmonising Development and Climate Benefits [Report]
+   DieselNet, Engine Emission Standards
+   Gajbhiye MD, 2023, TRANSPORT RES D-TR E, V115, DOI 10.1016/j.trd.2022.103603
+   Goel R, 2015, ATMOS ENVIRON, V105, P78, DOI 10.1016/j.atmosenv.2015.01.045
+   Goyal P, 2013, SPRINGERPLUS, V2, DOI 10.1186/2193-1801-2-216
+   Guttikunda SK, 2013, ATMOS ENVIRON, V67, P101, DOI 10.1016/j.atmosenv.2012.10.040
+   International Energy Agency, 2012, OECDiL
+   Jain S., 2023, Impact of GST on Logistics Industry
+   Jaramillo P, 2008, ENVIRON SCI TECHNOL, V42, P7559, DOI 10.1021/es8002074
+   Pérez-Martínez PJ, 2012, TRANSPORT-VILNIUS, V27, P383, DOI 10.3846/16484142.2012.751051
+   Kapoor M., 2002, Vision 2020 Transport
+   Khan S.A., 2015, Journal of Statistical Distributions and Applications, V3, DOI [10.1186/s40488-016-0054-z, DOI 10.1186/S40488-016-0054-Z]
+   Kumar A, 2017, APPL THERM ENG, V127, P95, DOI 10.1016/j.applthermaleng.2017.08.015
+   Kurokawa J, 2020, ATMOS CHEM PHYS, V20, P12761, DOI 10.5194/acp-20-12761-2020
+   Lang JL, 2014, SCI TOTAL ENVIRON, V496, P1, DOI 10.1016/j.scitotenv.2014.07.021
+   Lathia R, 2019, J CLEAN PROD, V208, P1339, DOI 10.1016/j.jclepro.2018.10.202
+   Lee E.T., 1980, STAT METHODS SURVIVA
+   Lestari P, 2020, IOP C SER EARTH ENV, V489, DOI 10.1088/1755-1315/489/1/012014
+   Li S.C.D. Wei., 2013, Green stimulus: A dynamic discrete analysis of vehicle scrappage programs, DOI [10.2139/SSRN.2254375, DOI 10.2139/SSRN.2254375]
+   Lima SR, 2017, AN ACAD BRAS CIENC, V89, P3, DOI 10.1590/0001-3765201720150579
+   Mahesh S, 2019, ATMOS ENVIRON, V212, P75, DOI 10.1016/j.atmosenv.2019.05.030
+   Mahesh S, 2018, SUSTAIN CITIES SOC, V41, P104, DOI 10.1016/j.scs.2018.05.025
+   Malik L, 2019, TRANSPORT RES D-TR E, V67, P610, DOI 10.1016/j.trd.2019.01.007
+   MoRTH, 2021, Jodhpur 342002
+   National Institute of Urban Affair, 2008, User Guide for India's 2047 Energy Calculator Transport Sector
+   National Transport Development Policy Committee (NTDPC), 2014, Sector Report
+   Osses M, 2022, EARTH SYST SCI DATA, V14, P1359, DOI [10.17632/z69m8xm843.2, 10.5194/essd-14-1359-2022]
+   Pani A, 2021, TRANSPORT RES D-TR E, V92, DOI 10.1016/j.trd.2021.102726
+   Pathak AK, 2020, CHEMOSPHERE, V255, DOI 10.1016/j.chemosphere.2020.126971
+   Prakash J, 2018, ATMOS ENVIRON, V180, P192, DOI 10.1016/j.atmosenv.2018.02.053
+   Rojas NY, 2023, TRANSPORT RES D-TR E, V121, DOI 10.1016/j.trd.2023.103780
+   Tchepel O, 2012, TRANSPORT-VILNIUS, V27, P299, DOI 10.3846/16484142.2012.720277
+   Wayne WS, 2009, ENERG ENVIRON-UK, V20, P497, DOI 10.1260/095830509788707374
+   Wu Y, 2017, SCI TOTAL ENVIRON, V574, P332, DOI 10.1016/j.scitotenv.2016.09.040
+   Zachariadis T, 2001, TRANSPORT RES D-TR E, V6, P221, DOI 10.1016/S1361-9209(00)00025-0
+NR 50
+TC 8
+Z9 8
+U1 0
+U2 4
+PU KEAI PUBLISHING LTD
+PI BEIJING
+PA 16 DONGHUANGCHENGGEN NORTH ST, Building 5, Room 411, BEIJING, DONGCHENG
+   DISTRICT 100009, PEOPLES R CHINA
+SN 2046-0430
+EI 2046-0449
+J9 INT J TRANSP SCI TEC
+JI Int. J. Transp. Sci. Technol.
+PD DEC
+PY 2024
+VL 16
+BP 150
+EP 164
+DI 10.1016/j.ijtst.2024.01.005
+PG 15
+WC Transportation; Transportation Science & Technology
+WE Emerging Sources Citation Index (ESCI)
+SC Transportation
+GA R8V5D
+UT WOS:001394154900001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Somerville, L
+   Stucki, M
+   Keller, R
+AF Somerville, Livia
+   Stucki, Matthias
+   Keller, Regula
+TI Understanding the environmental footprint of a Swiss university -
+   mobility, energy and material consumption before and during the
+   SARS-CoV-2 pandemic
+SO INTERNATIONAL JOURNAL OF SUSTAINABILITY IN HIGHER EDUCATION
+LA English
+DT Article
+DE Life cycle assessment; Environmental footprint; Carbon footprint; Higher
+   education; Sustainability; Scope 3
+ID ECOLOGICAL FOOTPRINT; FRAMEWORK; CARBON
+AB PurposeThe purpose of this study was to evaluate the environmental footprint of a university of applied sciences in 2019 and 2020, including the effects of the lockdown periods. The study identified the main sources of emissions and assessed the pandemic-related effects.Design/methodology/approachUsing the life cycle assessment methodology, this study analysed the university's direct and indirect emissions during a regular year of operation (2019) and compared them with those generated during the lockdown periods in 2020. For the activity areas mobility, energy, waste, IT and paper, gastronomy and water, specific, primary bottom-up inventory data were gathered before and during the pandemic. The data were assessed with 15 environmental impact assessment methods of the environmental footprint framework.FindingsThe results of a regular year of operation (2019) depicted that student and employee commuting and business travel contributed with 86% largely to the total global warming potential of 2,572 t CO2-eq. The pandemic-induced changes in commuting and business travel resulted in a 60% reduction, leading to a drop to 1,075 t CO2-eq (2020). In contrast, the environmental footprint due to energy consumption remained almost on the same level, irrespective of the absences on-site in 2020.Originality/valueThis study has the potential to shape post-pandemic environmental efforts and policies in higher education institutions and contribute to a much-needed baseline against which mitigation efforts can be compared with. Unlike other studies, this study goes beyond the carbon footprint, expanding the discussion to additional environmental and human health impact categories by applying the environmental footprint framework.
+C1 [Somerville, Livia] Univ Appl Sci Grisons, Dept Alpine Reg Dev, Chur, Switzerland.
+   [Somerville, Livia; Stucki, Matthias; Keller, Regula] Zurich Univ Appl Sci, Inst Nat Resource Sci, Wadenswil, Switzerland.
+C3 Zurich University of Applied Sciences
+RP Somerville, L (corresponding author), Univ Appl Sci Grisons, Dept Alpine Reg Dev, Chur, Switzerland.; Somerville, L (corresponding author), Zurich Univ Appl Sci, Inst Nat Resource Sci, Wadenswil, Switzerland.
+EM livia.somerville@fhgr.ch; stck@zhaw.ch; regula_keller@gmx.ch
+RI ; Keller, Regula/PFR-9541-2026
+OI Stucki, Matthias/0000-0003-1149-5961; 
+FU University of Applied Sciences of the Grisons
+FX The authors would like to thank the many employees of the University of
+   Applied Sciences of the Grisons and external energy and electricity
+   providers who provided data needed to perform this life cycle
+   assessment.
+CR Albertin R., 2021, COMMUNICATION
+   Almufadi F.A., 2016, INT J APPL ENG RES, V15, P8511
+   Bao W, 2020, HUM BEHAV EMERG TECH, V2, P113, DOI 10.1002/hbe2.191
+   Conway T.M., 2008, INT J SUST HIGHER ED, V9, P4, DOI [DOI 10.1108/14676370810842157, 10.1108/14676370810842157]
+   COPERNICUS Alliance, 2011, EUROPEAN NETWORK HIG
+   Dawe G.F. M., 2004, Int. J. Sustain. High. Educ, V5, P340, DOI DOI 10.1108/14676370410561063
+   Ferng JJ, 2002, ECOL ECON, V40, P53, DOI 10.1016/S0921-8009(01)00270-1
+   Filimonau V, 2021, SCI TOTAL ENVIRON, V756, DOI 10.1016/j.scitotenv.2020.143964
+   Finkbeiner M, 2014, LCA COMPEND, P85, DOI 10.1007/978-94-017-8697-3_3
+   Flint K., 2001, International Journal of Sustainability in Higher Education, V2, P48, DOI [DOI 10.1108/1467630110380299, 10.1108/1467630110380299]
+   Foen F.O F T E., 2023, SWITZERLANDS GREENHO
+   Geric M, 2017, CHEMOSPHERE, V168, P1075, DOI 10.1016/j.chemosphere.2016.10.101
+   International Sustainable Campus Network, 2018, ISCN INT SUSTAINABLE
+   IPCC, 2013, CLIMATE CHANGE 2013
+   ISO, 2014, ISO 140722014
+   ISO, 2006, 140402006 ISO
+   Joerimann A., 2021, QUESTIONS SUSTAINABI
+   Lambrechts W, 2014, ECOL INDIC, V45, P402, DOI 10.1016/j.ecolind.2014.04.043
+   Larsen HN, 2013, J CLEAN PROD, V48, P39, DOI 10.1016/j.jclepro.2011.10.007
+   Lenzen M., 2003, Journal of Environmental Planning and Management, V46, P113, DOI DOI 10.1080/713676700
+   LEONTIEF W, 1970, REV ECON STAT, V52, P262, DOI 10.2307/1926294
+   Li GJ, 2008, ECOL INDIC, V8, P75, DOI 10.1016/j.ecolind.2007.01.007
+   Li ZF, 2021, J CLEAN PROD, V289, DOI 10.1016/j.jclepro.2020.125642
+   Marginson S., 2017, Encyclopedia of international higher education systems and institutions, V9, P1, DOI [DOI 10.1007/978-94-017-9553-1_50-1, DOI 10.1007/978-94-017-9553-150-1]
+   Marinoni G., 2020, IMPACT COVID 19 HIGH
+   McManus P, 2006, ENVIRON URBAN, V18, P113, DOI 10.1177/0956247806063963
+   Mytton D., 2021, COMMUNICATION
+   Nunes LM, 2013, ECOL INDIC, V32, P276, DOI 10.1016/j.ecolind.2013.04.007
+   Obringer R, 2021, RESOUR CONSERV RECY, V167, DOI 10.1016/j.resconrec.2020.105389
+   Ong D, 2014, COMPUT COMMUN, V50, P86, DOI 10.1016/j.comcom.2014.02.009
+   PReConsultants, 2020, SIMAPRO PRESUSTAINAB
+   PRME, 2021, PRME SIGNATORIES
+   PRME Principles for Responsible Management Education), 2007, PRME US OVERVIEW
+   Second Nature, 1993, PRESIDENTSCLIMATE LE
+   SFC, 2020, SWISS FEDERAL COUNCI
+   Shehabi A, 2014, ENVIRON RES LETT, V9, DOI 10.1088/1748-9326/9/5/054007
+   Simone F, 2018, DOI [10.2760/671368, 10.2760/671368, DOI 10.2760/671368]
+   Somerville L., 2021, SUPPLEMENTARY MAT UN, DOI [10.5281/zenodo.13736424, DOI 10.5281/ZENODO.13736424]
+   Somerville L., 2021, SUPPLEMENTARY MAT B, DOI [10.5281/zenodo.14332669, DOI 10.5281/ZENODO.14332669]
+   swissuniversities, 2020, COVID 19 LEITLINIEN
+   Thiébaud E, 2018, J IND ECOL, V22, P196, DOI 10.1111/jiec.12551
+   Thurston M, 2011, INT J SUST HIGHER ED, V12, P225, DOI 10.1108/14676371111148018
+   Townsend J, 2015, J CLEAN PROD, V107, P164, DOI 10.1016/j.jclepro.2013.11.004
+   UASG, 2021, PRME U APPL SCI GRIS
+   UASG, 2021, ZAHL FAKT ORG FH GRA
+   UNESCO, 2017, 6 WAYS ENSURE HIGHER
+   United Nations, 2012, HIGHER ED SUSTAINABI
+   United Nations, 1972, STOCKH DECL HUM ENV
+   United Nations, 2015, TRANSF OUR WORLD 203
+   Varón-Hoyos M, 2021, CARBON MANAG, V12, P93, DOI 10.1080/17583004.2021.1876531
+   Wackernagel M., 1996, OUR ECOLOGICAL FOOTP
+   Wackernagel Mathis., 1994, Ecological Footprint and Appropriated Carrying Capacity: A Tool for Planning Toward Sustainability, DOI [DOI 10.14288/1.0088048, 10.14288/1.0088048]
+   WBCSD and WIR, 2015, GREENHOUSE GAS PROTO
+   Wernet G, 2016, INT J LIFE CYCLE ASS, V21, P1218, DOI 10.1007/s11367-016-1087-8
+   Wijk K, 2020, INT J ENV RES PUB HE, V17, DOI 10.3390/ijerph17145250
+   Williams ED, 2009, J IND ECOL, V13, P928, DOI 10.1111/j.1530-9290.2009.00170.x
+   Wood R., 2003, LOCAL ENVIRON, V8, P365, DOI [10.1080/13549830306670, DOI 10.1080/13549830306670]
+   Wood R., 2010, SUSTAINABILITY PRACT, V79
+   Worek M, 2019, European Journal of Business Science and Technology, V5, P83, DOI [10.11118/ejobsat.v5i1.159, 10.11118/ejobsat.v5i1.159, DOI 10.11118/EJOBSAT.V5I1.159]
+NR 59
+TC 3
+Z9 3
+U1 0
+U2 7
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1467-6370
+EI 1758-6739
+J9 INT J SUST HIGHER ED
+JI Int. J. Sustain. High. Educ.
+PD DEC 19
+PY 2024
+VL 26
+IS 9
+BP 1
+EP 17
+DI 10.1108/IJSHE-04-2023-0125
+EA DEC 2024
+PG 17
+WC Green & Sustainable Science & Technology; Education & Educational
+   Research
+WE Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Education & Educational Research
+GA R3M4F
+UT WOS:001379090900001
+OA Green Submitted, hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Zargarzadeh, S
+   Ramnarayan, A
+   de Castro, F
+   Ohadi, M
+AF Zargarzadeh, Sahar
+   Ramnarayan, Aditya
+   de Castro, Felipe
+   Ohadi, Michael
+TI ML-Enabled Solar PV Electricity Generation Projection for a Large
+   Academic Campus to Reduce Onsite CO2 Emissions
+SO ENERGIES
+LA English
+DT Article
+DE solar PV; ensemble learning; carbon emissions forecasting; net-zero
+   emissions; university campus; meta-learning
+AB Mitigating CO2 emissions is essential to reduce climate change and its adverse effects on ecosystems. Photovoltaic electricity is 30 times less carbon-intensive than coal-based electricity, making solar PV an attractive option in reducing electricity demand from fossil-fuel-based sources. This study looks into utilizing solar PV electricity production on a large university campus in an effort to reduce CO2 emissions. The study involved investigating 153 buildings on the campus, spanning nine years of data, from 2015 to 2023. The study comprised four key phases. In the first phase, PVWatts gathered data to predict PV-generated energy. This was the foundation for Phase II, where a novel tree-based ensemble learning model was developed to predict monthly PV-generated electricity. The SHAP (SHapley Additive exPlanations) technique was incorporated into the proposed framework to enhance model explainability. Phase III involved calculating historical CO2 emissions based on past energy consumption data, providing a baseline for comparison. A meta-learning algorithm was implemented in Phase IV to project future CO2 emissions post-solar PV installation. This comparison estimated a potential emissions reduction and assessed the university's progress toward its net-zero emissions goals. The study's findings suggest that solar PV implementation could reduce the campus's CO2 footprint by approximately 18% for the studied cluster of buildings, supporting sustainability and cleaner energy use on the campus.
+C1 [Zargarzadeh, Sahar; Ramnarayan, Aditya; de Castro, Felipe; Ohadi, Michael] Univ Maryland, Dept Mech Engn, Smart & Small Thermal Syst Lab S2TS, College Pk, MD 20742 USA.
+C3 University System of Maryland; University of Maryland College Park
+RP Ohadi, M (corresponding author), Univ Maryland, Dept Mech Engn, Smart & Small Thermal Syst Lab S2TS, College Pk, MD 20742 USA.
+EM sahar@umd.edu; aramnara@umd.edu; castrof@umd.edu; ohadi@umd.edu
+RI ; Zargarzadeh, Sahar/NPJ-2887-2025
+OI de Castro, Felipe/0000-0003-0940-0767; Ramnarayan,
+   Aditya/0009-0001-7397-0281; 
+FU Office of Energy Sustainability within the State of Maryland's
+   Department of General Services (DGS)
+FX This research was funded in part by the Office of Energy Sustainability
+   within the State of Maryland's Department of General Services (DGS).
+CR Agarap AF, 2019, Arxiv, DOI [arXiv:1803.08375, DOI 10.48550/ARXIV.1803.08375]
+   Altman N, 2015, NAT METHODS, V12, P999, DOI 10.1038/nmeth.3627
+   [Anonymous], FREQUENTLY ASKED QUE
+   [Anonymous], ENERGY INFORM ADM EI
+   [Anonymous], 2022, The Energy Crisis in the World Today: Analysis of the World Energy Outlook 2021, DOI [10.31009/viewpoint.2022.01, DOI 10.31009/VIEWPOINT.2022.01]
+   [Anonymous], PVWatts Calculator
+   [Anonymous], 2021, NET ZERO 2050 ROADMA
+   Breiman L, 2001, MACH LEARN, V45, P5, DOI 10.1023/A:1010933404324
+   Byrne J, 2015, RENEW SUST ENERG REV, V41, P830, DOI 10.1016/j.rser.2014.08.023
+   Calculation of a Building's Life Cycle, Carbon Emissions Based on Ecotect and Building Information Modeling-ScienceDirect
+   Chang SW, 2022, APPL ENERG, V319, DOI 10.1016/j.apenergy.2022.119254
+   Davis SJ, 2018, SCIENCE, V360, P1419, DOI 10.1126/science.aas9793
+   Dietterich TG, 2000, LECT NOTES COMPUT SC, V1857, P1, DOI 10.1007/3-540-45014-9_1
+   Drucker H, 1997, ADV NEUR IN, V9, P155
+   earth.google, Google Google Earth
+   Energy G., 2010, W WIND SOLAR INTEGRA
+   epa, US EPA Power Profiler
+   Gagnon P., 2016, A Detailed Assessment (tech. rep. NREL/TP-6A20-65298, 1236153). Retrieved May 18, 2022
+   He ZY, 2019, Arxiv, DOI [arXiv:1908.06951, 10.48550/arXiv.1908.06951, DOI 10.48550/ARXIV.1908.06951]
+   Houchati M, 2022, J ENERG RESOUR-ASME, V144, DOI 10.1115/1.4050844
+   jbyrne, The Role of PV in Demand-Side Management: Policy and Industry Challenges John Byrne
+   Jenkins JD, 2018, JOULE, V2, P2498, DOI 10.1016/j.joule.2018.11.013
+   Kabeyi MJB, 2022, FRONT ENERGY RES, V9, DOI 10.3389/fenrg.2021.743114
+   Khorramfar R, 2024, APPL ENERG, V354, DOI 10.1016/j.apenergy.2023.122176
+   Kingma D.P., 2015, P 3 INT C LEARNING R, DOI [10.48550/arXiv.1412.6980, DOI 10.48550/ARXIV.1412.6980]
+   Lundberg SM, 2020, NAT MACH INTELL, V2, P56, DOI 10.1038/s42256-019-0138-9
+   Mai T, 2014, IEEE T SUSTAIN ENERG, V5, P372, DOI 10.1109/TSTE.2013.2290472
+   Mehlig B., 2019, Machine learning with neural networks, DOI DOI 10.1017/9781108860604
+   Mitrentsis G, 2022, APPL ENERG, V309, DOI 10.1016/j.apenergy.2021.118473
+   NSRDB, About us
+   Olson C, 2016, MRS ENERGY SUSTAIN, V3, DOI 10.1557/mre.2016.6
+   Perera M, 2024, APPL ENERG, V361, DOI 10.1016/j.apenergy.2024.122971
+   Quinlan J. R., 1986, Machine Learning, V1, P81, DOI 10.1023/A:1022643204877
+   Ray B, 2024, ENERG CONVERS MAN-X, V22, DOI 10.1016/j.ecmx.2024.100535
+   sciencedirect, Building Energy-Consumption Status Worldwide and the State-of-the-Art Technologies for Zero-Energy Buildings During the Past Decade-ScienceDirect
+   sciencedirect, Assessment of Solar PV Potential in Commercial Buildings-ScienceDirect
+   springer, Meta-Learning|SpringerLink, DOI [10.1007/978-3-030-05318-52, DOI 10.1007/978-3-030-05318-52]
+   Tahir MF, 2024, ENERG CONVERS MANAGE, V311, DOI 10.1016/j.enconman.2024.118549
+   Taminiau J, 2021, WIRES ENERGY ENVIRON, V10, DOI 10.1002/wene.397
+   Tan KM, 2021, J ENERGY STORAGE, V39, DOI 10.1016/j.est.2021.102591
+   Taylor SJ, 2018, AM STAT, V72, P37, DOI 10.1080/00031305.2017.1380080
+   TerpFootprints, About us
+   Tibshirani R, 1996, J ROY STAT SOC B, V58, P267, DOI 10.1111/j.2517-6161.1996.tb02080.x
+   U.S. Energy Information Administration-EIA-Independent Statistics and Analysis, About us
+   Wilson GT, 2015, TIME SERIES ANAL FOR, P712, DOI DOI 10.1111/JTSA.12194
+NR 45
+TC 5
+Z9 5
+U1 0
+U2 12
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1996-1073
+J9 ENERGIES
+JI Energies
+PD DEC
+PY 2024
+VL 17
+IS 23
+AR 6188
+DI 10.3390/en17236188
+PG 28
+WC Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels
+GA P4Q1G
+UT WOS:001377763300001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Medel-Vera, C
+AF Medel-Vera, Carlos
+TI A practical approach to foster structural embodied carbon awareness in
+   architectural education
+SO ARCHITECTURAL ENGINEERING AND DESIGN MANAGEMENT
+LA English
+DT Article
+DE Structural engineering; net-zero carbon; architectural technology; SCORS
+   Rating System; higher education; built environment
+ID SUSTAINABILITY; DESIGN
+AB The integration of sustainability into architectural education is increasingly critical in response to the global climate crisis, yet structural embodied carbon remains an underexplored aspect in curricula. This study presents a practical approach designed to enhance embodied carbon awareness among architecture students by incorporating active learning strategies that integrate structural engineering concepts with carbon accounting methods. The research was conducted within the undergraduate-level Bachelor of Arts in Architecture programme at the University of Liverpool in the UK, engaging 240 students over a semester. A four-stage framework was developed, comprising a structural embodied carbon literacy test, targeted lectures, hands-on coursework, and a final exam. The literacy test was designed to assess students' baseline understanding of embodied carbon principles, while coursework involved deconstructing architectural precedents to facilitate numerical estimations of embodied carbon associated to the precedents' structural systems. Findings indicate a significant improvement in students' understanding of structural embodied carbon, particularly in numeracy skills related to carbon calculations. Moreover, a rating system was introduced as a pedagogical tool to simplify the classification of complex carbon performances. The results suggest that structured, active learning approaches foster meaningful engagement with embodied carbon concepts and support the integration of sustainability within architectural education. This study provides a scalable framework for incorporating embodied carbon awareness into architecture curricula, aligning with industry efforts towards net-zero carbon buildings.
+C1 [Medel-Vera, Carlos] Univ Liverpool, Sch Architecture, Liverpool L69 7ZG, England.
+C3 University of Liverpool
+RP Medel-Vera, C (corresponding author), Univ Liverpool, Sch Architecture, Liverpool L69 7ZG, England.
+EM carlos.medel-vera@liverpool.ac.uk
+RI Medel-Vera, Carlos/IAR-1145-2023
+OI Medel-Vera, Carlos/0000-0003-0343-4202
+CR Afroz R, 2020, BUILD CITIES, V1, P637, DOI 10.5334/bc.54
+   Aikowe LD, 2023, INT J SUST HIGHER ED, V24, P719, DOI 10.1108/IJSHE-06-2021-0219
+   Akbarnezhad A, 2017, BUILDINGS-BASEL, V7, DOI 10.3390/buildings7010005
+   Alaux N, 2021, J PHYS CONF SER, V2042, DOI 10.1088/1742-6596/2042/1/012165
+   Altomonte S., 2009, Review of European Studies, V1, P12, DOI DOI 10.5539/RES.V1N2P12
+   Altomonte S, 2014, CORP SOC RESP ENV MA, V21, P143, DOI 10.1002/csr.1311
+   Arnold W, 2020, The Structural Engineer, V98, P8, DOI [10.56330/sqdi8782, 10.17863/cam.63446, 10.56330/SQDI8782, DOI 10.56330/SQDI8782, 10.56330/sqdi8782]
+   Benkari N, 2013, PROCD SOC BEHV, V102, P601, DOI 10.1016/j.sbspro.2013.10.777
+   BuroHappoldEngineering, 2020, EMBODIED CARBON STRU
+   Calikusu AN, 2023, ARCHNET-IJAR, V17, P375, DOI 10.1108/ARCH-09-2021-0251
+   Sepúlveda MC, 2016, SHS WEB CONF, V26, DOI 10.1051/shsconf/20162601024
+   Cisek E, 2021, BUILDINGS-BASEL, V11, DOI 10.3390/buildings11080358
+   Cotgrave Alison J., 2011, Structural Survey, V29, P197, DOI 10.1108/02630801111148185
+   Detail, 2023, DETAIL BUSINESS INFO
+   Gibbons O. P., 2022, CALCULATE EMBODIED C
+   Giesekam J, 2018, P I CIVIL ENG-ENG SU, V171, P334, DOI 10.1680/jensu.17.00032
+   Grant EJ, 2020, BUILD CITIES, V1, P538, DOI 10.5334/bc.41
+   Gucyeter B, 2016, Athens Journal of Architecture, V2, P237, DOI [10.30958/aja.2-3-4, 10.30958/aja.2-3-4, DOI 10.30958/AJA.2-3-4]
+   Hassanpour B, 2017, SUSTAINABILITY-BASEL, V9, DOI 10.3390/su9101790
+   Ibn-Mohammed T, 2013, ENERG BUILDINGS, V66, P232, DOI 10.1016/j.enbuild.2013.07.026
+   Ismail MA, 2017, J CLEAN PROD, V140, P1542, DOI 10.1016/j.jclepro.2016.09.219
+   Khan SA, 2022, BUILDINGS-BASEL, V12, DOI 10.3390/buildings12111944
+   Loreto G., 2020, HYBRID METHOD ENHANC
+   Martínez-Ventura J, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13179596
+   Norman J., 2021, CONCEPTUAL DESIGN BU
+   Opoku Alex, 2018, International Journal of Construction Education and Research, V14, P46, DOI [10.1080/15578771.2017.1286417, 10.1080/15578771.2017.1286417]
+   Orr J. J., 2021, DESIGN ZERO
+   Orr J, 2020, The Structural Engineer, V98, P22, DOI [10.56330/jznx5709, 10.56330/JZNX5709, DOI 10.56330/JZNX5709]
+   PollEverywhere, 2025, US
+   Rasmussen FN, 2020, ARCHIT ENG DES MANAG, V16, P374, DOI 10.1080/17452007.2020.1747385
+   Rieh SY, 2017, SUSTAINABILITY-BASEL, V9, DOI 10.3390/su9071121
+   Röck M, 2020, APPL ENERG, V258, DOI 10.1016/j.apenergy.2019.114107
+   Trebilcock M, 2011, J GREEN BUILD, V6, P73, DOI 10.3992/jgb.6.1.73
+   Tub LD, 2013, INT J SUST HIGHER ED, V14, P434, DOI 10.1108/IJSHE-09-2011-0065
+   Ürge-Vorsatz D, 2020, ANNU REV ENV RESOUR, V45, P227, DOI 10.1146/annurev-environ-012420-045843
+   Watson N, 2020, The Structural Engineer, V98, P12, DOI [10.56330/cdja1258, DOI 10.17863/CAM.35178, 10.56330/CDJA1258, DOI 10.56330/CDJA1258]
+   Wright J., 2003, International Journal of Sustainability in Higher Education, V4, P100, DOI DOI 10.1108/14676370310467131
+NR 37
+TC 1
+Z9 1
+U1 0
+U2 7
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 1745-2007
+EI 1752-7589
+J9 ARCHIT ENG DES MANAG
+JI Archit. Eng. Des. Manag.
+PD SEP 3
+PY 2025
+VL 21
+IS 5
+BP 851
+EP 865
+DI 10.1080/17452007.2025.2486177
+EA APR 2025
+PG 15
+WC Construction & Building Technology; Engineering, Civil
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Construction & Building Technology; Engineering
+GA GR7AQ
+UT WOS:001457213500001
+OA hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Bungau, CC
+   Bungau, C
+   Toadere, MT
+   Prada-Hanga, IF
+   Bungau, T
+   Popescu, DE
+   Prada, MF
+AF Bungau, Constantin C. C.
+   Bungau, Constantin
+   Toadere, Mihaela Teodora
+   Prada-Hanga, Ioana Francesca
+   Bungau, Tudor
+   Popescu, Daniela Elena
+   Prada, Marcela Florina
+TI Solutions for an Ecological and Healthy Retrofitting of Buildings on the
+   Campus of the University of Oradea, Romania, Built Starting from 1911 to
+   1913
+SO SUSTAINABILITY
+LA English
+DT Article
+DE ecological renovation; green retrofitting; university campus; green
+   building; sustainable development; renewable energy; thermal water;
+   University of Oradea
+ID WASTE MANAGEMENT
+AB On university campuses, retrofitting studies have historically concentrated on individual buildings (or building components) instead of the entire campus. In the present paper, we examine how an incorporated strategic planning strategy might be used to investigate the socio-technical construction of a campus retrofit operation throughout multiple scale/sectors. The campus of the University of Oradea (CUO), Romania, with its beginnings in the 1910s was investigated using its new master plan. The developed strategies for a "green" and "healthy" campus depict a CUO redesign involving complex solutions for the green renovation of old buildings. In addition, the improvement effects of the modernization interventions already carried out were analyzed and quantified. Sixteen buildings (30% of the built area) were consolidated/rehabilitated/modernized, and/or equipped in the last decade, seven educational spaces being included in the circuit of the buildings fund (totaling 5491.59 sq m). For the renovated spaces, energy consumption was reduced by 20-88% and CO2 emissions by 41.82-86%, depending on the specifics of each space. The reconfiguration, rehabilitation, and energy efficiency of the entire heating system of CUO (which uses geothermal water as a specific characteristic) significantly improved (20% decrease in energy and 21% decrease in geothermal water consumption). Our findings offer new directions and design solutions for the ecological modernization of other outdated university campuses, highlighting new perspectives in the green university campuses' management, as a way to implement sustainability in the higher education environment. Data presented give professionals in the field (architects, designers, engineers, planners, and decision makers) a clear picture of the benefits due to ecological renovation, also offering the necessary tools to implement new solutions for reducing the impact of urban areas on the environment.
+C1 [Bungau, Constantin C. C.; Prada-Hanga, Ioana Francesca] Univ Oradea, Fac Constructions Cadaster & Architecture, Dept Architecture, Oradea 410058, Romania.
+   [Bungau, Constantin C. C.; Prada-Hanga, Ioana Francesca] Tech Univ Cluj Napoca, Doctoral Sch, Cluj Napoca 400114, Cluj, Romania.
+   [Bungau, Constantin] Univ Oradea, Doctoral Sch Engn Sci, Oradea 410087, Romania.
+   [Bungau, Constantin] Univ Oradea, Dept Engn & Management, Oradea 410087, Romania.
+   [Toadere, Mihaela Teodora; Prada, Marcela Florina] Univ Oradea, Fac Constructions Cadaster & Architecture, Dept Civil Engn, Oradea 410058, Romania.
+   [Bungau, Tudor] Univ Oradea, Fac Constructions Cadastre & Architecture, Civil Ind & Agr Constructions Program Study, Oradea 410058, Romania.
+   [Popescu, Daniela Elena] Fac Elect Engn & Informat Technol, Dept Comp & Informat Technol, Oradea 410087, Romania.
+C3 University of Oradea; Technical University of Cluj Napoca; University of
+   Oradea; University of Oradea; University of Oradea; University of Oradea
+RP Bungau, C (corresponding author), Univ Oradea, Doctoral Sch Engn Sci, Oradea 410087, Romania.; Bungau, C (corresponding author), Univ Oradea, Dept Engn & Management, Oradea 410087, Romania.; Bungau, T (corresponding author), Univ Oradea, Fac Constructions Cadastre & Architecture, Civil Ind & Agr Constructions Program Study, Oradea 410058, Romania.
+EM bungau@uoradea.ro; tudor.bungau@gmail.com
+RI Popescu, Daniela/C-7199-2011; Hanga-Fărcaș, Ioana/ABA-7244-2020; Prada,
+   Marcela/G-4954-2017; Bungau, Tudor/GLV-3117-2022; BUNGAU,
+   CONSTANTIN/O-2110-2018; BUNGAU, CONSTANTIN/F-9340-2014
+OI Prada, Marcela/0000-0003-1791-8830; Bungau, Tudor/0000-0001-9015-5775;
+   BUNGAU, CONSTANTIN/0000-0003-3793-6905; BUNGAU,
+   CONSTANTIN/0000-0003-3793-6905
+CR Aboulnaga M., 2017, Mediterranean Green Buildings Renewable Energy, P117, DOI [DOI 10.1007/978-3-319-30746-6_9, 10.1007/978-3-319-30746-6, DOI 10.1007/978-3-319-30746-6]
+   Ahmed N, 2021, AIN SHAMS ENG J, V12, P1375, DOI 10.1016/j.asej.2020.11.002
+   Ahn Y.H., 2013, INT J SUSTAINABLE BU, V4, P35, DOI [DOI 10.1080/2093761X.2012.759887, DOI 10.1080/2093761X.2013.759887]
+   [Anonymous], COM202080
+   [Anonymous], 2019, the European Parliament, the Council, the European Economic and
+   Berardi U, 2017, RESOUR CONSERV RECY, V123, P230, DOI 10.1016/j.resconrec.2016.03.014
+   Bogdan A, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su14126959
+   Bungau CC, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su142013121
+   Bungau CC, 2019, SUSTAINABILITY-BASEL, V11, DOI 10.3390/su11236824
+   Bungau S, 2015, J ENVIRON PROT ECOL, V16, P980
+   Carbonara E., 2016, P EEEIC 2016 INT C E, P1
+   chancellery, UI GREENMETRIC WORLD
+   Chen GR, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su141610414
+   consilium, INF REN WAV CREAT GR
+   Cordero EC, 2020, PLOS ONE, V15, DOI 10.1371/journal.pone.0206266
+   Craiut L, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su142315728
+   Craiut L, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su141911973
+   Rodríguez-Palacio MC, 2022, ENERGY SUSTAIN SOC, V12, DOI 10.1186/s13705-022-00337-5
+   Csizmadia Z., 2018, ENERGY AUDIT TECHNIC, P13
+   Darko A, 2017, HABITAT INT, V60, P34, DOI 10.1016/j.habitatint.2016.12.007
+   Eldin SS, 2021, Civil Engineering and Architecture, V9, P2505, DOI [10.13189/cea.2021.090734, 10.13189/cea.2021.090734, DOI 10.13189/CEA.2021.090734]
+   European Universities Alliance for Sustainability: Responsible Growth Inclusive Education and Environment (EU GREEN), US
+   Grama V, 2022, BUILDINGS-BASEL, V12, DOI 10.3390/buildings12101617
+   green, IT INFR FORG FUT EFF
+   Herman GV, 2020, J APPL ENG SCI, V10, P27, DOI 10.2478/jaes-2020-0005
+   Nguyen HD, 2023, ENVIRON DEV SUSTAIN, V25, P2136, DOI 10.1007/s10668-022-02168-y
+   Ilies M, 2010, ANN-ANAL ISTRSKE MED, V20, P469
+   Lalmi A, 2021, PROCEDIA COMPUT SCI, V181, P921, DOI 10.1016/j.procs.2021.01.248
+   Li B., 2022, P 2022 INT C GREEN B, P22
+   Mahdee J, 2022, F1000Research, V11, P1200, DOI [10.12688/f1000research.73381.1, 10.12688/f1000research.73381.1, DOI 10.12688/F1000RESEARCH.73381.1]
+   Nastase R.P., MASTERPLAN U CAMPUS
+   National Heritage Institute, LIST HIST MON ROM
+   Noor S.N.A.M., 2019, J ADV RES ENG KNOWL, V7, P34
+   nord-vest, REG OP PROGR 2014 20
+   Popescu DE, 2016, J ENVIRON PROT ECOL, V17, P1011
+   Popescu DE, 2018, 2018 7TH INTERNATIONAL CONFERENCE ON COMPUTERS COMMUNICATIONS AND CONTROL (ICCCC 2018), P240, DOI 10.1109/ICCCC.2018.8390465
+   Prada M, 2017, J ENVIRON PROT ECOL, V18, P1146
+   Prada M., 2013, ENERGY AUDIT FEASIBI, P19
+   Prada MF, 2016, MODERN TECHNOLOGIES FOR THE 3RD MILLENNIUM, P157
+   Sabau E., 2022, ENERGY PERFORMANCE C, P1
+   Tit DM, 2016, J ENVIRON PROT ECOL, V17, P1425
+   Tivadar D., 2020, ENERGY AUDIT, P20
+   Tivadar D., 2020, ENERGY EFFICIENCY D, P1
+   Tivadar D., 2018, ENERGY AUDIT DOCUMEN, P20
+   Tivadar D., 2020, SMART CAMPUS PROJECT, P1
+   Tsantili A, 2023, ENERGIES, V16, DOI 10.3390/en16052291
+   UI GreenMetric, 2022, OV RANK
+   University of Oradea, GOOGL MAPS
+   University of Oradea, SAT IM
+   University of Oradea-Former Gendarmerie School Vago Jozsef, US
+   Wang XM, 2012, CLIMATIC CHANGE, V110, P941, DOI 10.1007/s10584-011-0124-7
+   Zakaria R, 2012, APPL MECH MATER, V178-181, P42, DOI 10.4028/www.scientific.net/AMM.178-181.42
+   Zhai ZQ, 2014, BUILD SIMUL-CHINA, V7, P107, DOI 10.1007/s12273-013-0169-9
+NR 53
+TC 20
+Z9 21
+U1 2
+U2 52
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR
+PY 2023
+VL 15
+IS 8
+AR 6541
+DI 10.3390/su15086541
+PG 21
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA F7IK6
+UT WOS:000984040500001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Mohammadizadeh, M
+   Mozhdehi, A
+   Ang, X
+AF Mohammadizadeh, Mahdi
+   Mozhdehi, Arash
+   Ang, Xin
+TI EcoRouteQ: a reinforcement learning framework for green route
+   recommendations
+SO INTERNATIONAL JOURNAL OF TRANSPORTATION SCIENCE AND TECHNOLOGY
+LA English
+DT Article
+DE Green route recommendation; Time-dependent routing; Reinforcement
+   learning (RL); Carbon emission reduction; Q-learning
+ID MODEL; PATH
+AB This paper presents EcoRouteQ, a reinforcement learning-based framework designed to address the time-dependent green route recommendation problem (TDGRRP) in urban road networks. As urban congestion and environmental concerns grow, minimizing travel time and CO2 emissions has become a critical goal for sustainable transportation. TDGRRP captures this challenge by seeking optimal routing decisions that account for time-varying traffic conditions and environmental impact, making the problem inherently dynamic and multi-objective. The framework consists of three key components. First, in the preprocessing stage, raw global positioning system (GPS) data is segmented into trips and processed using map-matching to align trajectories with the road network. This is followed by the construction of a time-dependent dataset and corresponding road network graph based on extracted travel time, speed, and CO2 emission data. A graph simplification algorithm is then applied to reduce network complexity while preserving critical topology, enabling more efficient learning. Second, the framework incorporates a policy training with adaptive reward system, which includes (i) an initialization module, (ii) a policy training loop employing Qlearning to learn optimal multi-objective routing policies over time-dependent networks, and (iii) a reward recalibration mechanism that refines immediate rewards based on the best historical trajectories at the end of each episode. The routing task is formulated as a Markov decision process (MDP) to enable sequential decision-making under dynamic traffic conditions. Together, these components address the curse of dimensionality, mitigate slow convergence, and reduce path deviations caused by dense reward structures. Finally, the eco-route prediction module uses the trained policy models to generate personalized, multi-objective routing decisions in response to user queries, balancing travel time and CO2 emissions according to user preferences. Extensive experiments on real-world datasets from Calgary and Edmonton demonstrate that EcoRouteQ reduces travel time by up to 30.63% and 30.74%, and CO2 emissions by up to 31.15% and 30.02%, respectively. On synthetic simulations, the framework consistently out-performs Dijkstra, A & frasl; and ADRL-TSC (a reinforcement learning-based baseline), achieving travel time improvements of 41.55%, 23.73%, and 10.00%, and CO2 emission reductions of 61.54%, 28.57%, and 23.08%, respectively. These results highlight EcoRouteQ's effectiveness in reducing travel and emissions costs by jointly optimizing multiple objectives under time-dependent traffic conditions. (c) 2026 Tongji University and Tongji University Press. Publishing Services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Mohammadizadeh, Mahdi; Mozhdehi, Arash; Ang, Xin] Univ Calgary, Univ Dr NW 2500, Calgary, AB T2N 1N4, Canada.
+C3 University of Calgary
+RP Ang, X (corresponding author), Univ Calgary, Univ Dr NW 2500, Calgary, AB T2N 1N4, Canada.
+EM xcwang@ucalgary.ca
+RI Mozhdehi, Arash/KYP-0841-2024
+FU Natural Sciences and Engineering Research Council of Canada (NSERC
+   Discovery) [RGPIN-2018-03916]; National Research Council of Canada (NRC)
+   [AI4L-110-1]
+FX This work was supported by the Natural Sciences and Engineering Research
+   Council of Canada (NSERC Discovery, Grant No. RGPIN-2018-03916) and the
+   National Research Council of Canada (NRC, Grant No. AI4L-110-1). The
+   recipient, Xin Wang, acknowledges this research support
+CR Abel D, 2018, PR MACH LEARN RES, V80
+   Apak S, 2012, INT J HYDROGEN ENERG, V37, P5481, DOI 10.1016/j.ijhydene.2012.01.005
+   Bellman Richard., 1958, Quarterly of Applied Mathematics, V16, P87, DOI [DOI 10.1090/QAM/102435, 10.1090/qam/102435]
+   Boriboonsomsin K, 2012, IEEE T INTELL TRANSP, V13, P1694, DOI 10.1109/TITS.2012.2204051
+   Bruglieri M, 2019, COMPUT OPER RES, V103, P109, DOI 10.1016/j.cor.2018.10.019
+   De Nunzio G, 2017, IEEE INT C INTELL TR
+   Dijkstra E.W., 1959, NUMER MATH, V1, pS. 269, DOI [10.1007/BF01386390, DOI 10.1007/BF01386390]
+   Djavadian S, 2020, TRANSPORT RES D-TR E, V87, DOI 10.1016/j.trd.2020.102513
+   Dockhorn Alexander, 2023, ARTIFICIAL INTELLIGE, P181, DOI [10.1007/978-3-031-25759, DOI 10.1007/978-3-031-25759]
+   FLOYD RW, 1962, COMMUN ACM, V5, P345, DOI 10.1145/367766.368168
+   HALL RW, 1986, TRANSPORT SCI, V20, P182, DOI 10.1287/trsc.20.3.182
+   Hickman J., 1999, METHODOLOGY CALCULAT
+   Ishibuchi H, 2016, IEEE T EVOLUT COMPUT, V20, P807, DOI 10.1109/TEVC.2015.2505784
+   Jabali O, 2012, PROD OPER MANAG, V21, P1060, DOI 10.1111/j.1937-5956.2012.01338.x
+   Jaballah R, 2021, INFOR, V59, P592, DOI 10.1080/03155986.2021.1973785
+   Jiang ZY, 2025, COMPUT-AIDED CIV INF, V40, P3093, DOI 10.1111/mice.13476
+   Kalantari S, 2023, T GIS, V27, P996, DOI 10.1111/tgis.13057
+   Kang YX, 2022, TRANSPORT RES B-METH, V157, P149, DOI 10.1016/j.trb.2022.01.007
+   Liu XH, 2019, IEEE ACCESS, V7, P126913, DOI 10.1109/ACCESS.2019.2939423
+   Lopez PA, 2018, IEEE INT C INTELL TR, P2575, DOI 10.1109/ITSC.2018.8569938
+   Macrina G, 2019, EUR J OPER RES, V276, P971, DOI 10.1016/j.ejor.2019.01.067
+   Makhdomi AA, 2024, ACM T INTEL SYST TEC, V15, DOI 10.1145/3627825
+   Mao C, 2018, TRANSPORT RES C-EMER, V93, P179, DOI 10.1016/j.trc.2018.06.001
+   Mozhdehi A., 2024, ARXIV
+   Mozhdehi A, 2024, 32ND ACM SIGSPATIAL INTERNATIONAL CONFERENCE ON ADVANCES IN GEOGRAPHIC INFORMATION SYSTEMS, ACM SIGSPATIAL 2024, P17, DOI 10.1145/3678717.3691208
+   Newson Paul., 2009, Proceedings of the 17th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems, GIS '09, P336, DOI DOI 10.1145/1653771.1653818
+   Noaeen M, 2022, EXPERT SYST APPL, V199, DOI 10.1016/j.eswa.2022.116830
+   Peng NYZ, 2022, IEEE T INTELL TRANSP, V23, P8037, DOI 10.1109/TITS.2021.3075221
+   Qi ZY, 2025, TRANSPORTMETRICA B, V13, DOI 10.1080/21680566.2025.2491673
+   Rakha H., 2012, International Journal of Transportation Science and Technology, V1, P259, DOI [10.1260/2046-0430.1.3.259, DOI 10.1260/2046-0430.1.3.259]
+   Roijers DM, 2016, AI Matters, V2, P11, DOI 10.1145/3008665.3008670
+   Sarker Ankur, 2017, Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, V1, DOI [10.1145/3161408, 10.1145/3161408]
+   Sarker A, 2020, IEEE INT CONF MOB, P103, DOI 10.1109/MASS50613.2020.00023
+   Sarker A, 2019, IEEE IC COMP COM NET, DOI 10.1109/icccn.2019.8847163
+   Sun YC, 2017, J NETW COMPUT APPL, V83, P204, DOI 10.1016/j.jnca.2015.10.018
+   Uchendu I., 2023, P 40 INT C MACHINE L, V202, P34556
+   Walraven E, 2016, ENG APPL ARTIF INTEL, V52, P203, DOI 10.1016/j.engappai.2016.01.001
+   Xiao YY, 2020, APPL MATH COMPUT, V387, DOI 10.1016/j.amc.2020.125072
+   Xin W., 2019, IOP C SERIES MAT SCI
+   Yan Ding, 2017, 2017 IEEE International Conference on Pervasive Computing and Communications (PerCom), P207, DOI 10.1109/PERCOM.2017.7917867
+   Zeng WL, 2016, TRANSPORT RES C-EMER, V68, P194, DOI 10.1016/j.trc.2016.04.007
+   Zhao Y, 2010, 2010 8TH WORLD CONGRESS ON INTELLIGENT CONTROL AND AUTOMATION (WCICA), P3190, DOI 10.1109/WCICA.2010.5553980
+   Zhou Q, 2024, KNOWL-BASED SYST, V286, DOI 10.1016/j.knosys.2024.111400
+   Zhu Z, 2021, TRANSPORT RES B-METH, V150, P540, DOI 10.1016/j.trb.2021.06.014
+NR 44
+TC 0
+Z9 0
+U1 0
+U2 0
+PU KEAI PUBLISHING LTD
+PI BEIJING
+PA 16 DONGHUANGCHENGGEN NORTH ST, Building 5, Room 411, BEIJING, DONGCHENG
+   DISTRICT 100009, PEOPLES R CHINA
+SN 2046-0430
+EI 2046-0449
+J9 INT J TRANSP SCI TEC
+JI Int. J. Transp. Sci. Technol.
+PD SEP
+PY 2026
+VL 23
+BP 36
+EP 53
+DI 10.1016/j.ijtst.2025.06.001
+PG 18
+WC Transportation; Transportation Science & Technology
+WE Emerging Sources Citation Index (ESCI)
+SC Transportation
+GA PG0ZA
+UT WOS:001894358700001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Abdeta, D
+   Mamude, C
+AF Abdeta, Diriba
+   Mamude, Chala
+TI Household fuelwood consumption and determinants of green energy
+   technology adoption in rural Ethiopia
+SO ENERGY REPORTS
+LA English
+DT Article
+DE Agroecology; Biomass energy use; Solar energy, improved cookstoves;
+   CO(2)emissions; Energy transition; Forest conservation
+ID BIOGAS TECHNOLOGY; DRIVING FORCES; COOKSTOVES; STRATEGIES; DECISIONS;
+   EMISSIONS; AFRICA; DEMAND; STOVES; HEALTH
+AB Fuelwood remains the dominant household energy source in rural Ethiopia, driving deforestation, forest degradation, and carbon emissions. Promoting green energy technologies such as solar photovoltaic systems, improved cookstoves, and biogas offers a sustainable pathway to ease this pressure. However, most previous studies have predominantly focused on examining determinants of these technologies in isolation, leaving a critical gap in understanding the factors that influence their joint adoption. This study therefore aimed to quantify household fuelwood consumption and associated COQ emissions while examines the determinants of simultaneous adoption of multiple green energy technologies. The study employed a cross-sectional survey of 315 households, proportionally distributed across nine districts and three agroclimatic zones, conducted between January and June 2024. Household fuelwood consumption and COQ emissions were quantified using conversion factors and a standard emissions formula, with comparisons across agroecological zones performed using Welch's ANOVA and Games-Howell tests. The determinants of green energy technology adoption were analyzed using a binary logistic and multinomial logit regression models. The results showed that households consumed an average of 1.72 +/- 0.93 tons of fuelwood annually, equivalent to 1.85 +/- 1.00 tCOQe emissions, with highland households consuming more than those in midland and lowland areas. Results from regression models revealed that being a female-headed household, having a higher education level and income, and being a cooperative member significantly increased the likelihood of adopting green energy technologies, whereas larger tree land holdings and reliance on biomass residues reduced the adoption probability. Despite ongoing promotion efforts, only about 40% of sampled households adopted at least one type of green energy technology, with financial constraints, limited availability, and lack of awareness cited as major barriers to adoption. These findings highlight the need for context-specific interventions to accelerate adoption, mitigate forest degradation, and support Ethiopia's climate-resilient green economy strategy.
+C1 [Abdeta, Diriba] Jimma Res Ctr, Ethiopian Forestry Dev, Policy & Socio econ Res Program, POB 187, Jimma, Ethiopia.
+   [Mamude, Chala] Cent Ethiopia Res Ctr, Ethiopian Forestry Dev, Plantat Res Program, Addis Ababa, Ethiopia.
+RP Abdeta, D (corresponding author), Jimma Res Ctr, Ethiopian Forestry Dev, Policy & Socio econ Res Program, POB 187, Jimma, Ethiopia.
+EM diribaa@efd.gov.et
+RI Abdeta, Diriba/HCI-4718-2022
+OI Abdeta, Diriba/0000-0001-5151-2696
+CR Acheampong AO, 2023, J POLICY MODEL, V45, P445, DOI 10.1016/j.jpolmod.2023.01.002
+   Adane MM, 2020, ENVIRON HEALTH PREV, V25, DOI 10.1186/s12199-020-00851-y
+   Ahmad M, 2023, RESOUR POLICY, V86, DOI 10.1016/j.resourpol.2023.104173
+   Ang'u C, 2023, ENERGY REP, V9, P1990, DOI 10.1016/j.egyr.2023.01.026
+   Asfaw A.A., 2022, ETHIOP J SCI SUSTAIN, V9
+   Ashagrie TA, 2024, BMC PUBLIC HEALTH, V24, DOI 10.1186/s12889-024-20938-3
+   Bailis R, 2015, NAT CLIM CHANGE, V5, P266, DOI [10.1038/NCLIMATE2491, 10.1038/nclimate2491]
+   Bazgir A, 2024, FRONT FOR GLOB CHANG, V7, DOI 10.3389/ffgc.2024.1348461
+   Bekele M., 2015, 127 CIFOR
+   Belay T., 2024, HELIYON, V10
+   Bewket W., 2005, Eastern Africa Social Science Research Review, V21, P19, DOI DOI 10.1353/EAS.2005.0002
+   Beyene AD, 2013, ENERG ECON, V36, P605, DOI 10.1016/j.eneco.2012.11.003
+   Bhardwaj S. K., 2018, Current World Environment, V13, P380, DOI [10.12944/cwe.13.3.11, 10.12944/CWE.13.3.11]
+   Bhattacharyya SC, 2012, ENERGY SUSTAIN DEV, V16, P260, DOI 10.1016/j.esd.2012.05.002
+   Breen R, 2018, ANNU REV SOCIOL, V44, P39, DOI 10.1146/annurev-soc-073117-041429
+   Casati P, 2023, ENERGY SUSTAIN DEV, V72, P114, DOI 10.1016/j.esd.2022.12.003
+   Chan NW, 2015, J ASSOC ENVIRON RESO, V2, P133, DOI 10.1086/680256
+   Cochran W.G., 1977, SAMPLING TECHNIQUES
+   Cohen J., 2003, APPL MULTIPLE REGRES
+   Delacre M, 2019, INT REV SOC PSYCHOL, V32, DOI 10.5334/irsp.198
+   Derebe B, 2025, DISCOV SUSTAIN, V6, DOI 10.1007/s43621-024-00721-5
+   Districts' Administrative Offices, 2024, ADM OFF BACH M UNPUB
+   Dumga KT, 2023, ENERGY SUSTAIN DEV, V76, DOI 10.1016/j.esd.2023.101260
+   Eshetu AS, 2025, FRONT ENV SCI-SWITZ, V12, DOI 10.3389/fenvs.2024.1490691
+   FARRAR DE, 1967, REV ECON STAT, V49, P92, DOI 10.2307/1937887
+   FDRE, 2011, ETHIOPIAS CLIMATE RE
+   Gabisa EW, 2018, BIOMASS BIOENERG, V111, P77, DOI 10.1016/j.biombioe.2018.02.009
+   Gebreegziabher Z, 2018, RESOUR ENERGY ECON, V52, P173, DOI 10.1016/j.reseneeco.2018.01.006
+   Geissler S., 2013, BIOMASS ENERGY STRAT
+   Greene W.H., 2012, ECONOMETRIC ANAL, VSeventh
+   Guta DD, 2020, TECHNOL SOC, V61, DOI 10.1016/j.techsoc.2020.101249
+   Guta DD, 2018, J CLEAN PROD, V204, P193, DOI 10.1016/j.jclepro.2018.09.016
+   Hailu AD, 2021, AIMS ENERGY, V9, P1, DOI 10.3934/energy.2021001
+   Haq I, 2024, SCI REP-UK, V14, DOI 10.1038/s41598-024-52798-7
+   HAUSMAN J, 1984, ECONOMETRICA, V52, P1219, DOI 10.2307/1910997
+   Heltberg R, 2004, ENERG ECON, V26, P869, DOI 10.1016/j.eneco.2004.04.018
+   IEA, 2024, TRACKING SDG7 ENERGY
+   IEA, 2023, VISION CLEAN COOKING
+   IEA, 2022, INT ENERGY AGENCY IE
+   Jan I, 2020, J CLEAN PROD, V274, DOI 10.1016/j.jclepro.2020.123140
+   Jan I, 2012, RENEW SUST ENERG REV, V16, P3200, DOI 10.1016/j.rser.2012.02.038
+   Kabir H, 2013, RENEW SUST ENERG REV, V28, P881, DOI 10.1016/j.rser.2013.08.046
+   Kebede N, 2022, ENERGY SUSTAIN SOC, V12, DOI 10.1186/s13705-022-00370-4
+   Kelebe HE, 2017, ENERG ECON, V66, P272, DOI 10.1016/j.eneco.2017.06.022
+   Khan RWA, 2024, ENERGY SUSTAIN SOC, V14, DOI 10.1186/s13705-024-00448-1
+   Kim JH, 2019, KOREAN J ANESTHESIOL, V72, P558, DOI 10.4097/kja.19087
+   Kliestik T, 2015, PROC ECON FINANC, V23, P850, DOI 10.1016/S2212-5671(15)00485-2
+   Kulindwa YJ, 2018, ENERGY STRATEG REV, V20, P102, DOI 10.1016/j.esr.2017.12.005
+   Lehutova K., 2011, INT SCI C COMPUT SYS, P2209
+   Lewis JJ, 2012, ENVIRON HEALTH PERSP, V120, P637, DOI 10.1289/ehp.1104194
+   Li B, 2021, ENERG POLICY, V149, DOI 10.1016/j.enpol.2020.112101
+   Liao C, 2021, RENEW SUST ENERG REV, V145, DOI 10.1016/j.rser.2021.111063
+   Makonese T, 2018, ENERG ENVIRON-UK, V29, P29, DOI 10.1177/0958305X17739475
+   Mamuye F, 2018, SUSTAIN ENVIRON RES, V28, P32, DOI 10.1016/j.serj.2017.09.003
+   Manaye A, 2022, ENERGY SUSTAIN SOC, V12, DOI 10.1186/s13705-022-00355-3
+   Marie M, 2021, HELIYON, V7, DOI 10.1016/j.heliyon.2021.e06487
+   Masera OR, 2015, ANNU REV ENV RESOUR, V40, P121, DOI 10.1146/annurev-environ-102014-021318
+   Masera OR, 2000, WORLD DEV, V28, P2083, DOI 10.1016/S0305-750X(00)00076-0
+   McFadden D., 1974, FRONTIERS ECONOMETRI
+   McFadden D., 1972, CONDITIONAL LOGIT AN
+   Mengistu MG, 2016, RENEW ENERG, V93, P215, DOI 10.1016/j.renene.2016.02.066
+   Midilli A, 2006, ENERG POLICY, V34, P3623, DOI 10.1016/j.enpol.2005.08.003
+   Mittal S, 2018, ENERG POLICY, V112, P361, DOI 10.1016/j.enpol.2017.10.027
+   Mobarak AM, 2012, P NATL ACAD SCI USA, V109, P10815, DOI 10.1073/pnas.1115571109
+   Mondal MAH, 2018, ENERGY, V149, P161, DOI 10.1016/j.energy.2018.02.067
+   Musa Hasen Ahmed Musa Hasen Ahmed, 2017, Agricultural and Food Economics, V5, DOI [10.1186/s40100-017-0075-z, 10.1186/s40100-017-0075-z]
+   Mwirigi J, 2014, BIOMASS BIOENERG, V70, P17, DOI 10.1016/j.biombioe.2014.02.018
+   Padam G., 2018, ETHIOPIA BEYOND CONN
+   Pallant J., 2020, SPSS SURVIVAL MANUAL
+   Patinvoh RJ, 2019, CURR OPIN ENV SCI HL, V12, P30, DOI 10.1016/j.coesh.2019.09.006
+   Shakeel SR, 2023, ENERGY STRATEG REV, V50, DOI 10.1016/j.esr.2023.101178
+   Shallo L, 2020, ENERGY SUSTAIN SOC, V10, DOI 10.1186/s13705-019-0236-x
+   Smith KR, 2014, ANNU REV PUBL HEALTH, V35, P185, DOI 10.1146/annurev-publhealth-032013-182356
+   Stucki T, 2019, RES POLICY, V48, P546, DOI 10.1016/j.respol.2018.09.010
+   Stucki T, 2016, J CLEAN PROD, V131, P545, DOI 10.1016/j.jclepro.2016.04.144
+   Tahir SNA, 2010, ENVIRON POLLUT, V158, P2490, DOI 10.1016/j.envpol.2010.03.017
+   Tesfa Worku Tesfa Worku, 2017, Environmental Systems Research, V6, DOI [10.1186/s40068-017-0087-4, 10.1186/s40068-017-0087-4]
+   Tesfay A, 2024, ENERGIES, V17, DOI 10.3390/en17051011
+   Tran LN, 2023, ENERGY REP, V10, P1833, DOI 10.1016/j.egyr.2023.08.026
+   Türüç-Seraj F, 2025, SUSTAINABILITY-BASEL, V17, DOI 10.3390/su17114889
+   Uhunamure SE, 2019, RENEW SUST ENERG REV, V107, P264, DOI 10.1016/j.rser.2019.03.006
+   Uhunamure SE, 2017, J ENERGY SOUTH AFR, V28, P25, DOI 10.17159/2413-3051/2017/v28i1a1635
+   UNFCCC, 2012, UN FRAMEWORK CONVENT
+   van Dam J., 2017, CHARCOAL TRANSITION
+   van der Kroon B, 2013, RENEW SUST ENERG REV, V20, P504, DOI 10.1016/j.rser.2012.11.045
+   Viardot E, 2013, ENERG POLICY, V63, P756, DOI 10.1016/j.enpol.2013.08.034
+   World Bank, 2025, EVALUATION WORLD BAN
+   Xu ZJ, 2017, IOP C SER EARTH ENV, V93, DOI 10.1088/1755-1315/93/1/012076
+   Yalew AW, 2022, ENERGY SUSTAIN SOC, V12, DOI 10.1186/s13705-022-00356-2
+   Zegeye AA, 2025, J CLEAN PROD, V521, DOI 10.1016/j.jclepro.2025.146287
+NR 90
+TC 0
+Z9 0
+U1 1
+U2 1
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2352-4847
+J9 ENERGY REP
+JI Energy Rep.
+PD JUN
+PY 2026
+VL 15
+AR 109243
+DI 10.1016/j.egyr.2026.109243
+PG 17
+WC Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels
+GA FI9UK
+UT WOS:001719874100001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Loubet, P
+   Vincent, A
+   Collin, A
+   Dejous, C
+   Ghiotto, A
+   Jego, C
+AF Loubet, Philippe
+   Vincent, Adrien
+   Collin, Annabelle
+   Dejous, Corinne
+   Ghiotto, Anthony
+   Jego, Christophe
+TI Life cycle assessment of ICT in higher education: a comparison between
+   desktop and single-board computers
+SO INTERNATIONAL JOURNAL OF LIFE CYCLE ASSESSMENT
+LA English
+DT Article
+DE LCA; Environmental impacts; Green ICT
+AB Purpose Information and communications technology (ICT) plays a key role in higher education in improving the teaching process. Consequently, the environmental impacts associated with ICT are increasing, and innovative solutions must be deployed to reduce these impacts and increase students' awareness. Single-board computers (SBCs) are promising because they rely on less materials and energy than desktop computers (PCs). But additional servers are required to perform large-scale computations. Hence, this paper aims at conducting comparative LCA between SBCs and PCs.
+   Materials and methods The study is conducted in the context of a French engineering school with the following functional unit: "use 600 computers for 5 years in an engineering school." Two scenarios are defined to fulfil this functional unit. Scenario 1 is the use of 600 PCs (current infrastructure), and scenario 2 is the use of 600 SBCs combined with 6 servers (alternative infrastructure). The analysis includes the materials manufacturing, assembly, packaging, transport, use and end-of-life of each device. Life cycle inventory (LCI) of the foreground systems was generated using a variety of sources: disassembly of computers, counting of electronic components, datasheets, estimations, etc. LCI of the background systems is taken from ecoinvent 3.5. The selected life cycle impact assessment methodology is ReCiPe 2016 midpoint, and computation of impacts is done with openLCA 1.10.3.
+   Results and discussion Scenario 2 (SBCs + servers) generates 84 to 92% less impact than scenario 1 (PCs) in all categories. In terms of global warming, scenarios 1 and 2 generate 225 and 18 tCO2 eq per functional unit, respectively. This is explained by the large reduction in material and energy requirements for SBCs which is not counterbalanced by the servers. Equipment manufacturing accounts for the largest share of impacts in most categories for both scenarios (e.g., similar to 70% for global warming), followed by the use phase. This differs from the results found in the literature, as this study was conducted in the context of France, which has a low-carbon electricity mix.
+   Conclusions Our analysis has shown that SBCs combined with servers reduce the carbon footprint and other environmental impacts of ICT infrastructure for higher education. This study provides an example of low tech-oriented solution for students. Other prospective solutions (e.g., use of laptops) should be extensively studied in the future. From an LCA point of view, updating the inventory data related to background processes for electronic components is a necessary step forward to improve the certainty of the results.
+C1 [Loubet, Philippe] Univ Bordeaux, CNRS, UMR 5255, ISM,Bordeaux INP, F-33400 Talence, France.
+   [Vincent, Adrien; Dejous, Corinne; Ghiotto, Anthony; Jego, Christophe] Univ Bordeaux, CNRS, UMR 5218, IMS,Bordeaux INP, F-33400 Talence, France.
+   [Collin, Annabelle] Univ Bordeaux, CNRS, UMR 5251, IMB,Inria,Bordeaux INP, F-33400 Talence, France.
+C3 Universite de Bordeaux; Centre National de la Recherche Scientifique
+   (CNRS); CNRS - Institute of Chemistry (INC); Universite de Bordeaux;
+   Centre National de la Recherche Scientifique (CNRS); CNRS - Institute
+   for Engineering & Systems Sciences (INSIS); Universite de Bordeaux;
+   Centre National de la Recherche Scientifique (CNRS); Inria; CNRS -
+   National Institute for Mathematical Sciences (INSMI)
+RP Loubet, P (corresponding author), Univ Bordeaux, CNRS, UMR 5255, ISM,Bordeaux INP, F-33400 Talence, France.
+EM philippe.loubet@u-bordeaux.fr; adrien.vincent@enseirb-matmeca.fr;
+   annabelle.collin@u-bordeaux.fr; corinne.dejous@enseirb-matmeca.fr;
+   anthony.ghiotto@bordeaux-inp.fr; christophe.jego@enseirb-matmeca.fr
+RI Loubet, Philippe/M-4958-2016; Ghiotto, Anthony/U-6730-2019; Dejous,
+   Corinne/D-6083-2019
+OI Loubet, Philippe/0000-0002-8600-0874; Christophe,
+   JEGO/0000-0001-5964-6277; Dejous, Corinne/0000-0002-9004-7966
+CR [Anonymous], 2013, Commission Regulation (EU) No 283/2013 of 1 March 2013 setting out the data requirements for active substances, in accordance with the Regulation (EC) No 1107/2009 of the European Parliament and of the Council concerning the placing of plant protection products on the market. OJ L 93
+   [Anonymous], 2006, ISO 14040 2006 ENV M
+   Baun C, 2016, SPRINGERPLUS, V5, DOI 10.1186/s40064-016-1981-3
+   Dell, 2022, PRODUCT CARBON
+   Dell, 2021, UNDERSTANDING USES
+   Dell, 2022, DELL PREC 7820 TOW O
+   Dell, 2018, DELL PREC TOW 3620 O
+   Dell, 2019, DELL WYS 5470 THIN C
+   Ersts PJ., 2022, DotDotGoose
+   European Commission, 2012, DIR 2012 19 EC EUR P, DOI [10.3000/19770677.L_2012.197.eng, DOI 10.3000/19770677.L_2012.197.ENG]
+   Freitag C, 2021, PATTERNS, V2, DOI 10.1016/j.patter.2021.100340
+   Hischier R, 2007, Report No. 18, Part III ecoinvent
+   Johnston SJ, 2018, FUTURE GENER COMP SY, V89, P201, DOI 10.1016/j.future.2018.06.048
+   Maga D, 2013, INT J LIFE CYCLE ASS, V18, P861, DOI 10.1007/s11367-012-0499-3
+   Olivetti E., 2012, Design for Innovative Value Towards a Sustainable Society, P747
+   Sommer J, 2010, IEEE COMMUN SURV TUT, V12, P263, DOI 10.1109/SURV.2010.021110.00086
+   Stam G., 2016, INT J LIFE CYCLE ASS, DOI DOI 10.1007/s11367-016-1246-y
+   Subramanian K, 2017, J CLEAN PROD, V156, P828, DOI 10.1016/j.jclepro.2017.04.089
+   Teehan P, 2012, J IND ECOL, V16, pS182, DOI 10.1111/j.1530-9290.2011.00431.x
+   Wernet G, 2016, INT J LIFE CYCLE ASS, V21, P1218, DOI 10.1007/s11367-016-1087-8
+   Yao MA, 2010, ENVIRON SCI TECHNOL, V44, P7335, DOI 10.1021/es903297k
+NR 21
+TC 12
+Z9 14
+U1 0
+U2 26
+PU SPRINGER HEIDELBERG
+PI HEIDELBERG
+PA Europaplatz 3, HEIDELBERG, GERMANY
+SN 0948-3349
+EI 1614-7502
+J9 INT J LIFE CYCLE ASS
+JI Int. J. Life Cycle Assess.
+PD MAR
+PY 2023
+VL 28
+IS 3
+BP 255
+EP 273
+DI 10.1007/s11367-022-02131-z
+EA JAN 2023
+PG 19
+WC Engineering, Environmental; Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Environmental Sciences & Ecology
+GA 8X0HE
+UT WOS:000913548100001
+OA Green Submitted
+DA 2026-11-18
+ER
+
+PT J
+AU Mehmood, A
+   Cheema, AR
+   Salam, M
+   Ahmed, SUD
+   Moghayedi, A
+   Vassilev, V
+   Aburamadan, R
+AF Mehmood, Abid
+   Cheema, Abdur Rehman
+   Salam, Madiha
+   Ahmed, Saeed Ud Din
+   Moghayedi, Alireza
+   Vassilev, Vasilena
+   Aburamadan, Rania
+TI From theory to practice: lessons from transformative learning through a
+   net-zero design competition
+SO DEVELOPMENT IN PRACTICE
+LA English
+DT Article
+DE Experiential learning; renewable energy; design competition; sustainable
+   development; transformative education; higher education for sustainable
+   development
+AB This practical note explores the impact of transformative learning through an international design competition focused on net-zero housing in South Asia, the Middle East and North Africa, and sub-Saharan Africa. By fostering interdisciplinary collaboration and hands-on engagement, the competition equipped young professionals with practical skills to address climate-responsive housing challenges. Participants designed affordable, sustainable homes using renewable energy solutions tailored to middle-income households in a Global South setting, supported by workshops, skill-building sessions, and expert feedback. Survey findings highlighted the potential for such initiatives to bridge education, policy, and practice, promoting inclusivity and innovation. This work demonstrates the transformative role of experiential education in advancing sustainability considerations, addressing affordability, and aligning with the Sustainable Development Goals (SDGs).
+C1 [Mehmood, Abid] Cardiff Univ, Sch Geog & Planning, Glamorgan Bldg,Room 1-76,King Edward VII Ave, Cardiff CF10 3WA, Wales.
+   [Cheema, Abdur Rehman] Int Water Management Inst IWMI, Water Governance & Polit Econ, Lahore, Pakistan.
+   [Salam, Madiha; Ahmed, Saeed Ud Din] NED Univ Engn & Technol, Dept Architecture & Planning, Karachi, Pakistan.
+   [Moghayedi, Alireza] Univ West England, Architecture & Built Environm, Bristol, England.
+   [Vassilev, Vasilena] Northeastern Univ London, Design & Commun Studies, London, England.
+   [Aburamadan, Rania] Appl Sci Univ, Fac Engn, Amman, Jordan.
+C3 Cardiff University; PCSIR Laboratories Complex; Ned University of
+   Engineering & Technology; University of West England; Applied Science
+   Private University
+RP Mehmood, A (corresponding author), Cardiff Univ, Sch Geog & Planning, Glamorgan Bldg,Room 1-76,King Edward VII Ave, Cardiff CF10 3WA, Wales.
+EM MehmoodA1@cardiff.ac.uk
+RI ; Salam, Madiha/ABA-1247-2022; Cheema, Abdur Rehman/H-6383-2013;
+   Aburamadan, Rania/N-8831-2013; Moghayedi, Alireza/AAW-1267-2020; Ahmed,
+   Saeed Ud Din/PJA-7529-2026
+OI Vassilev, Vasilena/0009-0005-0865-2526; Mehmood,
+   Abid/0000-0003-3719-6388; Salam, Madiha/0000-0002-4281-4112; Cheema,
+   Abdur Rehman/0000-0003-0945-1986; Aburamadan, Rania/0000-0003-3260-5322;
+   Moghayedi, Alireza/0000-0002-4165-0777; Ahmed, Saeed Ud
+   Din/0000-0002-3962-4887
+FU Royal Academy of Engineering [FC-2122-2-21]
+FX This work was supported by Royal Academy of Engineering [grant number
+   Frontiers Champions grant FC-2122-2-21].
+CR Alam Ashraf, 2022, ECS Transactions, V107, P9827, DOI [10.1149/10701.9827ecst, 10.1149/10701.9827ecst]
+   Backman M, 2019, INT J SUST HIGHER ED, V20, P139, DOI 10.1108/IJSHE-06-2018-0109
+   Cheema Abdur Rehman, 2024, Development Studies Research, V11, DOI [10.1080/21665095.2024.2414028, 10.1080/21665095.2024.2414028]
+   Jenkins A., 2011, Journal of Community Engagement Scholarship, V4, P52, DOI [10.54656/XKNT9046, DOI 10.54656/XKNT9046, 10.54656/xknt9046]
+   Kolb D.A., 1984, EXPERIENTIAL LEARNIN
+   Lawrence M, 2024, GLOB SUSTAIN, V7, DOI 10.1017/sus.2024.1
+   O'Sullivan K, 2020, ENERG POLICY, V138, DOI 10.1016/j.enpol.2020.111288
+   Reeb RN, 2024, J PREV INTERV COMMUN, V52, P173, DOI 10.1080/10852352.2024.2317671
+   United Nations Environment Programme, 2022, 2022 GLOBAL STATUS R, DOI [https://doi.org/10.1007/978-3-031-25984-5302264, DOI 10.1007/978-3-031-25984-5302264]
+NR 9
+TC 0
+Z9 0
+U1 1
+U2 2
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 0961-4524
+EI 1364-9213
+J9 DEV PRACT
+JI Dev. Pract.
+PD FEB 17
+PY 2026
+VL 36
+IS 2
+BP 170
+EP 175
+DI 10.1080/09614524.2025.2520301
+EA JUN 2025
+PG 6
+WC Development Studies
+WE Emerging Sources Citation Index (ESCI)
+SC Development Studies
+GA FZ7MN
+UT WOS:001517002500001
+OA Green Submitted, hybrid
+DA 2026-11-18
+ER
+
+PT C
+AU Al Sufi, S
+   Kabir, JF
+   Chowdhury, NUR
+   Al Hadi, A
+AF Al Sufi, Suaib
+   Kabir, Jannatul Fatima
+   Chowdhury, Nahid-Ur-Rahman
+   Al Hadi, Abdullah
+GP IEEE
+TI Design and Simulation of a Rooftop Solar PV System for Ahsanullah
+   University of Science and Technology in Bangladesh
+SO 2022 INTERNATIONAL CONFERENCE ON ENERGY AND POWER ENGINEERING, ICEPE
+LA English
+DT Proceedings Paper
+CT International Conference on Energy and Power Engineering (ICEPE)
+CY NOV 24-26, 2022
+CL Brac Univ, Dept Elect & Elect Engn, Dhaka, BANGLADESH
+SP IEEE Power & Energy Soc
+HO Brac Univ, Dept Elect & Elect Engn
+DE Solar PV; Renewable source; SAM; Module; Inverter; Tilt; Shading; LCOE;
+   IRR; Payback period; component; formatting; style; styling; insert
+AB Renewable energy sources, especially solar PV has become a prominent source of electricity. Installation of rooftop solar PV has gained interest nowadays to reduce electricity bills, dependence on grid electricity, and carbon emissions. Considering the load pattern, solar PV is a very attractive energy source for academic institutions. This research explored the electricity consumption of Ahsanullah University of Science & Technology (AUST) academic campus and a plausible design for rooftop solar PV installation. An economic analysis is also presented to determine the LCOE, the payback period and to check the project's financial viability. According to the previous consumption, location-based weather data, available total rooftop space, and the cost of solar PV systems, the analysis revealed that the campus consumes 1632 MWh annually and the available rooftop area of 2950 square meters can house an on-grid photovoltaic system with a capacity of 330 kWp to fulfill partial electricity demand. The electricity production of the system will be 466.36 MWh per year, covering different percentages of the total demand in different months of the year with a capital cost of $330,000. The optimized system designed in this research would save around $50,000 in electricity bills annually and could operate as a smart option to address sustainable energy goals.
+C1 [Al Sufi, Suaib] Bangladesh Univ Engn & Technol, Dept Elect & Elect Engn, Dhaka, Bangladesh.
+   [Kabir, Jannatul Fatima; Chowdhury, Nahid-Ur-Rahman] Ahsanullah Univ Sci & Technol, Dept Elect & Elect Engn, Dhaka, Bangladesh.
+   [Al Hadi, Abdullah] Texas A&M Univ, Dept Elect & Elect Engn, Kingsville, TX USA.
+C3 Bangladesh University of Engineering & Technology (BUET); Ahsanullah
+   University of Science & Technology (AUST); Texas A&M University System;
+   Texas A&M University Kingsville
+RP Al Sufi, S (corresponding author), Bangladesh Univ Engn & Technol, Dept Elect & Elect Engn, Dhaka, Bangladesh.
+EM sanam.sufi2608@gmail.com; kabirananna85@gmail.com; nahid.eee@aust.edu;
+   abdullah.al.hadi.bd@gmail.com
+RI CHOWDHURY, NAHID-UR-RAHMAN/KIJ-5815-2024; Hadi, Abdullah Al/W-3729-2018
+OI CHOWDHURY, NAHID-UR-RAHMAN/0000-0003-3284-9626; 
+CR Al Mehadi A., 2021, IOP C SER MAT SCI EN, V1045, DOI [10.1088/1757-899x/1045/1/012011, DOI 10.1088/1757-899X/1045/1/012011]
+   Al-Najideen Mohammad I., 2017, Resource-Efficient Technologies, V3, P440, DOI [10.18799/24056529/2017/4/164, 10.1016/j.reffit.2017.04.005, 10.1016/j.reffit.2017.04.005]
+   [Anonymous], Global electricity demand by region in the Stated Policies Scenario, 2000-2040
+   Centre for Green Energy Technology Pondicherry University Puducherry India, 2017, International Journal of Electronics and Electrical Engineering, P76, DOI [10.18178/ijeee.5.1.76-83, 10.18178/ijeee.5.1.76-83, DOI 10.18178/IJEEE.5.1.76-83]
+   energy.gov, BENEFITSOFSOLAR
+   Islam MA, 2016, Computational Water Energy and Environmental Engineering, V05, P54, DOI [10.4236/cweee.2016.52006, 10.4236/cweee.2016.52006, DOI 10.4236/CWEEE.2016.52006]
+   Krishna Y., 2021, J PHYS C SERIES, V2120, DOI DOI 10.1088/1742-6596/2120/1/012035
+   Nasution Elvy Sahnur, 2020, 2020 4rd International Conference on Electrical, Telecommunication and Computer Engineering (ELTICOM). Proceedings, P191, DOI 10.1109/ELTICOM50775.2020.9230526
+   Nazmul RB, 2017, 2017 IEEE INTERNATIONAL WIE CONFERENCE ON ELECTRICAL AND COMPUTER ENGINEERING (IEEE WIECON-ECE 2017), P25, DOI 10.1109/WIECON-ECE.2017.8468880
+   ndre.sreda, SHAREOFSOLARTECHNOLO
+   ndre.sreda, ELECTRICITYGENERATIO
+   ndre.sreda, RENEWABLEENERGYINSTA
+   ourworldindata, Energy Production and Consumption
+   Podder AK, 2021, INT J LOW-CARBON TEC, V16, P1317, DOI 10.1093/ijlct/ctab056
+   Tahera KU, 2018, 2018 10TH INTERNATIONAL CONFERENCE ON ELECTRICAL AND COMPUTER ENGINEERING (ICECE), P437, DOI 10.1109/ICECE.2018.8636740
+   Tamim M., 2022, The Daily Star
+   thedailystar, TARGET GENERATE 4100
+NR 17
+TC 1
+Z9 1
+U1 0
+U2 0
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+BN 978-1-6654-5577-0
+PY 2022
+DI 10.1109/ICEPE56629.2022.10044910
+PG 6
+WC Green & Sustainable Science & Technology; Energy & Fuels
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Science & Technology - Other Topics; Energy & Fuels
+GA BV1HT
+UT WOS:000986651600030
+DA 2026-11-18
+ER
+
+PT J
+AU Dai, P
+   Wang, K
+   Xie, YJ
+   Wang, ZG
+   Xiao, AR
+   Zhang, ZQ
+   Wang, YJ
+AF Dai, Peng
+   Wang, Ke
+   Xie, Yanjiao
+   Wang, Zhigang
+   Xiao, Anran
+   Zhang, Ziqi
+   Wang, Yanjun
+TI Public Service Facility Layout Types, Travel Carbon Emissions, and
+   Low-Carbon Renewal Strategies in TOD Blocks
+SO SUSTAINABILITY
+LA English
+DT Article
+DE low-carbon travel behavior; facility layout type; TOD block; renewal
+   mode
+AB The spatial organization of public service facilities within transit-oriented development TOD blocks is closely related to residents' daily travel conditions and travel-related carbon emissions. This study examined all 172 operating metro station areas in Qingdao using public service facility POIs, buildings, pedestrian road network and population data, field observations, and a resident travel survey. K-means clustering, spatial syntax analysis, Global Moran's I, spatial regression, FDR-adjusted Pearson correlation analysis, and scenario simulation were jointly applied. Four facility layout types were identified: Spatially Balanced Type, Main-Road-Concentrated Type, Point-Concentrated Type, and Scattered-and-Disordered Type. The survey included 240 valid respondents distributed across all 41 station areas along Qingdao Metro Line 1. The Spatially Balanced Type had the lowest mean weekly per capita travel carbon emissions, followed by the Main-Road-Concentrated Type, whereas the Point-Concentrated and Scattered-and-Disordered types had similarly higher emission levels. The density and accessibility of Commercial and Entertainment facilities, Medical and Health facilities, and total facilities remained negatively associated with travel carbon emissions after FDR correction. Spatial syntax analysis showed that higher road network integration and connectivity were associated with stronger facility agglomeration. Facility density, road density, and population density exhibited significant positive network-based spatial autocorrelation, and the spatial error model provided the best fit, identifying positive associations of facility density with road density and population density. Based on these findings and field observations, three differentiated renewal pathways-node embedding, proximity coordination, and intensive integration-were proposed. Under the specified scenario, a 20% increase in facilities was associated with modeled reductions in aggregate weekly carbon emissions of 32.3% in Li Village, 28.1% in the University of Petroleum station area, and 33.0% in Jinggangshan Road. These results suggest that improving overall facility coverage may support lower-carbon travel across different facility layout contexts. This study connects facility layout typology, spatial structure, travel carbon emission associations, and differentiated renewal strategies at the TOD-block scale.
+C1 [Dai, Peng; Wang, Ke; Xiao, Anran; Zhang, Ziqi; Wang, Yanjun] Shandong Univ Sci & Technol, Coll Civil Engn & Architecture, Qingdao 266590, Peoples R China.
+   [Xie, Yanjiao] Nat Resources Bur Qingdao West Coast New Area, Qingdao 266555, Peoples R China.
+   [Wang, Zhigang] Qingdao Urban Planning & Design Res Inst, Qingdao 266071, Peoples R China.
+C3 Shandong University of Science & Technology
+RP Wang, YJ (corresponding author), Shandong Univ Sci & Technol, Coll Civil Engn & Architecture, Qingdao 266590, Peoples R China.
+EM dp@sdust.edu.cn; 202482040010@sdust.edu.cn; xxhxmh@163.com;
+   qdghywzg@163.com; 202311050227@sdust.edu.cn; 202482040015@sdust.edu.cn;
+   wangyanjun@sdust.edu.cn
+CR [Anonymous], 2018, 501802018 GB
+   Bertaud A., 2004, SPATIAL ORG CITIES D
+   Chai Y., 2025, SHANGHAI URBAN PLAN, V3, P1
+   [陈锦垚 Chen Jinyao], 2025, [陕西师范大学学报. 自然科学版, Journal of Shaanxi Normal University. Natural Science Edition], V53, P84
+   Editorial Department of Urban Planning Forum, 2020, Urban Plan Forum, V1, P1
+   Han F., 2020, Planners, V36, P5
+   Hillier B., 1996, SPACE IS MACHINE CON, P125
+   Huang H., 2021, Planners, V37, P81
+   [黄巧丽 Huang Qiaoli], 2025, [复旦学报. 自然科学版, Journal of Fudan University. Natural Sciences], V64, P218
+   Huang Y., 2025, URBAN PLAN INT, V41, P95
+   Institute of Comprehensive Transportation National Development and Reform Commission of China, 2008, TRANSPORT CHINA ENER
+   Jiang M., 2022, Hebei Acad. J., V42, P140
+   Jung MC, 2024, SUSTAIN CITIES SOC, V113, DOI 10.1016/j.scs.2024.105656
+   Lee S, 2017, CITIES, V70, P11, DOI 10.1016/j.cities.2017.06.004
+   Li JJ, 2026, BUILD ENVIRON, V291, DOI 10.1016/j.buildenv.2026.114221
+   [李沐寒 Li Muhan], 2025, [城市规划, City Planning Review], V49, P105
+   Li WJ, 2025, Landscape Architecture, V32, P71, DOI [10.3724/j.fjyl.202409130536, 10.3724/j.fjyl.202409130536, DOI 10.3724/J.FJYL.202409130536]
+   Li Y., 2022, Planner, V38, P64
+   Li Y, 2025, CITIES, V167, DOI 10.1016/j.cities.2025.106407
+   [刘恒 Liu Heng], 2025, [热带地理, Tropical Geography], V45, P860
+   Liu Q., 2024, SHANGHAI URBAN PLAN, V6, P139
+   [刘若阳 Liu Ruoyang], 2022, [城市发展研究, Urban Studies], V29, P56
+   [刘翔 Liu Xiang], 2024, [城市规划学刊, Urban Planning Forum], P34
+   Lv D., 2023, PLANNERS, V39, P139
+   Malekzadeh M, 2025, CITIES, V167, DOI 10.1016/j.cities.2025.106321
+   Pellicelli G, 2025, SUSTAIN CITIES SOC, V134, DOI 10.1016/j.scs.2025.106953
+   Ramos CDG, 2026, TRANSPORT REV, V46, P109, DOI 10.1080/01441647.2025.2551780
+   [沈育辉 Shen Yuhui], 2022, [南方建筑, South Architecture], P72
+   [孙娟 Sun Juan], 2022, [城市规划学刊, Urban Planning Forum], P102
+   Tan Y., 2025, Areal Res. Dev, V44, P79
+   [王太泽 Wang Taize], 2025, [规划师, Planners], V41, P111
+   Wang Y, 2024, HUM SOC SCI COMMUN, V11, DOI 10.1057/s41599-024-04321-6
+   [吴爱华 Wu Aihua], 2024, [城市发展研究, Urban Studies], V31, P80
+   [谢庆哲 Xie Qingzhe], 2024, [西部人居环境学刊, Journal of Human Settlements in West China], V39, P133
+   Xu L., 2024, Planner, V40, P128
+   Xu Q., 2023, J WUHAN SPORTS U, V57, P22
+   Xu Y., 2022, Urban Plann. Forum, VS1, P70, DOI DOI 10.16361/J.UPF.202207010
+   Xu YF, 2026, J TRANSP GEOGR, V131, DOI 10.1016/j.jtrangeo.2026.104550
+   Yuen W, 2025, J TRANSP GEOGR, V129, DOI 10.1016/j.jtrangeo.2025.104418
+   [张晓荣 Zhang Xiaorong], 2025, [城市规划, City Planning Review], V49, P43
+   Zhang Y., 2024, URBAN DEV STUD, V31, P13
+   Zhang YW, 2025, SUSTAIN CITIES SOC, V130, DOI 10.1016/j.scs.2025.106574
+   [赵鹏军 Zhao Pengjun], 2022, [地理科学, Scientia Geographica Sinica], V42, P1176
+   Zhong L., 2022, Shanghai Urban Plan. Rev, V2, P101
+   Zhou J., 2022, Planners, V38, P96
+   [周弦 Zhou Xian], 2020, [城市规划学刊, Urban Planning Forum], P57
+   [周兆森 Zhou Zhaosen], 2024, [中国园林, Chinese Landscape Architecture], V40, P56
+NR 47
+TC 0
+Z9 0
+U1 4
+U2 4
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD AUG 21
+PY 2026
+VL 18
+IS 16
+AR 8583
+DI 10.3390/su18168583
+PG 33
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA NH6RI
+UT WOS:001860125900001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Heo, K
+   Pyo, C
+   Duan, A
+   Courtemanche, R
+   Tuen, YJ
+   Courtemanche, DJ
+AF Heo, Kayoung
+   Pyo, Chanwoo
+   Duan, Alice
+   Courtemanche, Rebecca
+   Tuen, Young Ji
+   Courtemanche, Douglas J.
+TI Carbon Emissions Associated with Patient Travel for Visits at a
+   Pediatric Tertiary Care Center: A Retrospective Analysis
+SO PLASTIC SURGERY
+LA English
+DT Article
+DE Carbon emissions; healthcare; patient travel; planetary health; climate
+   change; changements climatiques; d & eacute;placements des patients; &
+   eacute;missions de carbone; sant & eacute; de la plan & egrave;te; syst
+   & egrave;me de sant & eacute;
+AB Background: Carbon emissions associated with patient travel for hospital visits contribute to climate change. This study estimated carbon emissions from patients travelling for in-person visits and carbon emissions associated with virtual health visits at the BC Children's and Women's Hospital Campus in 2021-2022. Methods: Anonymized visit data categorized by in-person/virtual, and aggregated by patients' home city/town, and fiscal quarter was obtained. Mode of travel assumptions were based on economic region and seasonality. Carbon dioxide equivalent emissions (CO2e) for a realistic scenario and alternative scenarios were calculated using equations derived from reference data. Results: There were 397,962 patient visits (19% virtual) associated with an estimated 10,001 metric tons of CO2e. Alternative scenarios showed that if patients from Northern or Interior regions travelled by plane during the winter, emissions decreased (-14%). While the proportion of visits that were virtual ranged from 16% to 40% by region, if all regions had 40% virtual visits, emissions would decrease by 14%. The largest reduction in carbon emissions (-26%) was found in the scenario where patients from Northern and Interior regions travelled by plane in the winter and the proportion of virtual visits increased to 40%. Conclusion: These findings underscore the need to raise awareness of the carbon footprint of healthcare related travel. The study urges a thoughtful consideration of planetary health when choosing between in-person and virtual visits, recognizing the ability to lower emissions by conducting virtual visits where appropriate.
+C1 [Heo, Kayoung] Univ British Columbia, Dept Psychiat, Vancouver, BC, Canada.
+   [Pyo, Chanwoo] Univ British Columbia, Dept Mech Engn, Vancouver, BC, Canada.
+   [Duan, Alice] British Columbia Childrens Hosp, Off Pediat Surg Evaluat & Innovat, Vancouver, BC, Canada.
+   [Courtemanche, Rebecca; Tuen, Young Ji; Courtemanche, Douglas J.] Univ British Columbia, Div Plast Surg, Vancouver, BC, Canada.
+   [Courtemanche, Rebecca; Tuen, Young Ji; Courtemanche, Douglas J.] British Columbia Childrens Hosp, Div Plast Surg, Vancouver, BC, Canada.
+C3 University of British Columbia; University of British Columbia; BC
+   Children's Hospital; University of British Columbia; University of
+   British Columbia; BC Children's Hospital; University of British Columbia
+RP Courtemanche, DJ (corresponding author), Univ British Columbia, BC Childrens Hosp, Div Plast Surg, 4480 Oak St, Vancouver, BC V6H 3V4, Canada.
+EM douglas.courtemanche@ubc.ca
+RI Courtemanche, Douglas/HLQ-2918-2023
+OI Courtemanche, Douglas/0000-0003-3720-9302; Courtemanche,
+   Rebecca/0000-0002-8805-3670
+FU Faculty of Medicine, University of British Columbia [Summer Student
+   Research Program]
+FX Kayoung Heo's work was funded by a 2023 University of British Columbia,
+   Faculty of Medicine Summer Student Research Program Award. Kayoung Heo
+   was awarded a $1000 Travel Award for best presentation at the 2023 BC
+   Children's Hospital Evidence-to-Innovation Student & Trainee Fall
+   Research Forum.
+CR Alexander R, 2018, CAN J ANESTH, V65, P221, DOI 10.1007/s12630-017-1006-x
+   [Anonymous], How to Calculate Emissions from a Ferry Journey
+   [Anonymous], 2022, 2021 TOP 50 GLOBAL R, P1
+   [Anonymous], About us
+   Bajwa B, 2025, PLAST SURG-CHIR PLAS, V33, P419, DOI 10.1177/22925503241305635
+   Berniak-Wozny J, 2023, INT J ENV RES PUB HE, V20, DOI 10.3390/ijerph20020908
+   Bressler RD, 2021, NAT COMMUN, V12, DOI 10.1038/s41467-021-24487-w
+   Calvin K, 2023, CLIMATE CHANGE 2023, DOI [10.59327/ipcc/ar6-9789291691647, DOI 10.59327/IPCC/AR6-9789291691647]
+   Canadian Institute for Health Information, 2022, Canadian COVID-19 Intervention Timeline
+   carbonfootprint, Carbon Footprint Calculator
+   Eckelman MJ, 2018, PLOS MED, V15, DOI 10.1371/journal.pmed.1002623
+   Economic Regions in British Columbia Major Cities in Canada, Trade and Invest BC
+   Google Maps, About us
+   gov.scot, Making the NHS more environmentally friendly
+   Government of Canada SC, 2022, Vehicle registrations, by type of vehicle and fuel type
+   Government of Canada SC, 2022, Profile table, Census Profile, 2021 Census of Population - British Columbia
+   Lim AEK, 2013, AUST HEALTH REV, V37, P369, DOI 10.1071/AH13022
+   Obringer R, 2021, RESOUR CONSERV RECY, V167, DOI 10.1016/j.resconrec.2020.105389
+   Patel KB, 2023, JAMA NETW OPEN, V6, DOI 10.1001/jamanetworkopen.2022.53788
+   Rodríguez-Jiménez L, 2023, J ADV NURS, V79, P2830, DOI 10.1111/jan.15671
+   Services M of C, Population Estimates - Province of British Columbia
+   Spruell T, 2021, EMERG MED J, V38, P315, DOI 10.1136/emermed-2020-210421
+   Telehealth Data Usage, coreplus help centre
+   Teucher A., 2024, Map Layers and Spatial Utilities for British Columbia in R Version 2.2.1, Package "bcmaps
+   US EPA O, 2015, Greenhouse Gas Equivalencies Calculator
+   Valdre P., 2023, World Economic Forum
+   Yusuf H, 2024, J CLIN ONCOL, V42
+NR 27
+TC 0
+Z9 0
+U1 0
+U2 0
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 2292-5503
+EI 2292-5511
+J9 PLAST SURG-CHIR PLAS
+JI Plast. Surg.
+PD NOV
+PY 2026
+VL 34
+IS 4
+BP 799
+EP 807
+DI 10.1177/22925503251411856
+EA JAN 2026
+PG 9
+WC Surgery
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Surgery
+GA QM5WT
+UT WOS:001656261100001
+PM 41522332
+OA Green Published, hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Vasenev, V
+   van Velthuijsen, R
+   Hoosbeek, MR
+   Dvornikov, Y
+   Korneykova, MV
+AF Vasenev, Viacheslav
+   van Velthuijsen, Robin
+   Hoosbeek, Marcel R.
+   Dvornikov, Yury
+   Korneykova, Maria V.
+TI The Variation and Driving Factors of Soil Organic Carbon Stocks and Soil
+   CO2 Emissions in Urban Infrastructure: Case of a University
+   Campus
+SO SOIL SYSTEMS
+LA English
+DT Article
+DE urban green infrastructure; constructed Technosols; carbon
+   sequestration; nature-based solutions; soil and land management
+ID LAND-USE; MICROBIAL RESPIRATION; TURF GRASS; MATTER; STORAGE; AREAS;
+   SEQUESTRATION; TEMPERATURE; SENSITIVITY; MANAGEMENT
+AB The development of urban green infrastructures (UGI) is considered among the main nature-based solutions for climate mitigation in cities; however, the role of soils in the carbon (C) balance of UGI ecosystems remains largely overlooked. Urban green spaces are typically dominated by constructed Technosols, created by adding organic materials on top of former natural or agricultural subsoils. The combined effects of land-use history and current UGI management result in a high spatial variation of soil organic carbon (SOC) stocks and soil CO2 emissions. Our study aimed to explore this variation for the case of Wageningen University campus. Developed on a former agricultural land, the campus area includes green spaces dominated by trees, shrubs, lawns, and herbs, with well-documented management practices for each vegetation type. Across the campus area (similar to 32 ha), a random stratified topsoil sampling (n = 90) was conducted to map the spatial variation of topsoil (0-10 cm) SOC stocks. At the key sites (n = 8), representing different vegetation types and time of development (old, intermediate, and recent), SOC profile distribution was analyzed including SOC fractionation in surface and subsequent horizons, as well as the dynamics in soil CO2 emissions, temperature, and moisture. Topsoil SOC contents on campus ranged from 1.1 to 5.5% (95% confidence interval). On average, SOC stocks under trees and shrubs were 10-15% higher than those under lawns and herbs. The highest CO2 emissions were observed from soil under lawns and coincided with a high proportion of labile SOC fraction. Temporal dynamics in soil CO2 emissions were mainly driven by soil temperature, with the strongest relation (R-2 = 0.71-0.88) observed for lawns. Extrapolating this relationship to the calendar year and across the campus area using high-resolution remote sensing data on surface temperatures resulted in a map of the CO2 emissions/SOC stocks ratio, used as a spatial proxy for C turnover. Areas dominated by recent and intermediate lawns emerged as hotspots of rapid C turnover, highlighting important differences in the role of various UGI types in the C balance of urban green spaces.
+C1 [Vasenev, Viacheslav; van Velthuijsen, Robin] Wageningen Univ, Soil Geog & Landscape Grp, NL-6707 Wageningen, Netherlands.
+   [van Velthuijsen, Robin; Hoosbeek, Marcel R.] Wageningen Univ, Soil Chem & Chem Soil Qual Grp, NL-6707 Wageningen, Netherlands.
+   [Dvornikov, Yury; Korneykova, Maria V.] Peoples Friendship Univ Russia RUDN Univ, Agrarian & Technol Inst, Moscow 117198, Russia.
+C3 Wageningen University & Research; Wageningen University & Research;
+   Peoples Friendship University of Russia
+RP Vasenev, V (corresponding author), Wageningen Univ, Soil Geog & Landscape Grp, NL-6707 Wageningen, Netherlands.
+EM slava.vasenev@wur.nl; robin.v.velthuijsen@gmail.com;
+   marcel.hoosbeek@wur.nl; ydvornikow@gmail.com; korneykova.maria@mail.ru
+RI Dvornikov, Yury/J-5087-2016; Hoosbeek, Marcel/OKS-9557-2025; vasenev,
+   viacheslav/N-8451-2016; Korneykova, Maria/F-7166-2017
+OI vasenev, viacheslav/0000-0003-0286-3021; 
+FU SGL and SOC groups of Wageningen University; Russian Science Foundation
+   project [19-77-300-12]; RUDN University Scientific Projects Grant System
+   [202414-2-000]
+FX Experimental research was carried out as part of the MSc thesis project
+   supported by SGL and SOC groups of Wageningen University. Remote sensing
+   analysis and modelling was supported by Russian Science Foundation
+   project # 19-77-300-12. Processing and interpretation of the results was
+   supported by the RUDN University Scientific Projects Grant System
+   (Project 202414-2-000).
+CR Abakumov E. V., 2019, Gigiena i Sanitariya, P22, DOI [10.18821/0016-9900-2019-98-1-22-27, 10.18821/0016-9900-2019-98-1-22-27]
+   allecijfers, STATISTIEKEN WOONPLA
+   Alpaidze L, 2023, FORESTS, V14, DOI 10.3390/f14010121
+   Ariluoma M, 2021, URBAN FOR URBAN GREE, V57, DOI 10.1016/j.ufug.2020.126939
+   Bae J, 2015, LANDSCAPE URBAN PLAN, V136, P57, DOI 10.1016/j.landurbplan.2014.11.015
+   Baldridge AM, 2009, REMOTE SENS ENVIRON, V113, P711, DOI 10.1016/j.rse.2008.11.007
+   Bandaranayake W, 2003, AGRON J, V95, P558, DOI 10.2134/agronj2003.0558
+   Beesley L, 2012, J ENVIRON MANAGE, V104, P158, DOI 10.1016/j.jenvman.2012.03.024
+   Bongiorno G, 2019, ECOL INDIC, V99, P38, DOI 10.1016/j.ecolind.2018.12.008
+   Bouma J, 2022, LAND-BASEL, V11, DOI 10.3390/land11122178
+   Brianskaia IP, 2020, EURASIAN SOIL SCI+, V53, P1809, DOI 10.1134/S1064229320120042
+   Cambou A, 2018, SCI TOTAL ENVIRON, V644, P452, DOI 10.1016/j.scitotenv.2018.06.322
+   CBS, 2021, INWONERS GEMEENTE
+   Chakraborty T, 2021, REMOTE SENS ENVIRON, V265, DOI 10.1016/j.rse.2021.112682
+   Chen CD, 2023, URBAN FOR URBAN GREE, V86, DOI 10.1016/j.ufug.2023.127997
+   Chen WJ, 2013, EUR J SOIL BIOL, V54, P63, DOI 10.1016/j.ejsobi.2012.10.001
+   Chin MY, 2023, PEDOSPHERE, V33, P683, DOI 10.1016/j.pedsph.2023.01.015
+   Contosta AR, 2020, LANDSCAPE URBAN PLAN, V196, DOI 10.1016/j.landurbplan.2019.103724
+   Cotrufo MF, 2022, ADV AGRON, V172, P1, DOI 10.1016/bs.agron.2021.11.002
+   Cotrufo MF, 2013, GLOBAL CHANGE BIOL, V19, P988, DOI 10.1111/gcb.12113
+   Coull M, 2021, AGRONOMY-BASEL, V11, DOI 10.3390/agronomy11040649
+   Decina SM, 2016, ENVIRON POLLUT, V212, P433, DOI 10.1016/j.envpol.2016.01.012
+   Demuzere M, 2014, J ENVIRON MANAGE, V146, P107, DOI 10.1016/j.jenvman.2014.07.025
+   Dorr E, 2023, J CLEAN PROD, V419, DOI 10.1016/j.jclepro.2023.138010
+   Dro C., 2022, EUROPEAN MISSIONS DE
+   Duguay-Tetzlaff A, 2015, REMOTE SENS-BASEL, V7, P13139, DOI 10.3390/rs71013139
+   Elmqvist T, 2015, CURR OPIN ENV SUST, V14, P101, DOI 10.1016/j.cosust.2015.05.001
+   Ermida SL, 2020, REMOTE SENS-BASEL, V12, DOI 10.3390/rs12091471
+   Esri Nederland, 2021, ACTUEEL HOOGTEBESTAN
+   Fabbri D, 2021, APPL SCI-BASEL, V11, DOI 10.3390/app11083432
+   Flude C, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su141912423
+   Gao XS, 2020, URBAN FOR URBAN GREE, V54, DOI 10.1016/j.ufug.2020.126761
+   Ghorbankhani Z, 2024, ENVIRON DEV SUSTAIN, V26, P14893, DOI 10.1007/s10668-023-03226-9
+   Ghosh S, 2012, SOIL USE MANAGE, V28, P329, DOI 10.1111/j.1475-2743.2012.00416.x
+   Goncharova O.Y., 2019, P INT C SOILS URBAN
+   Goncharova O, 2020, CATENA, V185, DOI 10.1016/j.catena.2019.104299
+   Gorbov SN, 2023, EURASIAN SOIL SCI+, V56, P1270, DOI 10.1134/S1064229323601282
+   Gorbov SN, 2022, EURASIAN SOIL SCI+, V55, P957, DOI 10.1134/S1064229322070055
+   Gu CH, 2015, J ENVIRON MANAGE, V151, P233, DOI 10.1016/j.jenvman.2015.01.008
+   Ignatieva M, 2020, LAND-BASEL, V9, DOI 10.3390/land9030073
+   IPCC, 2023, CLIMATE CHANGE 2023
+   Ivashchenko K, 2021, LAND-BASEL, V10, DOI 10.3390/land10111185
+   JO HK, 1995, J ENVIRON MANAGE, V45, P109, DOI 10.1006/jema.1995.0062
+   Karvinen E, 2024, SOIL-GERMANY, V10, P381, DOI 10.5194/soil-10-381-2024
+   Kaye JP, 2005, GLOBAL CHANGE BIOL, V11, P575, DOI 10.1111/j.1365-2486.2005.00921.x
+   Khodakarami L, 2022, EARTH SPACE SCI, V9, DOI 10.1029/2022EA002261
+   Kortleve AJ, 2023, URBAN ECOSYST, V26, P725, DOI 10.1007/s11252-022-01315-7
+   Künnemann T, 2023, URBAN ECOSYST, V26, P1659, DOI 10.1007/s11252-023-01407-y
+   Kuzyakov Y, 2006, SOIL BIOL BIOCHEM, V38, P425, DOI 10.1016/j.soilbio.2005.08.020
+   Law QD, 2021, J ENVIRON QUAL, V50, P547, DOI 10.1002/jeq2.20222
+   Lerman SB, 2019, LANDSCAPE URBAN PLAN, V182, P114, DOI 10.1016/j.landurbplan.2018.10.016
+   Livesley SJ, 2016, J ENVIRON QUAL, V45, P215, DOI 10.2134/jeq2015.03.0121
+   Livesley Stephen J., 2010, Urban Ecosystems, V13, P273, DOI 10.1007/s11252-009-0119-6
+   Lorenz K, 2009, ENVIRON INT, V35, P1, DOI 10.1016/j.envint.2008.05.006
+   Lu CY, 2021, SCI TOTAL ENVIRON, V774, DOI 10.1016/j.scitotenv.2021.145129
+   Lv HL, 2016, FORESTS, V7, DOI 10.3390/f7090200
+   Malakar NK, 2018, IEEE T GEOSCI REMOTE, V56, P5717, DOI 10.1109/TGRS.2018.2824828
+   Martynenko I.A., 2019, P INT C SOILS URBAN
+   Matthews B, 2022, ATMOS ENVIRON, V274, DOI 10.1016/j.atmosenv.2022.118941
+   Meyer N, 2018, GEODERMA, V323, P31, DOI 10.1016/j.geoderma.2018.02.031
+   Minasny B, 2016, GEODERMA, V264, P301, DOI 10.1016/j.geoderma.2015.07.017
+   Nicese FP, 2021, URBAN FOR URBAN GREE, V57, DOI 10.1016/j.ufug.2020.126869
+   Nowak DJ, 2002, ENVIRON POLLUT, V116, P381, DOI 10.1016/S0269-7491(01)00214-7
+   Odebiri O, 2022, ISPRS J PHOTOGRAMM, V188, P351, DOI 10.1016/j.isprsjprs.2022.04.026
+   Ouédraogo RA, 2020, GEODERMA, V362, DOI 10.1016/j.geoderma.2019.114110
+   Pataki DE, 2006, GLOBAL CHANGE BIOL, V12, P2092, DOI 10.1111/j.1365-2486.2006.01242.x
+   Paudel S, 2023, URBAN FOR URBAN GREE, V84, DOI 10.1016/j.ufug.2023.127932
+   Poeplau C, 2013, GEODERMA, V192, P189, DOI 10.1016/j.geoderma.2012.08.003
+   Pouyat Richard V., 2009, Urban Ecosystems, V12, P45, DOI 10.1007/s11252-008-0059-6
+   Pribyl DW, 2010, GEODERMA, V156, P75, DOI 10.1016/j.geoderma.2010.02.003
+   Qian YL, 2003, J ENVIRON QUAL, V32, P1694, DOI 10.2134/jeq2003.1694
+   Raciti SM, 2012, ECOL APPL, V22, P1015, DOI 10.1890/11-1250.1
+   Rees F, 2019, GEODERMA, V337, P641, DOI 10.1016/j.geoderma.2018.10.009
+   Richter S, 2020, URBAN FOR URBAN GREE, V54, DOI 10.1016/j.ufug.2020.126777
+   Sapronov DV, 2007, EURASIAN SOIL SCI+, V40, P775, DOI 10.1134/S1064229307070101
+   Sarzhanov DA, 2017, CATENA, V158, P131, DOI 10.1016/j.catena.2017.06.021
+   Selhorst A, 2013, ENVIRON MANAGE, V51, P198, DOI 10.1007/s00267-012-9967-6
+   sentinel-hub, 2023, MODIFIED COPERNICUS
+   Séré G, 2010, J SOIL SEDIMENT, V10, P1246, DOI 10.1007/s11368-010-0206-6
+   Serrani D, 2022, ENVIRON GEOCHEM HLTH, V44, P3425, DOI 10.1007/s10653-021-01105-8
+   Shahbaz M, 2017, BIOL FERT SOILS, V53, P287, DOI 10.1007/s00374-016-1174-9
+   Shchepeleva AS, 2017, URBAN ECOSYST, V20, P309, DOI 10.1007/s11252-016-0594-5
+   Six J, 2014, SOIL BIOL BIOCHEM, V68, pA4, DOI 10.1016/j.soilbio.2013.06.014
+   Smagin AV, 2018, MATERIALS, V11, DOI 10.3390/ma11101889
+   Sobrino JA, 2012, INT J APPL EARTH OBS, V18, P141, DOI 10.1016/j.jag.2012.01.022
+   Suleymanov A, 2023

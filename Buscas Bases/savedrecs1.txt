@@ -1,0 +1,1558 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Yang, HY
+   Wang, Z
+   Zhang, XR
+   Lu, HR
+AF Yang, Haiyan
+   Wang, Zhe
+   Zhang, Xuerong
+   Lu, Haoruo
+TI Assessing Greenhouse Gas Emission Factors in Wastewater Treatment
+SO SUSTAINABILITY
+LA English
+DT Article
+DE greenhouse gas emissions; wastewater treatment plant; CH4; N2O; emission
+   factor method
+ID METHANE EMISSIONS; ACTIVATED-SLUDGE; MEMBRANE; CARBON; RATIO
+AB In the context of combating climate change, accurately evaluating the environmental impact of wastewater treatment is of great significance for sustainable development. This study centers on two methods for determining greenhouse gas emission factors in wastewater treatment. One approach calculates per-unit-volume emission factors by utilizing measured greenhouse gas data and the volume of treated water. When measured data are unavailable, an alternative method is adopted to obtain empirical values. Wastewater treatment plant A, with its relatively large scale and certain monitoring capabilities, can acquire partially measured data on greenhouse gas emissions from its treatment units. Thus, both the emission factor measurement method and the empirical value calculation method were utilized to analyze the greenhouse gas emission characteristics and compare the differences in accounting results. For this plant, the average measured values of CH4 and N2O emissions were 0.0304 kg CO2-eq/m3 and 0.0343 kg CO2-eq/m3, respectively. In contrast, the empirical values were 0.0505 kg CO2-eq/m3 for CH4 and 0.0711 kg CO2-eq/m3 for N2O. Wastewater treatment plant B, due to its smaller scale, currently lacks the conditions for on-site greenhouse gas measurement. Consequently, only the empirical value calculation method could be used to analyze its greenhouse gas emission characteristics. Its empirical CH4 and N2O values were 0.0645 kg CO2-eq/m3 and 0.1135 kg CO2-eq/m3, respectively.
+C1 [Yang, Haiyan; Wang, Zhe; Zhang, Xuerong; Lu, Haoruo] Beijing Univ Civil Engn & Architecture, Beijing Climate Change Res & Talent Training Base, Beijing 100044, Peoples R China.
+C3 Beijing University of Civil Engineering & Architecture
+RP Wang, Z (corresponding author), Beijing Univ Civil Engn & Architecture, Beijing Climate Change Res & Talent Training Base, Beijing 100044, Peoples R China.
+EM yanghaiyan@bucea.edu.cn; wangzhe9702@126.com; xrong0111@163.com;
+   lhrwwwua@163.com
+OI Wang, Zhe/0009-0001-8241-0390
+FU National Key RD Plan of China; BUCEA Post Graduate Innovation Project
+   [PG2024084];  [2021YFC3001400]
+FX This work was supported by National Key R&D Plan of China (Grant No.
+   2021YFC3001400) and BUCEA Post Graduate Innovation Project (PG2024084).
+CR Abulimiti Aliya, 2024, Huanjing Kexue, V45, P4063, DOI 10.13227/j.hjkx.202307028
+   [Anonymous], 2002, Discharge Standard for Pollutants from Urban Wastewater Treatment Plants, P5
+   [蔡博峰 Cai Bofeng], 2015, [中国人口·资源与环境, China Population Resources and Environment], V25, P118
+   Chen H, 2023, J ENERGY CHEM, V87, P1, DOI 10.1016/j.jechem.2023.08.018
+   Daelman MRJ, 2012, WATER RES, V46, P3657, DOI 10.1016/j.watres.2012.04.024
+   Delanka-Pedige HMK, 2021, INT J SUST DEV WORLD, V28, P203, DOI 10.1080/13504509.2020.1795006
+   Du WJ, 2023, NAT WATER, V1, DOI 10.1038/s44221-022-00021-0
+   Editorial Department of Urban and Rural Development, 2023, Urban Rural. Constr, V4, P60
+   Goliopoulos N, 2022, WATER-SUI, V14, DOI 10.3390/w14030320
+   Hua H, 2022, ENVIRON POLLUT, V295, DOI 10.1016/j.envpol.2021.118648
+   Iqbal A, 2022, SCI TOTAL ENVIRON, V825, DOI 10.1016/j.scitotenv.2022.154052
+   Itokawa H, 2001, WATER RES, V35, P657, DOI 10.1016/S0043-1354(00)00309-2
+   Kampschreur MJ, 2009, WATER RES, V43, P4093, DOI 10.1016/j.watres.2009.03.001
+   Kyung D, 2015, J CLEAN PROD, V95, P117, DOI 10.1016/j.jclepro.2015.02.032
+   Lam KL, 2020, ENVIRON SCI TECHNOL, V54, P14854, DOI 10.1021/acs.est.0c05385
+   Liao XW, 2020, SCI TOTAL ENVIRON, V745, DOI 10.1016/j.scitotenv.2020.141176
+   Liu Y, 2014, J ENVIRON SCI, V26, P224, DOI 10.1016/S1001-0742(13)60401-5
+   Lu X, 2023, FRONT ENV SCI ENG, V17, DOI 10.1007/s11783-023-1614-3
+   Ma JM, 2023, SCI TOTAL ENVIRON, V902, DOI 10.1016/j.scitotenv.2023.166017
+   Ma R, 2017, BIORESOURCE TECHNOL, V235, P211, DOI 10.1016/j.biortech.2017.03.094
+   Mannina G, 2018, J CLEAN PROD, V176, P1078, DOI 10.1016/j.jclepro.2017.11.222
+   Marinelli E, 2021, WATER RES, V207, DOI 10.1016/j.watres.2021.117831
+   Masuda S, 2018, CHEMOSPHERE, V212, P821, DOI 10.1016/j.chemosphere.2018.08.089
+   McNicol G, 2020, NAT CLIM CHANGE, V10, P545, DOI 10.1038/s41558-020-0782-4
+   Rosa L, 2021, ENERG ENVIRON SCI, V14, P3086, DOI 10.1039/d1ee00642h
+   Shao YS, 2023, FRONT ENV SCI ENG, V17, DOI 10.1007/s11783-023-1756-3
+   Shrestha A, 2022, CHEMOSPHERE, V300, DOI 10.1016/j.chemosphere.2022.134501
+   Solís B, 2022, SCI TOTAL ENVIRON, V849, DOI 10.1016/j.scitotenv.2022.157626
+   Song CH, 2023, ENVIRON SCI TECHNOL, V57, P2248, DOI 10.1021/acs.est.2c04388
+   Tallec G, 2008, BIORESOURCE TECHNOL, V99, P2200, DOI 10.1016/j.biortech.2007.05.025
+   Nguyen TKL, 2019, SCI TOTAL ENVIRON, V671, P1302, DOI 10.1016/j.scitotenv.2019.03.386
+   Tian YH, 2022, INT J ENV RES PUB HE, V19, DOI 10.3390/ijerph192013387
+   Wang D, 2022, SCI DATA, V9, DOI 10.1038/s41597-022-01439-7
+   Wang JH, 2011, BIORESOURCE TECHNOL, V102, P5479, DOI 10.1016/j.biortech.2010.10.090
+   Wei LL, 2020, ENVIRON INT, V144, DOI 10.1016/j.envint.2020.106093
+   Xi JR, 2021, SCI TOTAL ENVIRON, V797, DOI 10.1016/j.scitotenv.2021.148967
+   Zhao X, 2019, EARTHS FUTURE, V7, P480, DOI 10.1029/2018EF001113
+   Zhu L, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su14095047
+NR 38
+TC 9
+Z9 11
+U1 10
+U2 79
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD FEB
+PY 2025
+VL 17
+IS 4
+AR 1488
+DI 10.3390/su17041488
+PG 15
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA Y4K2J
+UT WOS:001431825500001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU He, KR
+   Dong, XB
+   Gong, CS
+   Yu, QW
+   Ye, QR
+   Guo, QB
+   Varbanov, PS
+   Wang, XC
+AF He, Keren
+   Dong, Xiaobin
+   Gong, Changshuo
+   Yu, Qiwen
+   Ye, Qiaoru
+   Guo, Qingbin
+   Varbanov, Petar Sabev
+   Wang, Xue-Chao
+TI Spatiotemporal prediction of greenhouse gas emissions from rubber wood
+   industry, taking Hainan as the case
+SO JOURNAL OF CLEANER PRODUCTION
+LA English
+DT Article
+DE Furniture industry; Life cycle assessment; Greenhouse gas emissions;
+   Carbon Neutrality; Agriculture and manufacturing
+AB The rubber wood furniture industry chain, including planting and manufacturing subsystems, emits significant greenhouse gases (GHGs), meanwhile, has huge carbon emission reduction potential. However, quite few studies have taken the whole industry chain GHGs into consideration, especially assessing and predicting those from rubber tree planting to furniture manufacturing. We took the rubber wood furniture of Hainan province as the case, explored its whole life cycle GHGs from cradle-to-gate and predicted the potential GHGs from 2031 to 2062. This study is fully based on field survey and sampling data, including that of the rubber tree planting (40-year cycle) and furniture manufacturing. The results reveal: (1) Whole industry chain of rubber wood furniture emits 3.27 x 106 kgCO2-eq GHGs per 20,000 t rubber logs consuming, where the planting accounts the most (88.20%). Transport and electricity consumption are the main GHGs sources of planting and manufacturing subsystems respectively; (2) The whole life-cycle GHGs of rubber wood furniture in 2023 of Hainan is 2.07 x 107 kgCO2-eq, which mainly come from Danzhou (24.74%), Haikou (19.55%), and Qiongzhong (15.79%); (3) The total GHGs from the rubber wood furniture industry in Hainan from 2031 to 2062 are 210 MtCO2-eq and 129 MtCO2-eq respectively, without or with felling restriction. The changes of GHGs from 2051 to 2062 are caused by the regional center shift of planting gravity; (4) Improving energy use efficiency and optimizing the location of furniture factories would reduce GHGs. This study can provide empirical support for the low carbon sustainable transformation of the rubber wood furniture industry worldwide.
+C1 [He, Keren; Dong, Xiaobin; Gong, Changshuo; Yu, Qiwen; Ye, Qiaoru; Wang, Xue-Chao] Beijing Normal Univ, Fac Geog Sci, State Key Lab Earth Surface Proc & Resource Ecol, Beijing 100875, Peoples R China.
+   [He, Keren; Dong, Xiaobin; Gong, Changshuo; Yu, Qiwen; Ye, Qiaoru; Wang, Xue-Chao] Beijing Normal Univ, Fac Geog Sci, Sch Nat Resources, Beijing 100875, Peoples R China.
+   [Guo, Qingbin] Hainan Univ, Sch Econ, Haikou 570228, Peoples R China.
+   [Varbanov, Petar Sabev; Wang, Xue-Chao] Szecheny Istvan Univ, Egyetemter 1, H-9026 Gyor, Hungary.
+   [Varbanov, Petar Sabev] Brno Univ Technol VUT Brno, Fac Mech Engn, NETME Ctr, Sustainable Proc Integrat Lab SPIL, Technicka 2896-2, Brno 61669, Czech Republic.
+C3 Beijing Normal University; Beijing Normal University; Hainan University;
+   University of Istvan Szechenyi; Brno University of Technology
+RP Wang, XC (corresponding author), Beijing Normal Univ, Fac Geog Sci, State Key Lab Earth Surface Proc & Resource Ecol, Beijing 100875, Peoples R China.
+EM xcwang@bnu.edu.cn
+RI ; guo, qingbin/AAD-7994-2022; Wang, Xue-Chao/J-5860-2019; Varbanov,
+   Petar Sabev/B-8954-2009
+OI He, Keren/0009-0002-3341-4552; Wang, Xue-Chao/0000-0003-4431-0900;
+   Varbanov, Petar Sabev/0000-0001-5261-1645
+FU Specific research fund of the Innovation Platform for Academicians of
+   Hainan Province [YSPTZX202308]; Fundamental Research Funds for the
+   Central Universities [310400209523]
+FX This study was supported by the specific research fund of the Innovation
+   Platform for Academicians of Hainan Province (No. YSPTZX202308) and the
+   Fundamental Research Funds for the Central Universities (310400209523)
+CR Ali F., 2024, Braz. J. Biol., V84, pe253107, DOI [10.1590/1519-6984.253107, 10.1590/1519-6984.253107]
+   Bai W. R., 2013, China. Wood. Ind., V27, P29, DOI [10.3969/j.issn.1001-8654.2013.06.007, DOI 10.3969/J.ISSN.1001-8654.2013.06.007, 10.19455/j.mcgy.2013.06.007, DOI 10.19455/J.MCGY.2013.06.007]
+   Bao Q., 2023, China Scientific Data, P364
+   Cambria D, 2012, J CLEAN PROD, V23, P37, DOI 10.1016/j.jclepro.2011.10.031
+   Coloma-Jiménez M, 2022, J CLEAN PROD, V379, DOI 10.1016/j.jclepro.2022.134795
+   Dayaratne SP, 2015, J CLEAN PROD, V103, P87, DOI 10.1016/j.jclepro.2014.09.101
+   Dong YH, 2021, CLEAN ENVIRON SYST, V2, DOI 10.1016/j.cesys.2021.100033
+   Field CB, 2014, CLIMATE CHANGE 2014: IMPACTS, ADAPTATION, AND VULNERABILITY, PT A: GLOBAL AND SECTORAL ASPECTS, P1
+   Finnveden G, 2009, J ENVIRON MANAGE, V91, P1, DOI 10.1016/j.jenvman.2009.06.018
+   Gao P, 2021, J CLEAN PROD, V283, DOI 10.1016/j.jclepro.2020.124655
+   González-García S, 2011, SCI TOTAL ENVIRON, V410, P16, DOI 10.1016/j.scitotenv.2011.09.059
+   Gu AiTing Gu AiTing, 2014, Environmental Science & Technology (China), V37, P247
+   Iritani DR, 2015, J CLEAN PROD, V96, P308, DOI 10.1016/j.jclepro.2014.05.029
+   Jawjit W, 2010, J CLEAN PROD, V18, P403, DOI 10.1016/j.jclepro.2009.12.003
+   Jia LL, 2019, INT J ENV RES PUB HE, V16, DOI 10.3390/ijerph16112037
+   [江映其 Jiang Yingqi], 2014, [西北林学院学报, Journal of Northwest Forestry University], V29, P232
+   Lao W.L., 2022, Chinese Journal of Wood Science and Technology, V36, P87, DOI [10.12326/j.2096-9694.2021153, DOI 10.12326/J.2096-9694.2021153]
+   Li Guo-yao, 2014, Shengtaixue Zazhi, V33, P510
+   Li RR, 2022, SUSTAIN CITIES SOC, V82, DOI 10.1016/j.scs.2022.103880
+   [李旭东 Li Xudong], 2024, [中国电力, Electric Power], V57, P88
+   [林立平 Lin Liping], 2016, [中南林业科技大学学报, Journal of Central South University of Forestry & Technology], V36, P135
+   Linkosalmi L, 2016, J CLEAN PROD, V113, P596, DOI 10.1016/j.jclepro.2015.11.091
+   Liu RuiJin Liu RuiJin, 2013, Journal of Southern Agriculture, V44, P1050
+   Liu Yi Liu Yi, 2019, World Forestry Research, V32, P56
+   Poh GKX, 2019, CHEM ENG TECHNOL, V42, P1771, DOI 10.1002/ceat.201800476
+   Qi DL., 2013, CHIN J TROP AGR, V33, P79
+   Qiu-cheng T. A. N, 2011, CHINA POPULATION RES, V29, P69, DOI DOI 10.3969/J.ISSN.1002-2104.2011.10.011
+   Sun M., 2011, Furnit. In. Des., P24, DOI [10.16771/j.cnki.cn43-1247/ts.2011.08.027, DOI 10.16771/J.CNKI.CN43-1247/TS.2011.08.027]
+   Sun M., 2011, Furniture, P89, DOI [10.16610/j.cnki.jiaju.2011.05.025, DOI 10.16610/J.CNKI.JIAJU.2011.05.025]
+   Wang YX, 2023, NATURE, V623, DOI 10.1038/s41586-023-06642-z
+   Warren-Thomas EM, 2018, NAT COMMUN, V9, DOI 10.1038/s41467-018-03287-9
+   Xu JieFeng Xu JieFeng, 2011, Zhongguo Shengtai Nongye Xuebao / Chinese Journal of Eco-Agriculture, V19, P172, DOI 10.3724/SP.J.1011.2011.00172
+   Yang L., 2024, Chinese Livestock and Poultry Breeding Industry, P5
+   Yang S., 2023, Front. Ecol. Evol., V11
+   Yi J., 2024, Power Syst. Technol., P1, DOI [10.13335/j.1000-3673.pst.2024.0386, DOI 10.13335/J.1000-3673.PST.2024.0386]
+   Yu X, 2023, SCI DATA, V10, DOI 10.1038/s41597-023-01957-y
+   Zhang X., 2018, Stat. Decis., V34, P5, DOI [10.13546/j.cnki.tjyjc.2018.07.001, DOI 10.13546/J.CNKI.TJYJC.2018.07.001]
+   Zhu Jian-Wei, 2023, Journal of Natural Science of Hunan Normal University, V46, P20, DOI 10.7612/j.issn.2096-5281202301.003
+NR 38
+TC 1
+Z9 1
+U1 2
+U2 25
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0959-6526
+EI 1879-1786
+J9 J CLEAN PROD
+JI J. Clean Prod.
+PD NOV 15
+PY 2024
+VL 480
+AR 144049
+DI 10.1016/j.jclepro.2024.144049
+EA OCT 2024
+PG 13
+WC Green & Sustainable Science & Technology; Engineering, Environmental;
+   Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics; Engineering; Environmental Sciences
+   & Ecology
+GA L2A4Q
+UT WOS:001348796900001
+DA 2026-11-18
+ER
+
+PT J
+AU De Oliveira, MF
+   Júnio, EDD
+   Oliveira, DMD
+   Couto, BDC
+AF De Oliveira, Marcos Fernandes
+   Junio, Edio Damasio da Silva
+   Oliveira, Dener Marcio da Silva
+   Couto, Bruno de Oliveira Costa
+TI Operational Greenhouse Gas Emissions Inventory of a University Campus in
+   Brazil
+SO ENVIRONMENTAL QUALITY MANAGEMENT
+LA English
+DT Article
+DE campus sustainability; carbon sequestration; greenhouse gas inventory;
+   higher education institutions; institutional carbon footprint
+ID CARBON FOOTPRINT
+AB Climate change mitigation requires robust greenhouse gas (GHG) accounting frameworks capable of identifying major emission sources within institutional systems. Higher education institutions represent complex operational environments characterized by substantial energy demand, transportation activities, and material consumption, all of which contribute to measurable greenhouse gas emissions. This study developed a greenhouse gas emissions inventory for the Instituto Federal Goiano-Rio Verde Campus (Brazil) using institutional activity data for the year 2022. The assessment adopted a gate-to-gate system boundary and included electricity consumption, fossil fuel use by the institutional fleet, and solid waste generation. Emissions were quantified using internationally recognized emission factors and expressed as carbon dioxide equivalents (CO2-eq). In addition, an exploratory assessment of vegetation carbon sequestration was conducted to evaluate the mitigation potential of campus green areas.Total verified emissions reached approximately 311.68 Mg CO2-eq year- 1. Diesel consumption represented the largest contribution (165.34 Mg CO2-eq year- 1), followed by solid waste disposal (74.90 Mg CO2-eq year- 1), electricity consumption (47.08 Mg CO2-eq year- 1), and gasoline use (24.36 Mg CO2-eq year- 1). The estimated annual carbon sequestration potential of campus vegetation reached approximately 239.39 Mg CO2 year- 1, indicating that existing green infrastructure may offset a substantial proportion of the emissions generated by campus activities, although this does not constitute a formal carbon neutrality assessment. The results identify fossil fuel consumption, waste management, and electricity demand as the principal operational emission hotspots within the campus system. The proposed inventory framework provides a transparent and reproducible methodological basis for institutional carbon management and contributes to advancing greenhouse gas accounting practices in higher education environments, particularly in developing countries where campus-scale inventories remain limited.
+C1 [De Oliveira, Marcos Fernandes; Junio, Edio Damasio da Silva; Couto, Bruno de Oliveira Costa] Fed Inst Sci Educ & Technol Goias, Rio Verde Campus, Rio Verde, Brazil.
+   [Oliveira, Dener Marcio da Silva] Univ Fed Vicosa, Florestal Campus, Florestal, Brazil.
+   [Oliveira, Dener Marcio da Silva] Embrapa Semiarido, Petrolina, PE, Brazil.
+C3 Empresa Brasileira de Pesquisa Agropecuaria (EMBRAPA)
+RP De Oliveira, MF (corresponding author), Fed Inst Sci Educ & Technol Goias, Rio Verde Campus, Rio Verde, Brazil.
+EM marcos.fernandes1@estudante.ifgoiano.edu.br
+RI OLIVEIRA, DENER/G-9878-2018; de Oliveira, Marcos/JMP-5760-2023
+FU CNPq (National Council for Scientific and Technological Development)
+FX I would like to thank CNPq (National Council for Scientific and
+   Technological Development) for its support through a doctoral
+   scholarship, which has been fundamental to the development and
+   continuity of this research. I would also like to extend my thanks to IF
+   Goiano-Campus Rio Verde for its institutional support and access to the
+   databases necessary for conducting the analyses and advancing the
+   scientific aspects of this work.
+CR [Anonymous], 2021, IPCC Sixth Assessment Report (AR6) (No. WGII), IPCC, 2021. IPCC Sixth Assessment Report (AR6) (No. WGII), DOI [10.1017/9781009157896, DOI 10.1017/9781009157896.010]
+   Bahçelioglu E, 2020, J CLEAN PROD, V265, DOI 10.1016/j.jclepro.2020.121715
+   Barbosa CMF, 2022, DIVERSITAS J, V7, P2415, DOI [10.48017/dj.v7i4.2061, DOI 10.48017/dj.v7i4.2061]
+   Cano N, 2023, ENVIRON SCI POLLUT R, V30, P3980, DOI 10.1007/s11356-022-22119-4
+   Churkina G, 2016, FRONT ECOL EVOL, V3, DOI 10.3389/fevo.2015.00144
+   da Silva NF, 2020, J ENVIRON CHEM ENG, V8, DOI 10.1016/j.jece.2020.104053
+   Friedlingstein P, 2020, EARTH SYST SCI DATA, V0012
+   Garcia LD, 2021, Environmental Challenges, V5, P100371, DOI [10.1016/j.envc.2021.100371, 10.1016/j.envc.2021.100371, DOI 10.1016/J.ENVC.2021.100371]
+   Helmers E, 2021, ENVIRON SCI EUR, V33, DOI 10.1186/s12302-021-00454-6
+   Holland C., 2013, CARBON MANAG, V4, P143, DOI [10.4155/cmt.13.10, DOI 10.4155/CMT.13.10]
+   IPCC, 2022, CLIMATE CHANGE 2022
+   Khan I, 2019, ATMOS ENVIRON, V200, P131, DOI 10.1016/j.atmosenv.2018.12.005
+   Kivalov S, 2023, FORESTS, V14, DOI 10.3390/f14081568
+   Larsen HN, 2013, J CLEAN PROD, V48, P39, DOI 10.1016/j.jclepro.2011.10.007
+   Li SC, 2022, GEODERMA, V428, DOI 10.1016/j.geoderma.2022.116153
+   Liu Z, 2023, NAT REV EARTH ENV, V4, P205, DOI 10.1038/s43017-023-00406-z
+   Magazzino C, 2020, WASTE MANAGE, V113, P508, DOI 10.1016/j.wasman.2020.05.033
+   Marquet L, 2025, J CLEAN PROD, V533, DOI 10.1016/j.jclepro.2025.147017
+   Nowak David J., 2006, Urban Forestry & Urban Greening, V5, P93, DOI [10.1016/j.ufug.2006.04.002, 10.1016/j.ufug.2006.01.007]
+   Oliveira M. P. d., 2023, SYSTEMIC THINKING ST
+   Ozawa-Meida L, 2013, J CLEAN PROD, V56, P185, DOI 10.1016/j.jclepro.2011.09.028
+   Pereira M. G., 2020, RENEWABLE SUSTAINABL, V109, P109, DOI [10.1016/j.rser.2019.109458, DOI 10.1016/J.RSER.2019.109458]
+   Präger L, 2025, BUILD ENVIRON, V285, DOI 10.1016/j.buildenv.2025.113502
+   Ridhosari B., 2020, J CLEAN PROD, V241, DOI [10.1016/j.jclepro.2019.118346, DOI 10.1016/J.JCLEPRO.2019.118346]
+   Robinson O, 2015, J CLEAN PROD, V106, P109, DOI 10.1016/j.jclepro.2014.06.095
+   Rocha B., 2019, MANAGEMENT HAZARDOUS, P1
+   Rouws AL, 2024, ENERG BUILDINGS, V324, DOI 10.1016/j.enbuild.2024.114870
+   Silva J. F. d. A., 2019, IBERO AM J ENV SCI, V10, P263
+   Silva Ronaldo Ferreira da, 2021, Interações (Campo Grande), V22, P637, DOI [10.20435/inter.v22i2.2720, 10.20435/inter.v22i2.2720]
+   Ugwu CO, 2020, HELIYON, V6, DOI 10.1016/j.heliyon.2020.e04255
+   Wei W, 2024, ENVIRON POLLUT, V360, DOI 10.1016/j.envpol.2024.124589
+   WRI WBCSD, 2015, GREENH GAS PROT CORP, DOI [10.13140/RG.2.1.2638.2648, DOI 10.13140/RG.2.1.2638.2648]
+NR 32
+TC 0
+Z9 0
+U1 1
+U2 1
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 1088-1913
+EI 1520-6483
+J9 ENVIRON QUAL MANAG
+JI Environ. Qual. Manag.
+PD AUG
+PY 2026
+VL 36
+IS 2
+AR e70418
+DI 10.1002/tqem.70418
+PG 14
+WC Green & Sustainable Science & Technology; Engineering, Environmental;
+   Environmental Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Science & Technology - Other Topics; Engineering; Environmental Sciences
+   & Ecology
+GA ND9UI
+UT WOS:001857625100005
+OA hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Bin Furkan, H
+   Hasan, KMR
+   Uddin, MJ
+AF Bin Furkan, Hamed
+   Hasan, Kazi Md Rakibul
+   Uddin, Md Jamal
+TI Greenhouse gas emission, GDP, tertiary education, and rule of law: A
+   comparative study between high-income and lower-middle income countries
+SO HELIYON
+LA English
+DT Article
+DE Greenhouse gas emission; CO2 emission; Economic growth and greenhouse
+   gas; Developed vs developing country carbon emission; Rich vs poor
+   country carbon emission
+ID ENERGY-CONSUMPTION; ECONOMIC-GROWTH; CO2 EMISSIONS; FINANCIAL
+   DEVELOPMENT; CARBON EMISSIONS; OECD COUNTRIES; PANEL; TRADE;
+   PERSPECTIVE; QUALITY
+AB Global climate change is a pressing concern, particularly in underdeveloped countries. Because greenhouse gases are a key cause of climate change and economic growth is tied to emissions. The study aimed to determine how the Gross Domestic Product (GDP), Tertiary Education, and Rule of Law could be utilized more effectively to reduce greenhouse gas emissions. The study used data from 30 Lower-Middle Income Countries (LMICs) and 10 High-Income Countries (HICs), as grouped by the World Bank, for the period between 2000 and 2014. In this study, sum of greenhouse gas emission is the response variable and GDP value, Gross enrollment in tertiary education, Rule of law index are the key explanatory variables. Independent sample t-test and multiple linear regression models were applied to analyze the data. The study found a significant impact of GDP on greenhouse gas emissions [0.722, (0.653, 0.790), p < 0.01] for LMICs and [-0.605, (-0.728, -0.482), p < 0.01] for HICs. For Tertiary Education, the regression model coefficient is [-0.187, (-0.274, -0.100), p < 0.01], and [0.480, (0.356, 0.603), p < 0.01], respectively for the LMICs and HICs. And the Rule of Law index [-0.046, (-0.112, 0.020), p = 0.170], and [0.099, (-0.028, -0.227), p = 0.125] for LMICs and HICs respectively came out as statistically not significant although from the mean test, the difference between the mean of the variable Rule of Law of LMCs and HICs is statistically significant [p < 0.01] thus, it has some impact on the efficient use of economic growth. This study concludes that in the LMICs, greenhouse gas emissions are highly positively associated with GDP and the negative coefficient for tertiary education indicates it holds down the emissions. For the HICs, it is evident that GDP is not a major driver and positive significance for tertiary education indicates that the greenhouse gas emissions may result from extravagant operations that might be linked with higher tertiary education, which requires further analysis.
+C1 [Bin Furkan, Hamed; Hasan, Kazi Md Rakibul; Uddin, Md Jamal] Shahjalal Univ Sci & Technol, Dept Stat, Sylhet, Bangladesh.
+   [Uddin, Md Jamal] Daffodil Int Univ, Dept Gen Educ & Dev, Dhaka 1216, Bangladesh.
+C3 Shahjalal University of Science & Technology (SUST); Daffodil
+   International University
+RP Uddin, MJ (corresponding author), Shahjalal Univ Sci & Technol, Dept Stat, Sylhet, Bangladesh.
+EM jamal-sta@sust.edu
+RI Uddin, Jamal/AAD-6412-2021; Bin Furkan, Hamed/JUF-7618-2023
+OI Uddin, Jamal/0000-0002-8360-3274; Bin Furkan, Hamed/0000-0001-7029-2377
+CR Alam J, 2022, IOSR J EC FINAN, V5, P36
+   [Anonymous], 2019, ENERGIES, DOI DOI 10.3390/en12173289
+   Apergis N, 2010, ENERG POLICY, V38, P656, DOI 10.1016/j.enpol.2009.09.002
+   Ardakani Samad Ranjbar, 2018, Strategic Planning for Energy and the Environment, V38, P26, DOI [10.1080/10485236.2018.12016689, 10.1080/10485236.2018.12016689]
+   Aydin G, 2015, ENERG SOURCE PART B, V10, P176, DOI 10.1080/15567249.2013.830662
+   Barbieri L, 2009, J STAT ADV THEOR APP, V1
+   Bedir S, 2016, EURASIAN ECON REV, V6, P97, DOI 10.1007/s40822-015-0037-2
+   Bilgen S, 2014, RENEW SUST ENERG REV, V38, P890, DOI 10.1016/j.rser.2014.07.004
+   Bölük G, 2014, ENERGY, V74, P439, DOI 10.1016/j.energy.2014.07.008
+   Bozkurt C., 2014, International Journal of Energy Economics and Policy, V4, P484
+   Buringh E, 2009, J ECON HIST, V69, P409, DOI 10.1017/S0022050709000837
+   Chovancová J, 2020, EQUILIBRIUM, V15, P235, DOI 10.24136/eq.2020.011
+   FAOSTAT, About us
+   Gorus MS, 2019, ENERGY, V168, P815, DOI 10.1016/j.energy.2018.11.139
+   GROSSMAN GM, 1995, Q J ECON, V110, P353, DOI 10.1007/s13679-017-0261-z
+   Halicioglu F, 2009, ENERG POLICY, V37, P1156, DOI 10.1016/j.enpol.2008.11.012
+   Hamit-Haggar M, 2012, ENERG ECON, V34, P358, DOI 10.1016/j.eneco.2011.06.005
+   Heil M.T., 1997, The Journal of Environment Development, V6, P426, DOI DOI 10.1177/107049659700600404
+   Hosseini SM, 2019, ENERGY REP, V5, P619, DOI 10.1016/j.egyr.2019.05.004
+   Jaunky VC, 2011, ENERG POLICY, V39, P1228, DOI 10.1016/j.enpol.2010.11.050
+   Jayanthakumaran K, 2012, ENERG POLICY, V42, P450, DOI 10.1016/j.enpol.2011.12.010
+   Jorgenson AK, 2010, POPUL ENVIRON, V32, P27, DOI 10.1007/s11111-010-0117-x
+   jstor, IN CO2 EM POOR RICH
+   Junninen H, 2004, ATMOS ENVIRON, V38, P2895, DOI 10.1016/j.atmosenv.2004.02.026
+   Karakurt I, 2023, ENERGY, V263, DOI 10.1016/j.energy.2022.125650
+   Kasman A, 2015, ECON MODEL, V44, P97, DOI 10.1016/j.econmod.2014.10.022
+   Kolasa-Wiecek A, 2015, J ENVIRON SCI, V30, P47, DOI 10.1016/j.jes.2014.09.037
+   Kweku D, 2018, Journal of Scientific Research and Reports, V17, P1, DOI [10.9734/jsrr/2017/39630, 10.9734/JSRR/2017/39630, DOI 10.9734/JSRR/2017/39630]
+   Lapinskiene G, 2017, J BUS ECON MANAG, V18, P1082, DOI 10.3846/16111699.2017.1393457
+   LASHOF DA, 1990, NATURE, V344, P529, DOI 10.1038/344529a0
+   Lee CC, 2008, APPL ECON LETT, V15, P551, DOI 10.1080/13504850500426236
+   Lu WC, 2017, INT J ENV RES PUB HE, V14, DOI 10.3390/ijerph14111436
+   Miles J., 2014, Adjusted R-squared and Pseudo R-squared, DOI 10.1002/9781118445112.stat06627
+   Mishra P, 2019, ANN CARD ANAESTH, V22, P407, DOI 10.4103/aca.ACA_94_19
+   Moore B, 2009, EXCEL MANUAL INTRO P, Vsixth
+   Noor MN, 2014, KEY ENG MATER, V594-595, P889, DOI 10.4028/www.scientific.net/KEM.594-595.889
+   Noor N.M, 2007, COMP LINEAR INTERPOL
+   Omri A, 2015, ENERG ECON, V48, P242, DOI 10.1016/j.eneco.2015.01.008
+   Ozturk I, 2013, ENERG ECON, V36, P262, DOI 10.1016/j.eneco.2012.08.025
+   Ozturk I, 2010, RENEW SUST ENERG REV, V14, P3220, DOI 10.1016/j.rser.2010.07.005
+   Saidi K, 2015, ENERGY REP, V1, P62, DOI 10.1016/j.egyr.2015.01.003
+   Sarkodie SA, 2019, SCI TOTAL ENVIRON, V646, P862, DOI 10.1016/j.scitotenv.2018.07.365
+   sdgs.un, GOAL 13 DEP EC SOC A
+   Shine KP, 2005, CLIMATIC CHANGE, V68, P281, DOI 10.1007/s10584-005-1146-9
+   Singh R, 2017, MEASUREMENT, V99, P108, DOI 10.1016/j.measurement.2016.12.023
+   Stanyeland A, 2007, INT J GREENH GAS CON, V1, P418, DOI 10.1016/S1750-5836(07)00087-4
+   Stern DI, 2004, WORLD DEV, V32, P1419, DOI 10.1016/j.worlddev.2004.03.004
+   Tariq S, 2017, APPL ECOL ENV RES, V15, P1301, DOI 10.15666/aeer/1504_13011312
+   Wooldridge J.M., 2012, INTRO ECONOMETRICS, V5th
+   worldbank, ACC EL POP LOW MIDDL
+   worldbank, GDP CURR US DAT
+   worldbank, IND INCL CONSTR VAL
+   Worldbank, Population growth (annual %) - Gambia, The. World Bank Open Data
+   worldbank, RUL LAW DAT DATABANK
+   Wuebbles D.J., 2017, CLIMATE SCI SPECIAL, VI, DOI [10.7930/J0J964J6, DOI 10.7930/J0J964J6]
+   Xu SC, 2014, APPL ENERG, V127, P182, DOI 10.1016/j.apenergy.2014.03.093
+   Yamaka W, 2021, ENERGY REP, V7, P240, DOI 10.1016/j.egyr.2021.06.040
+NR 57
+TC 22
+Z9 24
+U1 1
+U2 17
+PU CELL PRESS
+PI CAMBRIDGE
+PA 50 HAMPSHIRE ST, FLOOR 5, CAMBRIDGE, MA 02139 USA
+EI 2405-8440
+J9 HELIYON
+JI Heliyon
+PD JUN
+PY 2023
+VL 9
+IS 6
+AR e16265
+DI 10.1016/j.heliyon.2023.e16265
+PG 10
+WC Multidisciplinary Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics
+GA L2QS2
+UT WOS:001021761900001
+OA Green Published, Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Goldman, B
+AF Goldman, Ben
+TI Understanding and Reducing Greenhouse Gas Emissions in Academic
+   Libraries
+SO PORTAL-LIBRARIES AND THE ACADEMY
+LA English
+DT Article
+AB It is now widely understood that societies must rapidly decarbonize to avoid the worst impacts of future climate change. To contribute to this urgent effort, academic libraries should develop an understanding of the carbon footprint resulting from their activities. This article shares the results of an effort at the Penn State University Libraries to calculate the greenhouse gas emissions generated in one year. It will define the elements of a greenhouse gas (GHG) inventory, explain the context and process for undertaking this effort at Penn State, share findings, and discuss potential implications for academic libraries.
+C1 [Goldman, Ben] Penn State Univ, Eberly Special Collect Lib, State Coll, PA 16801 USA.
+C3 Pennsylvania Commonwealth System of Higher Education (PCSHE);
+   Pennsylvania State University; Pennsylvania State University -
+   University Park
+RP Goldman, B (corresponding author), Penn State Univ, Eberly Special Collect Lib, State Coll, PA 16801 USA.
+EM bmg17@psu.edu
+CR ALA (American Library Association), 2019, Core values of librarianship
+   ALA Council, 2021, RESOLUTION ACHIEVE C
+   [Anonymous], about us
+   [Anonymous], 2022, Climate Action Plan 2023 (CAP)
+   [Anonymous], 2016, The Paris Agreement
+   [Anonymous], 2021, Report from the President's Carbon Reduction Task Force
+   Brooklyn Public Library, 2019, press release September 24
+   Charney M, 2020, COLL RES LIBR NEWS, V81, P114, DOI [10.5860/crln.81.3.114, https://doi.org/10.5860/crln.81.3.114, DOI 10.5860/CRLN.81.3.114, 10.5860/crln.81.3.114]
+   ejcj.orfaleacenter.ucsb, About us
+   EPA Center for Corporate Climate Leadership, GHG Emissions Factors Hub
+   EPA Center for Corporate Climate Leadership, GHG Inventory Development Process and Guidance
+   ghgprotocol, Detailed information about the GHG Protocol standard
+   Klower Milan, 2019 FALL M AM GEOSC
+   Lee H., 2023, Climate Change 2023: Synthesis Report
+   libguides.ala, Sustainability and Libraries: ALA and Sustainability
+   Marlon J., 2022, Yale Program on Climate Change Communication
+   Massie Dennis, 2010, Greening Interlibrary Loan Practices
+   Nowviskie Bethany, 2019, Bethany Nowviskie (blog)
+   Penn State University Libraries, Libraries Statistics and Data
+   Plumer Brad, 2023, The New York Times
+   scholarsphere.psu, ABOUT US
+   scholarsphere.psu, A detailed report on energy consumption at the Science Park Library Annex can be accessed through Penn State's institutional
+   Second Nature, Carbon Neutral Colleges and Universities
+   Sonkkanen Leila, 2022, 87 IFLA WORLD LIB IN
+   store.imagepermanenceinstitute, IPI's Guide to Sustainable Preservation Practices for Managing Storage Environments,"
+   Tanner R, 2019, PORTAL-LIBR ACAD, V19, P365
+   unhsimap, About us
+NR 27
+TC 2
+Z9 3
+U1 0
+U2 7
+PU JOHNS HOPKINS UNIV PRESS
+PI BALTIMORE
+PA JOURNALS PUBLISHING DIVISION, 2715 NORTH CHARLES ST, BALTIMORE, MD
+   21218-4363 USA
+SN 1531-2542
+EI 1530-7131
+J9 PORTAL-LIBR ACAD
+JI Portal-Libr. Acad
+PD JAN
+PY 2024
+VL 24
+IS 1
+DI 10.1353/pla.2024.a916987
+PG 14
+WC Information Science & Library Science
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science
+GA NM0A3
+UT WOS:001200740700003
+DA 2026-11-18
+ER
+
+PT J
+AU Zou, JHM
+   Zhang, Z
+AF Zou, Jihaoming
+   Zhang, Zhen
+TI Analysis of Main Factors on Evaluation and Selection of Wet Waste
+   Disposal Modes: A Case Study of Universities in Shanghai, China
+SO SUSTAINABILITY
+LA English
+DT Article
+DE wet waste; kitchen waste; food waste; centralized disposal; on-site
+   disposal; greenhouse gas emission; economy; comprehensive evaluation
+ID GREENHOUSE-GAS EMISSIONS; MUNICIPAL SOLID-WASTE; LIFE-CYCLE ASSESSMENT;
+   FOOD WASTE; ENVIRONMENTAL-IMPACT; ANAEROBIC-DIGESTION;
+   ENERGY-CONSUMPTION; CARBON EMISSIONS; WATER TREATMENT; MSW COLLECTION
+AB This paper explores greenhouse gas emission intensity and economy of centralized and on-site wet waste disposal mode, while comprehensively evaluating the two modes for decision-making. Based on the fieldwork in Shanghai's 20 campuses of 15 universities, multiple scenarios that can reflect the different levels of technology and management in reality, were set for the following studies. The greenhouse gas emissions generated from centralized and on-site disposal modes of wet waste were calculated in two emission scenarios using Life Cycle Assessment, Life Cycle Inventory, and the IPCC 2006 method. Additionally, the continuous cost input from the universities for the two disposal modes was analyzed in three cost-input scenarios using the Net Present Value method. Furthermore, a comprehensive evaluation of the two modes was also conducted by using Analytic Hierarchy Process and Fuzzy Comprehensive Evaluation under the five main factors of greenhouse gas emission-control, economy, stability, education and innovation, and bargaining power for municipal sanitation departments. The results revealed that the centralized disposal mode is superior to the on-site disposal mode in terms of greenhouse gas emission control and economy. The centralized disposal mode is a more rational choice due to the better comprehensive evaluation performance. It was also emphasized that the construction of the wet waste disposal system is so complicated that the academic community and the policymakers may have to pay more attention to the integration of system design, industrial development, and other aspects of wet waste disposal.
+C1 [Zou, Jihaoming; Zhang, Zhen] Fudan Univ, Dept Environm Sci & Engn, Shanghai 200433, Peoples R China.
+C3 Fudan University
+RP Zhang, Z (corresponding author), Fudan Univ, Dept Environm Sci & Engn, Shanghai 200433, Peoples R China.
+EM 19210740076@fudan.edu.cn; zhenzhang@fudan.edu.cn
+FU Shanghai Municipal Education Commission; Shanghai Landscaping & City
+   Appearance Administrative Bureau; Shanghai Municipal Waste Management
+   Office
+FX Thanks to Shanghai Municipal Education Commission, Shanghai Landscaping
+   & City Appearance Administrative Bureau, Shanghai Municipal Waste
+   Management Office, and each investigated university for their support.
+CR [Anonymous], 2021, THERMAL FLUIDS CENTR
+   [Anonymous], 2006, Intergovernmental Panel on Climate Change Guidelines for National Greenhouse Gas Inventories; Institute for Global Environmental Strategies (IGES): Hayama, Japan
+   [Anonymous], 2021, GAS ENCY METHANE GAS
+   [Anonymous], 1998, Kyoto protocol to the United Nations framework convention on climate change, DOI 10.1017/9781316577226.067
+   [Anonymous], 2012, Doha amendment to the Kyoto Protocol Article 1: Amendment
+   [Anonymous], 2011, National development and reform commission on improving solar photovoltaic power generation feed-in tariff policy Notice
+   Auer A, 2017, J SCI FOOD AGR, V97, P719, DOI 10.1002/jsfa.8005
+   Beijing Municipal Commission of Housing and Urban-Rural Development, BEIJ REG MAN HOUS WA
+   [边潇 Bian Xiao], 2019, [环境工程学报, Chinese Journal of Environmental Engineering], V13, P449
+   Bing XY, 2014, WASTE MANAGE, V34, P719, DOI 10.1016/j.wasman.2014.01.018
+   Chai CY, 2015, WATER-SUI, V7, P918, DOI 10.3390/w7030918
+   Chen Q, 2013, ENV SANIT ENG, V21, P61
+   Chen SS, 2020, SCI TOTAL ENVIRON, V717, DOI 10.1016/j.scitotenv.2020.137193
+   Chen T, 2021, BIORESOURCE TECHNOL, V325, DOI 10.1016/j.biortech.2021.124706
+   Chen TC, 2008, J HAZARD MATER, V155, P23, DOI 10.1016/j.jhazmat.2007.11.050
+   Chen YC, 2016, J CLEAN PROD, V113, P606, DOI 10.1016/j.jclepro.2015.11.058
+   Chen Z, 2014, Environ. Sanit. Eng, V22, P33
+   Ci H, 2021, Water Purif. Technol, V40, P72, DOI [10.15890/j.cnki.jsjs.2021.06.013, DOI 10.15890/J.CNKI.JSJS.2021.06.013]
+   City of Winnipeg, VEOLIA WSTP S END PL
+   Dong J, 2013, ENVIRON SCI POLLUT R, V20, P5512, DOI 10.1007/s11356-013-1569-1
+   Du MX, 2017, RENEW SUST ENERG REV, V78, P272, DOI 10.1016/j.rser.2017.04.082
+   Fu YR, 2018, SUSTAINABILITY-BASEL, V10, DOI 10.3390/su10124588
+   Ghosh P, 2019, BIORESOURCE TECHNOL, V272, P611, DOI 10.1016/j.biortech.2018.10.069
+   Guo HW, 2019, RESOUR CONSERV RECY, V149, P197, DOI 10.1016/j.resconrec.2019.05.010
+   Guven H, 2019, J CLEAN PROD, V239, DOI 10.1016/j.jclepro.2019.117999
+   [郝晓地 Hao Xiaodi], 2019, [中国给水排水, China Water & Wastewater], V35, P35
+   [郝晓地 Hao Xiaodi], 2017, [环境工程学报, Chinese Journal of Environmental Engineering], V11, P673
+   He Z, 2017, CHINA RESOUR COMPR U, V35, P50
+   [胡维杰 Hu Weijie], 2019, [中国给水排水, China Water & Wastewater], V35, P32
+   Huang F, 2000, ENVIRON ENG, V3, P54
+   [黄伟 Huang Wei], 2015, [北京交通大学学报. 自然科学版, Journal of Beijing Jiaotong University], V39, P49
+   IPCC, 2019, GEN GUID REP, V1
+   Ji S.S., 2019, Environmental Science and Ecotechnology, V32, P49, DOI DOI 10.3969/J.ISSN.1674-4829.2019.01.010
+   Jia H, 2020, THESIS JIANGSU U SCI
+   Jin YY, 2015, APPL ENERG, V151, P227, DOI 10.1016/j.apenergy.2015.04.058
+   Kratzeisen M, 2010, FUEL, V89, P2544, DOI 10.1016/j.fuel.2010.02.008
+   Li D, 2014, Ph.D. dissertation
+   [李欢 Li Huan], 2021, [环境工程学报, Chinese Journal of Environmental Engineering], V15, P2398
+   [李欢 LI Huan], 2011, [土木建筑与环境工程, Journal of Civil, Architectural & Environmental Engineering], V33, P117
+   [李再兴 Li Zaixing], 2014, [环境工程, Environment Engineering], V32, P85
+   [连宏萍 Lian Hongping], 2019, [中国人口·资源与环境, China Population Resources and Environment], V29, P70
+   Liu W., 2006, ENERG ENG, V1, P7
+   Liu YJ, 2021, J CLEAN PROD, V295, DOI 10.1016/j.jclepro.2021.126338
+   Liu YL, 2017, J CLEAN PROD, V147, P451, DOI 10.1016/j.jclepro.2017.01.135
+   Lv F., 2020, ENV SANIT ENG, V28, P1, DOI 10.19841/j.cnki.hjwsgc.2020.05.001
+   Lv JY, 2020, WASTE MANAGE, V102, P763, DOI 10.1016/j.wasman.2019.11.041
+   Mayer F, 2021, WASTE MANAGE, V130, P93, DOI 10.1016/j.wasman.2021.05.019
+   National Development and Reform Commission, EFF PROM ACH CARB PE
+   O'Connor S, 2021, RENEW SUST ENERG REV, V139, DOI 10.1016/j.rser.2020.110580
+   SAATY TL, 1990, EUR J OPER RES, V48, P9, DOI 10.1016/0377-2217(90)90057-I
+   Saaty TL, 2003, EUR J OPER RES, V145, P85, DOI 10.1016/S0377-2217(02)00227-8
+   Seo S, 2004, J ENVIRON ENG-ASCE, V130, P81, DOI 10.1061/(ASCE)0733-9372(2004)130:1(81)
+   Shanghai Landscaping & City Appearance Administrative Bureau, SHANGHAI REGULATIONS
+   Shanghai Landscaping & City Appearance Administrative Bureau & Shanghai Forestry Bureau, 2022, Nycticorax nycticorax sighted at Chenshan Botanical Garden
+   Shanghai Municipal Bureau of Ecology and Environment, SHANGH MUN BUR EC EN
+   Sheet EAE, 2018, ENERG SOURCE PART A, V40, P207, DOI 10.1080/15567036.2017.1410594
+   Tavares G, 2009, WASTE MANAGE, V29, P1176, DOI 10.1016/j.wasman.2008.07.013
+   Tim S, 2019, CREATING SUSTAINABLE
+   Turner DA, 2015, RESOUR CONSERV RECY, V105, P186, DOI 10.1016/j.resconrec.2015.10.026
+   Walker M, 2017, WASTE MANAGE, V61, P258, DOI 10.1016/j.wasman.2017.01.036
+   Wang HT, 2016, APPL ENERG, V184, P873, DOI 10.1016/j.apenergy.2016.07.061
+   Wang T, 2021, Masters Thesis
+   Wang Xiao-yan, 2021, Environmental Science & Technology (China), V44, P206, DOI 10.19672/j.cnki.1003-6504.0922.21.338
+   Wang XM, 2020, J HAZARD MATER, V398, DOI 10.1016/j.jhazmat.2020.122989
+   [王艳芹 Wang Yanqin], 2016, [农业环境科学学报, Journal of Agro-Environment Science], V35, P1173
+   Wen ZG, 2016, J CLEAN PROD, V118, P88, DOI 10.1016/j.jclepro.2015.12.087
+   Xiao SJ, 2020, ENVIRON SCI POLLUT R, V27, P29943, DOI 10.1007/s11356-020-09398-5
+   Xu CQ, 2014, J CLEAN PROD, V67, P79, DOI 10.1016/j.jclepro.2013.12.002
+   Yang TX, 2015, ENERGY, V93, P2497, DOI 10.1016/j.energy.2015.10.014
+   [杨延梅 YANG Yanmei], 2007, [环境科学研究, Research of Environmental Sciences], V20, P72
+   Yu QQ, 2021, J MATER CYCLES WASTE, V23, P826, DOI 10.1007/s10163-020-01157-5
+   Yu Y, 2021, SCI TOTAL ENVIRON, V800, DOI 10.1016/j.scitotenv.2021.149608
+   Yu Z., 2020, ECOLOGICAL EC, V36, P190
+   [詹咏 Zhan Yong], 2020, [环境工程学报, Chinese Journal of Environmental Engineering], V14, P1075
+   [张彦蕊 Zhang Yanrui], 2014, [数学的实践与认识, Mathematics in Practice and Theory], V44, P55
+   Zheng W, 2021, SICHUAN ENV, V40, P235
+   [周建华 Zhou Jianhua], 2020, [环境工程, Environment Engineering], V38, P47
+   Zhou Z, 2020, Ph.D. Thesis
+   Zhu JP., 2012, Stat Decis, V9, P7
+   Zhu Y, 2021, RESOUR EC ENV PROT, V7, P128
+NR 80
+TC 4
+Z9 5
+U1 4
+U2 72
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD MAY
+PY 2022
+VL 14
+IS 9
+AR 5373
+DI 10.3390/su14095373
+PG 27
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 1G8JS
+UT WOS:000796096900001
+OA gold
+DA 2026-11-18
+ER
+
+PT C
+AU Qi, XZ
+   Shi, LG
+   Yeu, TJ
+AF Qi Xinzhu
+   Shi Ligang
+   Yeu, Tsou Jin
+BE Zilio, C
+   Busato, F
+   Mazzarella, L
+   Noro, M
+TI Multi-Objective Optimization of Sports Building Envelope: Considering
+   Embodied Greenhouse Gas Emission, Daylight Performance, and Thermal Load
+SO PROCEEDINGS OF THE 15TH REHVA HVAC WORLD CONGRESS - CLIMA 2025, VOL 3
+SE Lecture Notes in Civil Engineering
+LA English
+DT Proceedings Paper
+CT 15th REHVA HVAC World Congress-CLIMA
+CY JUN 04-06, 2025
+CL Politecnico di Milano Biblioteca Campus Leonardo, Milan, ITALY
+SP Carrier Corp, Samsung, Haier, Arizona Heart Institute, Belimo Holding Ag, Daikin Industries
+HO Politecnico di Milano Biblioteca Campus Leonardo
+DE University gymnasium; Multi-objective optimization; Greenhouse gas
+   emission; Natural lighting; Thermal load
+AB The building sector is considered a leading contributor to global greenhouse gas emissions. Low-carbon buildings, which are vital to meeting climate change targets, must also emphasize human health and comfort, especially in sports buildings related to the general public ' s well-being and health. Building envelope is one of the main factors that affect the energy required for building heating and cooling, indoor comfort, and daylight utilization. This research conducts a multiobjective optimization (MOO) of the sports building envelope, comprehensively considering embodied greenhouse gas emission, thermal load, and daylight performance. The parametric model of a sports building was built with Grasshopper in Rhino, and the performance was simulated by Ladybug and Honeybee plugins. Then the multi-objective optimization was conducted using Octopus with the target of maximizing Useful Daylighting Illuminance (UDI), minimizing the Thermal Load and Embodied Greenhouse Gas Emission, and considering design variables about material properties and window-to-wall ratio. The Pareto front solution set with the corresponding design parameters and performance results is obtained by Non-dominated Sorting Genetic Algorithm II (NSGA-II), and the three objectives are evaluated with the same weights. This approach will provide a reference for the sustainable design of sports buildings.
+C1 [Qi Xinzhu; Yeu, Tsou Jin] City Univ Hong Kong, Dept Architecture & Civil Engn, Kowloon Tong, Hong Kong, Peoples R China.
+   [Qi Xinzhu; Shi Ligang] Harbin Inst Technol, Dept Architecture & Design, Harbin, Peoples R China.
+   [Qi Xinzhu; Shi Ligang] Minist Ind & Informat Technol, Key Lab Cold Reg Urban & Rural Human Settlement E, Beijing, Peoples R China.
+C3 City University of Hong Kong; Harbin Institute of Technology
+RP Qi, XZ (corresponding author), City Univ Hong Kong, Dept Architecture & Civil Engn, Kowloon Tong, Hong Kong, Peoples R China.; Qi, XZ (corresponding author), Harbin Inst Technol, Dept Architecture & Design, Harbin, Peoples R China.; Qi, XZ (corresponding author), Minist Ind & Informat Technol, Key Lab Cold Reg Urban & Rural Human Settlement E, Beijing, Peoples R China.
+EM xinzhuqi2-c@my.cityu.edu.hk
+RI TSOU, JIN YEU/AAV-7870-2021
+OI TSOU, JIN YEU/0000-0002-7682-4327
+CR Central Committee of the Communist Party of China and the State Council, 2016, HLTH CHINA 2030 PLAN
+   Chan J., 2013, J ARCHITECTURE, V02, P86
+   China Association of Building Energy Efficiency, 2021, 2020 CHINA BUILDING
+   IEA(International Energy Agency), 2013, TRANSITION SUSTAINAB
+   IEA(International Energy Agency), 2011, TECHNOLOGY ROADMAPS
+   Nabil A., 2005, Lighting Research & Technology, V37, P41, DOI 10.1191/1365782805li128oa
+   Ochoa CE, 2012, APPL ENERG, V95, P238, DOI 10.1016/j.apenergy.2012.02.042
+   Pisello AL, 2021, RENEW SUST ENERG REV, V149, DOI 10.1016/j.rser.2021.111359
+   Shi LG, 2023, J BUILD ENG, V70, DOI 10.1016/j.jobe.2023.106396
+   Sun XY, 2021, J BUILD ENG, V43, DOI 10.1016/j.jobe.2021.102882
+NR 10
+TC 0
+Z9 0
+U1 6
+U2 6
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 2366-2557
+EI 2366-2565
+BN 978-3-032-10548-6; 978-3-032-10546-2; 978-3-032-10545-5
+J9 LECT NOTES CIVIL ENG
+PY 2026
+VL 788
+BP 1333
+EP 1340
+DI 10.1007/978-3-032-10546-2_126
+PG 8
+WC Thermodynamics; Construction & Building Technology; Green & Sustainable
+   Science & Technology
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Thermodynamics; Construction & Building Technology; Science & Technology
+   - Other Topics
+GA BA6BA
+UT WOS:001753316200126
+DA 2026-11-18
+ER
+
+PT J
+AU Galik, CS
+   Chen, YS
+   Ravi, R
+AF Galik, Christopher S.
+   Chen, Yuang Sung
+   Ravi, Rakesh
+TI Quantifying the greenhouse gas impact of university air travel: an
+   applied analysis
+SO INTERNATIONAL JOURNAL OF SUSTAINABILITY IN HIGHER EDUCATION
+LA English
+DT Article; Early Access
+DE Scope 3; Greenhouse gas; Air travel; Disclosure; Emissions accounting
+ID GHG EMISSIONS
+AB PurposeThe urgency of climate change and an evolving greenhouse gas reporting environment has reinforced the need to better understand greenhouse gas emissions associated with business travel. This study aims to demonstrate how universities can help ground-truth greenhouse gas accounting concepts and identify pathways for emission reductions.Design/methodology/approachThe authors explore the travel preferences and behaviors of the North Carolina State University community through an in-house electronic survey, automate travel data collection and analysis, create a custom Web-based engine to recommend lower emission itineraries and identify policies and practices to further reduce emissions.FindingsA campus survey suggested opportunities to increase awareness of sustainable travel planning options, but also limits to willingness to undertake substantial changes. The authors identified opportunities for data automation and use of less conservative estimation approaches, leading to staff time savings and lower calculated emissions.Practical implicationsReexamining emissions estimation process, including new forms of existing data, surveying the campus community and leveraging open-source artificial intelligence tools, suggests improvements to travel emissions estimation and reporting processes, relatively quickly, at low upfront cost and with potential long-term savings. The revised approach achieved a 5% reduction in estimated air travel emissions while saving 15 h of staff time annually. Further near-term emissions reductions face individual, institutional and interinstitutional challenges.Originality/valueThough examples of university emissions reporting exist in the gray and peer-reviewed literature, this analysis connects travel preferences and behavior with novel data analysis techniques to leverage existing data and suggest opportunities for improving greenhouse gas estimation and reduction efforts routinely faced in higher education.
+C1 [Galik, Christopher S.] North Carolina State Univ, Dept Publ Adm, Raleigh, NC 27606 USA.
+   [Chen, Yuang Sung; Ravi, Rakesh] North Carolina State Univ, Poole Coll Management, Raleigh, NC USA.
+C3 North Carolina State University; North Carolina State University
+RP Galik, CS (corresponding author), North Carolina State Univ, Dept Publ Adm, Raleigh, NC 27606 USA.
+EM csgalik@ncsu.edu; alchen@ncsu.edu; rravi@ncsu.edu
+RI Galik, Christopher/AAK-9488-2020
+FU Bank of America
+FX This project was funded by Bank of America. All conclusions,
+   recommendations and opinions expressed here remain those of the authors.
+   The authors thank Jessica Bast, Carla Davis, Sharon Loosman, Saikrishna
+   Rajaraman and Vengatesh Deen Dayal for their invaluable assistance with
+   this project.
+CR Anderson B., 2022, U SOUTHAMPTON BUSINE
+   Arul SG, 2014, TRANSPORT RES D-TR E, V32, P411, DOI 10.1016/j.trd.2014.08.018
+   Australian National University, 2021, GUIDELINES LOW CARBO
+   Bhattacharyya S., 2024, UTILITYDIVE
+   Bhattacharyya S., 2025, ESGDIVE, P27
+   Callister P, 2024, J ROY SOC NEW ZEAL, V54, P412, DOI 10.1080/03036758.2023.2212174
+   Cano N, 2023, ENVIRON SCI POLLUT R, V30, P3980, DOI 10.1007/s11356-022-22119-4
+   Dolf M, 2015, SPORT MANAG REV, V18, P244, DOI 10.1016/j.smr.2014.06.003
+   EPA (U.S. Environmental Protection Agency), 2025, GREENHOUSE GAS EMISS
+   Evans J, 2015, CURR OPIN ENV SUST, V16, P1, DOI 10.1016/j.cosust.2015.06.005
+   Filimonau V, 2011, J CLEAN PROD, V19, P1917, DOI 10.1016/j.jclepro.2011.07.002
+   Frers S, 2023, PROGR IS, P39, DOI 10.1007/978-3-031-18311-9_3
+   Garcia-Alaminos A, 2022, J CLEAN PROD, V357, DOI 10.1016/j.jclepro.2022.131783
+   Greenhouse Gas (GHG) Protocol, 2013, TECHNICAL GUIDANCE C
+   Greenview, 2023, GREENVIEW HOTEL FOOT
+   Heijmans A, 2023, INT J SUST HIGHER ED, V24, P335, DOI 10.1108/IJSHE-11-2022-0350
+   Henning O., 2021, BEST PRACTICES SCOPE
+   Hernandez M., 2021, WORLD RESOURCES I
+   Hoskins A., 2024, BUSINESS TRAVEL NEWS
+   Hossain M, 2019, J CLEAN PROD, V213, P976, DOI 10.1016/j.jclepro.2018.12.257
+   IATA (International Air Transport Association), 2021, NET ZERO CARBON 2050
+   ICAO (International Civil Aviation Organization), 2024, CARBON EMISSIONS CAL
+   IEA (International Energy Agency), 2024, AVIATION
+   IRS (U.S. Internal Revenue Service), 2025, STANDARD MILEAGE RAT
+   Khan T, 2025, SUSTAINABILITY-BASEL, V17, DOI 10.3390/su172210153
+   Leal Filho W., 2020, WORLD SUSTAINABILITY
+   Leal W, 2023, SUSTAIN SCI, V18, P983, DOI 10.1007/s11625-022-01207-x
+   Luo ZY, 2025, PATTERNS, V6, DOI [10.1016/j.patter.2025.101186, 10.1016/j.patter.2025.101186]
+   McCain M., 2021, WORLD RESOURCES I
+   Mohsen BM, 2025, INT J ENERG RES, V2025, DOI 10.1155/er/2399288
+   Mohsen R., 2025, INT J SUSTAINABILITY, V1
+   Muller A., 2023, J SUSTAIN TOUR, V32, P1
+   Ripple WJ, 2025, BIOSCIENCE, V75, P1016, DOI 10.1093/biosci/biaf149
+   Ryley T, 2023, RES TRANSP BUS MANAG, V49, DOI 10.1016/j.rtbm.2023.100986
+   Save P, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13041739
+   Schmidt A, 2022, INT J SUST HIGHER ED, V23, P1426, DOI 10.1108/IJSHE-07-2021-0318
+   Stanford University, 2023, SCOPE 3 EMISSIONS ST
+   Stanford University, 2023, SCOPE 3 EMISSIONS BU
+   Thaller A, 2021, FRONT SUSTAIN, V2, DOI 10.3389/frsus.2021.790807
+   U.S. Bureau of Transportation Statistics, 2024, DATA ELEMENTS AIR CA
+   University of New Hampshire, 2021, AIR TRAVEL EMISSIONS
+   University of Toronto, 2020, ADDRESSING U TORONTO
+   Verhoef LA, 2020, WORLD SUSTAIN SER, P135, DOI 10.1007/978-3-030-15604-6_9
+   vRani M., 2025, 2025 INT C INTELLIGE, P1, DOI [10.1109/ICoICC64033.2025.11052158, DOI 10.1109/ICOICC64033.2025.11052158]
+   Walsh PR, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13084343
+   Wolff PJ, 2020, WORLD SUSTAIN SER, P417, DOI 10.1007/978-3-030-15604-6_26
+   Woszczek A, 2025, INT J SUST HIGHER ED, V26, P207, DOI 10.1108/IJSHE-06-2024-0429
+   WTTC (World Travel and Tourism Council), 2024, NAVIGATING SUSTAINAB
+   WTTC (World Travel and Tourism Council), 2021, PROPOSING NEW TARGET
+   Wynes S., 2018, ADDRESSING GREENHOUS
+   Zhang Y, 2023, ENERGY, V262, DOI 10.1016/j.energy.2022.125468
+NR 51
+TC 0
+Z9 0
+U1 1
+U2 2
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1467-6370
+EI 1758-6739
+J9 INT J SUST HIGHER ED
+JI Int. J. Sustain. High. Educ.
+PD 2026 APR 2
+PY 2026
+DI 10.1108/IJSHE-09-2025-1162
+EA APR 2026
+PG 27
+WC Green & Sustainable Science & Technology; Education & Educational
+   Research
+WE Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Education & Educational Research
+GA FW2YQ
+UT WOS:001728912000001
+DA 2026-11-18
+ER
+
+PT J
+AU Bazzi, A
+   El Hafdaoui, H
+   Khallaayoun, A
+   Mehta, K
+   Ouazzani, K
+   Zoerner, W
+AF Bazzi, Ahmed
+   El Hafdaoui, Hamza
+   Khallaayoun, Ahmed
+   Mehta, Kedar
+   Ouazzani, Kamar
+   Zoerner, Wilfried
+TI Optimization Model of Hybrid Renewable Energy Generation for Electric
+   Bus Charging Stations
+SO ENERGIES
+LA English
+DT Article
+DE electric buses; HOMER; on-site renewable energy generation; sustainable
+   transport; hybrid renewable energy generation; grid-connected renewable
+   energy system; electric bus charging station
+ID SYSTEMS; STORAGE; WIND
+AB This paper introduces a comprehensive approach for sizing grid-connected hybrid renewable energy systems tailored for electric bus fleet operations. The study involves two main steps. First, a mathematical model that optimizes the configuration of such systems by considering daily electric bus consumption, solar irradiance, wind speed, and biomass potential is formulated. The model utilizes Pareto frontier multi-objective optimization to minimize the net present cost, the cost of energy, and greenhouse gas emissions. Second, the model is rigorously applied and tested in a real-world case study in Fez, Morocco, using HOMER Pro; the case study centers on the daily energy requirements of the buses, estimated at 2.5 megawatt hours per day, with a peak demand of 345 kilowatts. Two scenarios are explored, revealing a discernible trade-off dilemma between the full hybrid renewable energy scenario (Scenario 1) and the grid-connected hybrid renewable energy scenario (Scenario 2). In Scenario 2, the grid-connected hybrid renewable energy system demonstrates a notable 42.8% reduction in the net present cost, totaling USD 984,624. Similarly, the levelized cost of energy experiences a significant decrease, reaching approximately 0.08 USD/kWh, marking a 38.1% reduction. However, this apparent economic advantage is juxtaposed with a critical consideration-an increase in greenhouse gas emissions from null to 330,418 kg/year.
+C1 [Bazzi, Ahmed; El Hafdaoui, Hamza; Khallaayoun, Ahmed] Al Akhawayn Univ, Sch Sci & Engn, Ifrane 53000, Morocco.
+   [El Hafdaoui, Hamza; Ouazzani, Kamar] Sidi Mohamed Ben Abdellah Univ, Natl Sch Appl Sci, Fes 30000, Morocco.
+   [Mehta, Kedar; Zoerner, Wilfried] TH Ingolstadt, Inst New Energy Syst InES, D-85051 Ingolstadt, Germany.
+C3 Al Akhawayn University; Sidi Mohamed Ben Abdellah University of Fez
+RP Mehta, K (corresponding author), TH Ingolstadt, Inst New Energy Syst InES, D-85051 Ingolstadt, Germany.
+EM a.bazzi@aui.ma; h.elhafdaoui@aui.ma; a.khallaayoun@aui.ma;
+   kedar.mehta@thi.de; k.ouazzani@usmba.ac.ma; wilfried.zoerner@thi.de
+RI ; Mehta, Kedar/KTI-9001-2024
+OI khallaayoun, Ahmed/0009-0002-0174-2746; Mehta,
+   Kedar/0000-0002-1494-6599; Bazzi, Ahmed/0009-0004-7288-2038; El
+   Hafdaoui, Hamza/0000-0002-6140-5728
+FU German Academic Exchange Service (DAAD)
+FX No Statement Available
+CR Abid MS, 2024, APPL ENERG, V353, DOI 10.1016/j.apenergy.2023.122028
+   Africa Energy Market Place (AEMP), 2021, Country Priority Plan and Diagnostic of the Electricity SectorTunisia
+   Alami YH, 2017, International Journal of Scientific Management and Tourism, V3, P441
+   Allouhi A, 2023, ENERGY REP, V9, P3305, DOI 10.1016/j.egyr.2023.02.005
+   [Anonymous], 2010, IMPLEMENTATION LIFE
+   [Anonymous], 2023, Wind Explained
+   Anoune K., 2018, P INT WORKSH TRANSP
+   Balu K, 2023, J ENERGY STORAGE, V59, DOI 10.1016/j.est.2022.106533
+   Bastida-Molina P, 2021, RENEW ENERG, V179, P737, DOI 10.1016/j.renene.2021.07.002
+   Bendaoud A, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su14106029
+   Boonraksa T., 2018, P 2 INT C EL ENG AUT
+   Ebrahimi J, 2020, SUSTAIN ENERGY GRIDS, V23, DOI 10.1016/j.segan.2020.100375
+   Eid A, 2022, J ENERGY STORAGE, V55, DOI 10.1016/j.est.2022.105644
+   El Hafdaoui H, 2024, Innovation and Green Development, V3, P100092, DOI [10.1016/j.igd.2023.100092, DOI 10.1016/J.IGD.2023.100092, 10.1016/j.igd.2023.100092]
+   El Hafdaoui H, 2023, IEEE ACCESS, V11, P59108, DOI 10.1109/ACCESS.2023.3284844
+   El Hafdaoui H, 2023, AIMS ENERGY, V11, P454, DOI 10.3934/energy.2023024
+   El Hafdaoui H, 2023, ENERGIES, V16, DOI 10.3390/en16020753
+   Eltoumi F., 2020, Charging Station for Electric Vehicle Using Hybrid Sources
+   Rico-Riveros LF, 2023, ELECTRONICS-SWITZ, V12, DOI 10.3390/electronics12091981
+   Gabbar HA, 2023, ENERG CONVERS MAN-X, V17, DOI 10.1016/j.ecmx.2022.100342
+   Gupta RA, 2015, RENEW SUST ENERG REV, V41, P1366, DOI 10.1016/j.rser.2014.09.017
+   Hafdaoui HE, 2023, WORLD ELECTR VEHIC J, V14, DOI 10.3390/wevj14040105
+   HHafdaoui E., 2023, Sustain. Energy Technol. Assess, V57, P103307
+   IEA, 2022, Countries and Regions
+   IEA, Paris Climate Resilience for Energy Transition in Morocco
+   Kaabeche A, 2011, ENERGY, V36, P1214, DOI 10.1016/j.energy.2010.11.024
+   Kanase-Patil AB, 2011, ENERGY, V36, P5690, DOI 10.1016/j.energy.2011.06.057
+   Katsivelakis M, 2021, ENERGIES, V14, DOI 10.3390/en14071868
+   Katsoulakos N. M., 2019, Smart Grid Renew. Energy, V10, P55, DOI [10.4236/sgre.2019.104005, DOI 10.4236/SGRE.2019.104005]
+   Lal D.K., 2011, International Journal on Electrical Engineering and Informatics, V3, DOI DOI 10.15676/IJEEI.2011.3.3.4
+   Lei G, 2020, ENERGY REP, V6, P3365, DOI 10.1016/j.egyr.2020.11.249
+   Li C, 2022, ENERGY STRATEG REV, V41, DOI 10.1016/j.esr.2022.100850
+   Mana AA, 2021, J CLEAN PROD, V295, DOI 10.1016/j.jclepro.2021.126293
+   Meza JLC, 2007, IEEE T POWER SYST, V22, P871, DOI 10.1109/TPWRS.2007.895178
+   Minh PV, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13063528
+   Molina M.G., 2008, P IEEE PES TRANSM DI
+   Pal A, 2021, J ENERGY STORAGE, V41, DOI 10.1016/j.est.2021.102939
+   Rajanna S, 2016, ENERGY, V111, P803, DOI 10.1016/j.energy.2016.06.005
+   Salek F, 2022, MATHEMATICS-BASEL, V10, DOI 10.3390/math10203843
+   Sen R, 2014, RENEW ENERG, V62, P388, DOI 10.1016/j.renene.2013.07.028
+   Shafiei M, 2023, ENERGY, V267, DOI 10.1016/j.energy.2022.126545
+   Singh S, 2016, ENERG CONVERS MANAGE, V128, P178, DOI 10.1016/j.enconman.2016.09.046
+   Tiseo I., 2023, Annual Greenhouse Gas Emissions Worldwide from 1970 to 2022
+NR 43
+TC 11
+Z9 12
+U1 1
+U2 11
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 1996-1073
+J9 ENERGIES
+JI Energies
+PD JAN
+PY 2024
+VL 17
+IS 1
+AR 53
+DI 10.3390/en17010053
+PG 22
+WC Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels
+GA EM1K5
+UT WOS:001139250200001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Hagenaars, RH
+   Heijungs, R
+   de Koning, A
+   Tukker, A
+   Wang, RR
+AF Hagenaars, Rosalie H.
+   Heijungs, Reinout
+   de Koning, Arjan
+   Tukker, Arnold
+   Wang, Ranran
+TI The greenhouse gas emissions of pharmaceutical consumption and
+   production: an input-output analysis over time and across global supply
+   chains
+SO LANCET PLANETARY HEALTH
+LA English
+DT Article
+ID STRUCTURAL DECOMPOSITION ANALYSIS; CARBON FOOTPRINT; HEALTH-CARE;
+   CLIMATE-CHANGE; ENVIRONMENTAL-IMPACT; INTERNATIONAL-TRADE; ACCESS
+AB Background Health care substantially contributes to global greenhouse gas emissions, but for pharmaceuticals, this is mostly understood through case studies of individual medicines. Using newly compiled international databases, we aimed to analyse global greenhouse gas emissions from pharmaceutical consumption and production over time and across supply chains. Methods We quantified the pharmaceutical greenhouse gas footprint across 77 regions from 1995 to 2019 using environmentally extended multi-regional input-output (EE-MRIO) analysis, then conducted structural decomposition analysis to assess key drivers. To identify producers' full supply chain emission responsibility and mitigation opportunities, we performed structural path analysis and assessed scope 1-3 emissions, supported by a Sankey diagram visualisation. Our analysis was based on data from the EE-MRIO database developed by the Organisation for Economic Co-operation and Development (Inter-Country Input-Output tables 2023) and validated using the EEMRIO database developed by Eurostat (FIGARO-2024). Findings From 1995 to 2019, the global pharmaceutical greenhouse gas footprint grew by 77%. This increase was primarily driven by rising pharmaceutical final expenditure, especially in China, and efficiency gains stalling after 2008. High-income countries contributed, on average, a nine-times to ten-times higher pharmaceutical greenhouse gas footprint per capita than lower-middle-income countries in 1995-2019. Supply chain emissions varied substantially among major suppliers in intensity, overseas displacement, and upstream effects. Interpretation Greenhouse gas emissions related to pharmaceuticals have risen substantially and are likely to continue to rise without concerted and coordinated action. Pharmacies and researchers should investigate sources of unnecessary pharmaceutical use and waste, the industry should improve supply chain efficiency, governments should promote pharmaceutical waste reduction programmes, and international organisations must support global mitigation efforts, especially given the growing importance of scope 3 emissions and international outsourcing. Funding Leiden University. Copyright (c) 2025 The Author(s). Published by Elsevier Ltd. This is an Open Access article under the CC BY 4.0 license.
+C1 [Hagenaars, Rosalie H.; Heijungs, Reinout; de Koning, Arjan; Tukker, Arnold; Wang, Ranran] Leiden Univ, Inst Environm Sci CML, NL-2333CC Leiden, Netherlands.
+   [Heijungs, Reinout] Vrije Univ, Dept Operat Analyt, Amsterdam, Netherlands.
+   [Tukker, Arnold] Netherlands Org Appl Sci Res TNO, The Hague, Netherlands.
+C3 Leiden University - Excl LUMC; Leiden University; Vrije Universiteit
+   Amsterdam; Netherlands Organization Applied Science Research
+RP Wang, RR (corresponding author), Leiden Univ, Inst Environm Sci CML, NL-2333CC Leiden, Netherlands.
+EM r.wang@cml.leidenuniv.nl
+RI Hagenaars, Rosalie/PKQ-9994-2026; Tukker, Arnold/M-4596-2013; Heijungs,
+   Reinout/K-7855-2013
+OI Hagenaars, Rosalie/0009-0004-2545-5164; Wang,
+   Ranran/0000-0001-7786-3179; Heijungs, Reinout/0000-0002-0724-5962
+FU Institute of Environmental Sciences (CML) at Leiden University, Leiden,
+   Netherlands
+FX This work was financially supported by direct funding from the Institute
+   of Environmental Sciences (CML) at Leiden University, Leiden,
+   Netherlands. During the preparation of this work the authors used
+   ChatGPT-4o to check for grammar mistakes and to enhance the clarity and
+   conciseness of the text. After using this tool, the authors reviewed and
+   edited the content as needed and take full responsibility for the
+   content of the publication.
+CR Afanasjeva J, 2019, SUSTAIN CHEM PHARM, V13, DOI 10.1016/j.scp.2019.100164
+   Andrieu B, 2023, LANCET PLANET HEALTH, V7, pE747, DOI 10.1016/S2542-5196(23)00169-9
+   [Anonymous], 2023, Climate Change 2021-The Physical Science Basis: Working Group I Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change, V1st
+   Baiocchi G, 2010, ENVIRON SCI TECHNOL, V44, P1177, DOI 10.1021/es902662h
+   Bekker CL, 2018, INT J CLIN PHARM-NET, V40, P704, DOI 10.1007/s11096-018-0642-8
+   Belkhir L, 2019, J CLEAN PROD, V214, P185, DOI 10.1016/j.jclepro.2018.11.204
+   Campbell-Lendrum D, 2023, NAT MED, V29, P1631, DOI 10.1038/s41591-023-02438-w
+   Chung JW, 2009, JAMA-J AM MED ASSOC, V302, P1970, DOI 10.1001/jama.2009.1610
+   Costello A, 2009, LANCET, V373, P1693, DOI 10.1016/S0140-6736(09)60929-6
+   Drew J, 2022, LANCET PLANET HEALTH, V6, pE1000, DOI 10.1016/S2542-5196(22)00257-1
+   Eurostat, 2024, FIGARO tables (2024 edition): annual EU inter-country supply, use and input-output tables
+   Forin S, 2022, J Clean Prod, V331
+   Hagenaars RH, 2022, An investigation into the carbon and material footprint of the Dutch consumption of pharmaceuticals
+   Hertwich EG, 2018, ENVIRON RES LETT, V13, DOI 10.1088/1748-9326/aae19a
+   Hoekstra R, 2016, ECON SYST RES, V28, P151, DOI 10.1080/09535314.2016.1166099
+   Kovats RS, 2008, ANNU REV PUBL HEALTH, V29, P41, DOI 10.1146/annurev.publhealth.29.020907.090843
+   Kusturica MP, 2022, FRONT ENV SCI-SWITZ, V10, DOI 10.3389/fenvs.2022.1077974
+   Lenzen M, 2020, LANCET PLANET HEALTH, V4, pE271, DOI 10.1016/S2542-5196(20)30121-2
+   Lenzen M, 2011, ECON SYST RES, V23, P73, DOI 10.1080/09535314.2010.548793
+   Malik A, 2018, LANCET PLANET HEALTH, V2, pE27, DOI 10.1016/S2542-5196(17)30180-8
+   McMichael AJ, 2006, LANCET, V367, P859, DOI 10.1016/S0140-6736(06)68079-3
+   Nansai K, 2020, RESOUR CONSERV RECY, V152, DOI 10.1016/j.resconrec.2019.104525
+   Organisation for Economic Co-operation and Development, 2024, Greenhouse gas footprint indicators
+   Organisation for Economic Co-operation and Development, 2023, InterCountry Input-Output tables
+   Organisation for Economic Cooperation and Development, 2022, Management of pharmaceutical household waste: limiting environmental impacts of unused or expired medicine online
+   Parvatker AG, 2019, ACS SUSTAIN CHEM ENG, V7, P6580, DOI 10.1021/acssuschemeng.8b05473
+   Peters GP, 2007, ENVIRON SCI TECHNOL, V41, P5939, DOI [10.1021/es070108f, 10.1021/es072023k]
+   Peters GP, 2006, J IND ECOL, V10, P89, DOI 10.1162/jiec.2006.10.3.89
+   Peters GP, 2011, P NATL ACAD SCI USA, V108, P8903, DOI 10.1073/pnas.1006388108
+   Pichler PP, 2019, ENVIRON RES LETT, V14, DOI 10.1088/1748-9326/ab19e1
+   Piffoux M, 2024, J CLEAN PROD, V475, DOI 10.1016/j.jclepro.2024.143576
+   Richie C, 2022, J MED ETHICS, V48, P334, DOI 10.1136/medethics-2020-106842
+   Steenmeijer MA, 2022, LANCET PLANET HEALTH, V6, pE949, DOI 10.1016/S2542-5196(22)00244-3
+   Tennison I, 2021, LANCET PLANET HEALTH, V5, pE84, DOI 10.1016/S2542-5196(20)30271-0
+   Tian FY, 2023, JAMA NETW OPEN, V6, DOI 10.1001/jamanetworkopen.2023.26910
+   Treloar G., 1997, Econ Syst Res, V9, P375, DOI DOI 10.1080/09535319700000032
+   Wang H, 2017, ECOL ECON, V142, P163, DOI 10.1016/j.ecolecon.2017.06.023
+   Wang JY, 2024, ENERGY, V290, DOI 10.1016/j.energy.2023.130183
+   Wang RR, 2023, P NATL ACAD SCI USA, V120, DOI 10.1073/pnas.2218828120
+   Watts N, 2019, LANCET, V394, P1836, DOI 10.1016/S0140-6736(19)32596-6
+   WHO, 2023, FILES2023 12UN SRI L
+   Wiedmann T, 2011, ECOL ECON, V70, P1937, DOI 10.1016/j.ecolecon.2011.06.014
+   Wiedmann T, 2009, ECON SYST RES, V21, P175, DOI 10.1080/09535310903541256
+   World Bank Group, 2024, World Development Indicators (WDI).
+   World Health Organization, 2024, Cage-Free Commitment 2024 Commitments
+   Wu R, 2019, LANCET PLANET HEALTH, V3, pE413, DOI 10.1016/S2542-5196(19)30192-5
+NR 46
+TC 39
+Z9 46
+U1 13
+U2 45
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+EI 2542-5196
+J9 LANCET PLANET HEALTH
+JI Lancet Planet. Health
+PD MAR
+PY 2025
+VL 9
+IS 4
+BP e196
+EP e206
+DI 10.1016/S2542-5196(25)00028-2
+EA MAR 2025
+PG 11
+WC Environmental Sciences; Public, Environmental & Occupational Health
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Environmental Sciences & Ecology; Public, Environmental & Occupational
+   Health
+GA 1LQ5T
+UT WOS:001467962800001
+PM 40120626
+OA Green Submitted, Green Published, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Bhowmik, A
+   Jindal, R
+AF Bhowmik, Ankita
+   Jindal, Rajeev
+TI Analysing the advantages of applying a structured framework to higher
+   education institutes for systematic carbon footprint accounting &
+   insights from the IIT Kanpur case study
+SO JOURNAL OF CLEANER PRODUCTION
+LA English
+DT Article
+ID GREENHOUSE-GAS EMISSIONS; UNIVERSITY; PERFORMANCE
+C1 [Bhowmik, Ankita; Jindal, Rajeev] Indian Inst Technol Kanpur IIT K, Dept Sustainable Energy Engn, Kanpur 208016, India.
+C3 Indian Institute of Technology System (IIT System); Indian Institute of
+   Technology (IIT) - Kanpur
+RP Jindal, R (corresponding author), Indian Inst Technol Kanpur IIT K, Dept Sustainable Energy Engn, Kanpur 208016, India.
+EM bankita@iitk.ac.in; rajeevj@iitk.ac.in
+RI Bhowmik, Ankita/LWI-4695-2024
+OI Bhowmik, Ankita/0000-0002-3534-2460
+CR Ahmed V, 2021, CONSTR ECON BUILD, V21, P33, DOI 10.5130/AJCEB.v21i3.7681
+   [Anonymous], Southeast Asia Energy Outlook 2024
+   [Anonymous], 2023, Latin American Energy Outlook 2023
+   [Anonymous], 2022, Southeast Asia Energy Outlook 2022
+   Berners-Lee M, 2011, SCI TOTAL ENVIRON, V409, P883, DOI 10.1016/j.scitotenv.2010.11.023
+   Dhakal S., 2022, IPCC, DOI [DOI 10.1017/9781009157926.004, 10.1017/9781009157926.004]
+   Dragomir VD, 2012, J CLEAN PROD, V29-30, P222, DOI 10.1016/j.jclepro.2012.01.024
+   Ducoulombier F, 2021, The Journal of Impact and ESG Investing, V1, P63, DOI [10.3905/jesg.2021.1.018, 10.3905/jesg.2021.1.018, DOI 10.3905/JESG.2021.1.018]
+   ECLAC (Economic Commission for Latin America and the Caribbean), The Economics of Climate Change
+   Energy Australia, 2023, Climate transition action plan
+   Eurelectric, 2011, UNECE WORK GROUP STR
+   Fang JY, 2011, SCI CHINA EARTH SCI, V54, P1458, DOI 10.1007/s11430-011-4292-0
+   Freitag C, 2021, PATTERNS, V2, DOI 10.1016/j.patter.2021.100340
+   Gu YF, 2019, APPL ENERG, V246, P65, DOI 10.1016/j.apenergy.2019.04.015
+   Guttikunda SK, 2014, ATMOS ENVIRON, V92, P449, DOI 10.1016/j.atmosenv.2014.04.057
+   Haryanto A, 2025, GLOB J ENVIRON SCI M, V11, P243, DOI 10.22034/gjesm.2025.01.15
+   Hertwich EG, 2015, P NATL ACAD SCI USA, V112, P6277, DOI 10.1073/pnas.1312753111
+   Idundun E, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su131910896
+   Im H, 2022, BUILDINGS-BASEL, V12, DOI 10.3390/buildings12020108
+   International Energy Agency, 2020, Energy policy review Korea 204
+   International Energy Agency (IEA), 2020, Energy Policy Review: Korea 2020
+   Invest India, Education sector in India
+   Invest India, 2023, Budget 2023: a major impetus to India's education sector
+   Kiehle J, 2023, J ENVIRON MANAGE, V329, DOI 10.1016/j.jenvman.2022.117056
+   Klein-Banai C, 2013, J CLEAN PROD, V48, P29, DOI 10.1016/j.jclepro.2011.06.004
+   Kouton J, 2021, ECON CHANG RESTRUCT, V54, P145, DOI 10.1007/s10644-020-09270-z
+   Kulkarni SD, 2019, J CLEAN PROD, V231, P633, DOI 10.1016/j.jclepro.2019.05.194
+   Kuwahata R, 2020, IET RENEW POWER GEN, V14, P1249, DOI 10.1049/iet-rpg.2019.0711
+   Larsen HN, 2013, J CLEAN PROD, V48, P39, DOI 10.1016/j.jclepro.2011.10.007
+   Li JL, 2018, ENERG ECON, V71, P332, DOI 10.1016/j.eneco.2018.03.010
+   MOEFCC, 2022, IND LONG TERM LOW CA
+   Ozawa-Meida L, 2013, J CLEAN PROD, V56, P185, DOI 10.1016/j.jclepro.2011.09.028
+   Press Information Bureau, 2023, Press release: highlights of union budget 2023-24
+   Robinson OJ, 2018, J CLEAN PROD, V172, P4435, DOI 10.1016/j.jclepro.2017.02.147
+   Royal Society, 2021, Climate Science Solutions: Heating and Cooling
+   Sangwan KS, 2018, PROC CIRP, V69, P475, DOI 10.1016/j.procir.2017.11.111
+   Synder A., 2019, Greenh. Gas Protoc., P2
+   Thurston M, 2011, INT J SUST HIGHER ED, V12, P225, DOI 10.1108/14676371111148018
+   U.S. Department of Commerce, 2023, India: education budget 2023
+   UNESCO, 2023, State of education report for India 2023
+   Urban F, 2018, ENERGIES, V11, DOI 10.3390/en11092209
+   Valls-Val K, 2021, CLEAN TECHNOL ENVIR, V23, P2523, DOI 10.1007/s10098-021-02180-2
+   Waite M, 2017, ENERGY, V127, P786, DOI 10.1016/j.energy.2017.03.095
+   Wintergreen J., 2007, 16 US ENV PROT AG EM
+   World Resources Institute & World Business Council for Sustainable Development, 2013, Technical Guidance for Calculating Scope 3 Emissions. Supplement to the Corporate Value Chain (Scope 3) Accounting & Reporting Standard
+   WRI/WBCSD, 2005, Proj. Protoc. 144
+   WRI/WBCSD, 2005, Proj. Protoc., V144
+   Yue XL, 2018, ADV CLIM CHANG RES, V9, P243, DOI 10.1016/j.accre.2018.12.003
+NR 48
+TC 0
+Z9 0
+U1 0
+U2 1
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0959-6526
+EI 1879-1786
+J9 J CLEAN PROD
+JI J. Clean Prod.
+PD AUG 15
+PY 2025
+VL 520
+AR 146078
+DI 10.1016/j.jclepro.2025.146078
+EA JUL 2025
+PG 18
+WC Green & Sustainable Science & Technology; Engineering, Environmental;
+   Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics; Engineering; Environmental Sciences
+   & Ecology
+GA 5LI3G
+UT WOS:001538409200001
+DA 2026-11-18
+ER
+
+PT J
+AU Gálvez-Campos, B
+   Escobar, FS
+   Alvarado, AD
+   Sosa, DH
+   Cantoral, ME
+   Gramajo, LC
+   Rivera, FG
+AF Galvez-Campos, Byron
+   Sosa Escobar, Fabiola
+   de Leon Alvarado, Andres
+   Hernandez Sosa, Derick
+   Escalante Cantoral, Maria
+   Castaneda Gramajo, Lucia
+   Gonzalez Rivera, Fatima
+TI Greenhouse gas emissions of a university campus in Guatemala:
+   Foundations for a carbon-neutral footprint by 2040
+SO REVISTA INTERNACIONAL DE CONTAMINACION AMBIENTAL
+LA English
+DT Article
+DE climate change mitigation; GHG emissions; environmental policy; global
+   warming; Paris Agreement
+ID CLIMATE
+AB In recent years, the impacts of global warming have increased and become more visible through extreme weather phenomena. As part of voluntary commitments under the Paris Agreement, Guatemala pledged in 2021 to reduce 6.09 million tCO2 equivalents by the year 2030. Recognizing itself as a sector that must lead in the design of climate change mitigation strategies, many universities around the world are in the process of establishing baseline emissions and, from there, proposing future scenarios to achieve neutrality in greenhouse gas emissions. That is why the Rafael Land & iacute;var University of Guatemala (URL) proposes this research project to establish its baseline greenhouse gas emissions. The emissions calculation methodology follows the guidelines of ISO 14064-1 standard and the Greenhouse Gas Protocol of the World Resources Institute and the World Business Council for Sustainable Development. The spatial boundaries of this research were defined by so-called Scope 1 direct emissions and Scope 2 indirect emissions. In the chosen base year (2019), greenhouse gas emissions reached 2488.16 tCO2 equivalent. The majority of emissions are linked to electricity consumption, followed in descending order by emissions from wastewater treatment, mobile sources, refrigeration and air conditioning equipment, and stationary sources. Based on this research, the Instituto de Investigaci & oacute;n en Ciencias Naturales y Tecnolog & iacute;a (IARNA) presents initial guidelines for URL to develop climate change mitigation strategies in order to achieve operational neutrality by 2040.
+C1 [Galvez-Campos, Byron] Univ Rafael Landivar, Inst Invest Ciencias Nat & Tecnol Larna, Vista Hermosa 3,Campus Cent,Zona 16, Guatemala City 01016, Guatemala.
+   [Sosa Escobar, Fabiola] Univ Rafael Landivar, Inst Estudios Inst, Vista Hermosa 3,Campus Cent,Zona 16, Guatemala City 01016, Guatemala.
+   [de Leon Alvarado, Andres; Hernandez Sosa, Derick; Escalante Cantoral, Maria; Castaneda Gramajo, Lucia; Gonzalez Rivera, Fatima] Univ Rafael Landivar, Fac Ciencias Ambientales & Agr, Vista Hermosa 3,Campus Cent,Zona 16, Guatemala City 01016, Guatemala.
+C3 Universidad Rafael Landivar; Universidad Rafael Landivar; Universidad
+   Rafael Landivar
+RP Gálvez-Campos, B (corresponding author), Univ Rafael Landivar, Inst Invest Ciencias Nat & Tecnol Larna, Vista Hermosa 3,Campus Cent,Zona 16, Guatemala City 01016, Guatemala.
+EM byron.galvez.campos@gmail.com
+OI Gálvez-Campos, Byron Alejano/0009-0001-7674-7392; Castañeda Gramajo,
+   Lucía María/0009-0002-8445-7843
+CR ANSI y ASHRAE, 2019, Designation and safety classification of refrigerants, ANSI/ASHRAE addendum f to ANSI/ASHRAE Standard 34-2019
+   Cano N, 2023, ENVIRON SCI POLLUT R, V30, P3980, DOI 10.1007/s11356-022-22119-4
+   Castellani V, 2017, J CLEAN PROD, V140, P556, DOI 10.1016/j.jclepro.2016.05.078
+   Djebou Sohoulande., 2016, Environment and Social Psychology, V1, P36, DOI DOI 10.18063/ESP.2016.01.002
+   GHGP, 2005, Calculation tools and guidance. Refrigeration and air-conditioning equipment
+   GHGP, 2005, Calculating HFC and PFC emissions from the manufacturing, installation, operation and disposal of refrigeration and air conditioning equipment. HFC Tool (Version 1.0). Guide to calculation worksheets
+   Herth A, 2022, INT J SUST HIGHER ED, V24, P21, DOI 10.1108/IJSHE-04-2022-0121
+   IPCC, 2006, 2006 IPCC guidelines for national greenhouse gas inventories, V6, P6
+   Kangalawe RYM, 2017, CLIM DEV, V9, P191, DOI 10.1080/17565529.2016.1139487
+   Klein-Banai C, 2013, J CLEAN PROD, V48, P29, DOI 10.1016/j.jclepro.2011.06.004
+   Lamb WF, 2021, ENVIRON RES LETT, V16, DOI 10.1088/1748-9326/abee4e
+   Llopis R, 2012, INT J REFRIG, V35, P810, DOI 10.1016/j.ijrefrig.2012.01.001
+   Louis VR, 2016, EUR PHYS J-SPEC TOP, V225, P429, DOI 10.1140/epjst/e2016-60073-9
+   MARN, 2021, Contribucion nacionalmente determinada, Guatemala 2021
+   MEM, 2019, Balance energetico 2019
+   Mendoza-Flores R, 2019, CARBON MANAG, V10, P501, DOI 10.1080/17583004.2019.1642042
+   Mutschele C., 2021, Cambridge Open Engage, DOI [10.33774/coe-2021-rgrl2, DOI 10.33774/COE-2021-RGRL2]
+   Ozawa-Meida L, 2013, J CLEAN PROD, V56, P185, DOI 10.1016/j.jclepro.2011.09.028
+   QS, 2024, Environmental sustainability: Our methods. Weights of metrics for environmental sustainability
+   Rockström J, 2009, ECOL SOC, V14
+   Stoler J, 2021, CURR OPIN ENV SUST, V51, P36, DOI 10.1016/j.cosust.2021.02.008
+   Varón-Hoyos M, 2021, CARBON MANAG, V12, P93, DOI 10.1080/17583004.2021.1876531
+   Vásquez L, 2015, J CLEAN PROD, V108, P924, DOI 10.1016/j.jclepro.2015.06.073
+   Velasco A, 2018, INT J SUST HIGHER ED, V19, P721, DOI 10.1108/IJSHE-04-2017-0054
+   WRI y WBCSD, 2004, GHG protocol corporate accounting and reporting standard
+   WRI y WBSCD, 2014, GHG protocol scope 2 guidance. An amendment to the GHG Protocol Corporate Standard
+NR 26
+TC 0
+Z9 1
+U1 2
+U2 6
+PU CENTRO CIENCIAS ATMOSFERA UNAM
+PI MEXICO CITY
+PA CIRCUITO EXTERIOR, MEXICO CITY CU 04510, MEXICO
+SN 0188-4999
+J9 REV INT CONTAM AMBIE
+JI Rev. Int. Contam. Ambient.
+PY 2025
+VL 41
+BP 27
+EP 37
+DI 10.20937/RICA.55235
+PG 11
+WC Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology
+GA 4QR9O
+UT WOS:001524394900003
+OA gold
+DA 2026-11-18
+ER
+
+PT C
+AU Aveta, F
+   Cabral, LM
+   Colville, T
+   Gonneville, AF
+   Qafko, T
+   Basnet, S
+AF Aveta, Federica
+   Cabral, Logan M.
+   Colville, Tj
+   Gonneville, Adam F.
+   Qafko, Tedi
+   Basnet, Saurav
+BE Paul, R
+   Kundu, A
+TI Achieving Net-Zero for 555 Huntington Avenue
+SO 2024 IEEE 15TH ANNUAL UBIQUITOUS COMPUTING, ELECTRONICS & MOBILE
+   COMMUNICATION CONFERENCE, UEMCON
+LA English
+DT Proceedings Paper
+CT 15th Ubiquitous Computing Electronics and Mobile Communication
+   Conference
+CY OCT 17-19, 2024
+CL Yorktown Heights, NY
+DE net-zero; renewable; energy efficiency; greenhouse gasses; BERDO;
+   MATLAB; Geothermal
+AB Addressing carbon emissions is crucial for sustainability in academic institutions. Wentworth Institute of Technology, a private university in Boston Massachusetts, is committed to aligning with Boston's emissions standards and achieving Net-Zero status, where a building's carbon emissions are neutral. This paper focuses on reducing greenhouse gas emissions through renewable energy, as removing carbon is often more costly than reducing emissions at the source. This paper contributes to campus sustainability goals while complying with the Boston Energy Reporting and Disclosure Ordinance (BERDO), which demands significant reductions in greenhouse gas emissions by 2050. This research aims to explore strategies for emission and energy consumption reduction by designing a geothermal system and eliminating boilers for heating and cooling. Simulations and analyses of current energy consumption patterns, combined with the introduction of geothermal systems and other power reduction measures, were conducted. We also assessed the cost implications and savings associated with these changes, including LED retrofitting and purchasing Renewable Energy Certificates (RECs). Results indicate significant opportunities for reducing energy consumption and greenhouse gas emissions in a dormitory building. By analyzing 2022 power consumption data from Eversource, we identified optimization trends and anticipated progress towards Net-Zero objectives.
+C1 [Aveta, Federica; Cabral, Logan M.; Colville, Tj; Gonneville, Adam F.; Basnet, Saurav] Wentworth Inst Technol, Sch Engn, Boston, MA 02115 USA.
+RP Aveta, F (corresponding author), Wentworth Inst Technol, Sch Engn, Boston, MA 02115 USA.
+EM avetaf@wit.edu; cabrall@wit.edu; colvillet@wit.edu; gonnevillea@wit.edu;
+   tedi.qafko@gmail.com; basnets@wit.edu
+FU WIT School of Engineering
+FX We are deeply thankful to WIT School of Engineering for the support and
+   the resources provided, without whom this project would not have been
+   possible.
+CR [Anonymous], RENEWABLE ENERGY CON
+   [Anonymous], Technologies and Innovation for Smart Energy Solutions
+   [Anonymous], 2022, Net-zero energy residential test facility (NZERTF)
+   [Anonymous], 2022, Quy interview
+   Basnet SMS, 2015, IEEE GREEN TECHNOL, P117, DOI 10.1109/GREENTECH.2015.38
+   boston, Building Emissions Reduction and Disclosure
+   climatemaster, Geothermal Savings Calculator CalculateGeothermalCostSavings
+   Debra Shepard L. A., private communication
+   EPA, 2022, Greenhouse Gases Equivalencies Calculator-Calculations and References | US EPA
+   Kneifel J, 2016, APPL ENERG, V178, P468, DOI 10.1016/j.apenergy.2016.06.013
+   Moura P., 2022, Boston University unveils city's largest net zero building to date
+   Oppenheim A.V., 1983, Signals and Systems
+   tagup, Tagup-How to Comply with BERDO-Boston's Local Law 97
+   Voss K., Net Zero Energy Buildings: International Projects of Carbon Neutrality in Buildings
+   Wentworth Power Facilities, Power Meters Wentworth Excel
+NR 15
+TC 0
+Z9 0
+U1 0
+U2 1
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+BN 979-8-3315-4091-3; 979-8-3315-4090-6
+PY 2024
+BP 620
+EP 625
+DI 10.1109/UEMCON62879.2024.10754759
+PG 6
+WC Computer Science, Interdisciplinary Applications; Engineering,
+   Electrical & Electronic; Telecommunications
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering; Telecommunications
+GA BY3SL
+UT WOS:001429153800090
+DA 2026-11-18
+ER
+
+PT J
+AU Wang, JN
+   Azam, W
+AF Wang, Jiannan
+   Azam, Waseem
+TI Natural resource scarcity, fossil fuel energy consumption, and total
+   greenhouse gas emissions in top emitting countries
+SO GEOSCIENCE FRONTIERS
+LA English
+DT Article
+DE Resource scarcity; Non-renewable energy; CO2 emissions; Top-emitting
+   countries
+ID INSTITUTIONAL QUALITY; VOLATILITY; CHINA
+AB Natural resource scarcity, fossil fuel energy consumption, and total greenhouse gas emissions are critical issues that require immediate attention. With the global population steadily increasing and economies expanding, the demand for natural resources, particularly fossil fuels, has experienced an unprecedented surge. This surge in consumption is directly linked to the alarming rise in greenhouse gas emissions. The study examines the nexus between agricultural nitrous oxide emissions and natural resource scarcity, taking into account the dynamics of agriculture, forestry, fishing value addition, fossil fuels, and total greenhouse gas emissions in top-emitting countries between 1971 and 2020. Natural resource scarcity positively correlates with agriculture, forestry, fishing, fossil fuel energy consumption, and total greenhouse gas emissions. There is a decrease in natural resource scarcity in countries that emit agricultural nitrous oxide, forestry, fishing emissions, fossil fuel energy consumption, and greenhouse gas emissions. Policy-makers may promote sustainable development, mitigate climate change, and ensure the longterm viability of agricultural systems by addressing the dynamics of agriculture, forestry, and fishing value addition in top-emitting countries. Through strategic policy interventions, supported by technology transfer, capacity building, and market-based instruments, the agricultural, forestry, and fishing sector can achieve a more sustainable future while addressing the challenges of natural resource scarcity. (c) 2023 China University of Geosciences (Beijing) and Peking University. Published by Elsevier B.V. on behalf of China University of Geosciences (Beijing). This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Wang, Jiannan] South China Agr Univ, Coll Econ & Management, Guangzhou, Peoples R China.
+   [Azam, Waseem] Grp Ecole Commerce Lyon, Lyon, France.
+   [Azam, Waseem] Inst Super Environm ISE LYON, Lyon, France.
+C3 South China Agricultural University
+RP Azam, W (corresponding author), Grp Ecole Commerce Lyon, Lyon, France.; Azam, W (corresponding author), Inst Super Environm ISE LYON, Lyon, France.
+EM jnwangchina@gmail.com; W.azam@eclyon.fr
+CR Abbasi KR, 2021, RESOUR POLICY, V74, DOI 10.1016/j.resourpol.2021.102341
+   Ahmad M, 2023, ENERGY, V263, DOI 10.1016/j.energy.2022.126155
+   Ahmadov AK, 2019, ENERG POLICY, V126, P361, DOI 10.1016/j.enpol.2018.11.044
+   Ahmed Z, 2020, RESOUR POLICY, V67, DOI 10.1016/j.resourpol.2020.101677
+   Ali S, 2023, ENVIRON SCI POLLUT R, V30, P11838, DOI 10.1007/s11356-022-22894-0
+   Anderson M.W., 2006, Introduction to Natural Resource Economics and Policy (Syllabus), P1
+   Arslan HM, 2022, ENVIRON SCI POLLUT R, V29, P58746, DOI 10.1007/s11356-022-19952-y
+   Awan A, 2022, URBAN CLIM, V46, DOI 10.1016/j.uclim.2022.101342
+   Ayangbenro AS, 2021, CURR PLANT BIOL, V25, DOI 10.1016/j.cpb.2020.100173
+   Azam W, 2023, ENVIRON SCI POLLUT R, V30, P1949, DOI 10.1007/s11356-022-22334-z
+   Bailey D, 2011, J STAT SOFTW, V42, P1
+   Balsalobre-Lorente D, 2019, RESOUR POLICY, V64, DOI 10.1016/j.resourpol.2019.101485
+   Barton J.R., 2014, Agriculture Food Systems to 2050: Global Trends, Challenges and Opportunities, P179, DOI [DOI 10.4324/9781315743677-39, 10.4324/9781315743677-39]
+   Bilal, 2022, GONDWANA RES, V106, P51, DOI 10.1016/j.gr.2021.12.011
+   Blandford D., 2014, Encyclopedia of Agriculture and Food Systems, P18, DOI [DOI 10.1016/B978-0-444-52512-3.00122-4, 10.1016/B978-0-444-52512-3.00122-4]
+   Blokhin A., 2023, The 5 countries that produce the most carbon dioxide (CO 2)
+   Cai JY, 2022, ENERG SOURCE PART B, V17, DOI 10.1080/15567249.2022.2118403
+   Chen W, 2024, GONDWANA RES, V127, P22, DOI 10.1016/j.gr.2023.03.025
+   Chopra R, 2022, RESOUR POLICY, V76, DOI 10.1016/j.resourpol.2022.102578
+   Cui LBA, 2021, RESOUR POLICY, V74, DOI 10.1016/j.resourpol.2021.102429
+   Danish, 2019, SCI TOTAL ENVIRON, V678, P632, DOI 10.1016/j.scitotenv.2019.05.028
+   Diop N, 2012, DIR DEV, P1, DOI 10.1596/978-0-8213-9591-2
+   EPA, 2022, Overview of Greenhouse Gases
+   Fisher T., 2018, The Architecture of Ethics, P170, DOI [10.4324/9781351065740-41, DOI 10.4324/9781351065740-41]
+   Freedman B., 2018, Environmental Science: A Canadian Perspective
+   Gitz V., 2016, FOOD AGR ORG UN FAO, P110, DOI DOI 10.1080/14767058.2017.1347921
+   González-Val R, 2019, ECON MODEL, V83, P150, DOI 10.1016/j.econmod.2019.02.007
+   Gutti B., 2012, Journal of Applied Technology in Environmental Sanitation, V2, P95
+   Hansen J, 2018, EUR ECON REV, V101, P157, DOI 10.1016/j.euroecorev.2017.10.006
+   Hassan ST, 2023, GONDWANA RES, V113, P237, DOI 10.1016/j.gr.2022.11.001
+   Hassan ST, 2019, ENVIRON SCI POLLUT R, V26, P2929, DOI 10.1007/s11356-018-3803-3
+   Huang YM, 2020, RESOUR POLICY, V69, DOI 10.1016/j.resourpol.2020.101878
+   Kwakwa PA, 2020, INT J ENERGY SECT MA, V14, P20, DOI 10.1108/IJESM-09-2018-0003
+   Liu HY, 2023, SUSTAIN DEV, V31, P2278, DOI [10.13386/j.issn1002-0306.2022040201, 10.1002/sd.2505]
+   Liu HY, 2022, ENERG POLICY, V170, DOI 10.1016/j.enpol.2022.113238
+   Liu HY, 2022, RESOUR POLICY, V79, DOI 10.1016/j.resourpol.2022.102940
+   Liu HY, 2022, RESOUR POLICY, V78, DOI 10.1016/j.resourpol.2022.102881
+   Luo W, 2018, RESOUR CONSERV RECY, V137, P113, DOI 10.1016/j.resconrec.2018.05.015
+   Lyu L, 2022, ENVIRON SCI POLLUT R, V29, P8464, DOI 10.1007/s11356-021-16254-7
+   Ma Q, 2021, RESOUR POLICY, V74, DOI 10.1016/j.resourpol.2021.102338
+   Mac Kinnon MA, 2018, PROG ENERG COMBUST, V64, P62, DOI 10.1016/j.pecs.2017.10.002
+   Manisalidis I, 2020, FRONT PUBLIC HEALTH, V8, DOI 10.3389/fpubh.2020.00014
+   Min Chen, 2017, Nature Communications, V8, DOI 10.1038/ncomms15659
+   Nawaz MA, 2019, V2, P155
+   Ntinyari W., 2021, AFRICAN HDB CLIMATE, P1081, DOI [DOI 10.1007/978-3-030-45106-6_43#DOI, 10.1007/978-3-030-45106-6_43, DOI 10.1007/978-3-030-45106-6_43]
+   Pérez C, 2020, RESOUR POLICY, V65, DOI 10.1016/j.resourpol.2019.101535
+   Pesaran MH, 2007, J APPL ECONOMET, V22, P265, DOI 10.1002/jae.951
+   Pesaran MH, 2021, EMPIR ECON, V60, P13, DOI [10.17863/cam.5113, 10.1007/s00181-020-01875-7]
+   Qiu Qiang, 2020, Resources Policy, V66, P499, DOI 10.1016/j.resourpol.2020.101644
+   Rahim S, 2021, RESOUR ENVIRON SUST, V4, DOI 10.1016/j.resenv.2021.100018
+   Rinkesh, 2020, Causes, Effects and Solutions of Depletion of Natural Resources, Conserve Energy Future
+   Schmidt M, 2018, RESOURCES-BASEL, V8, DOI 10.3390/resources8010002
+   Shah ZR, 2022, Commodities, V1, P65, DOI [10.3390/commodities1020006, 10.3390/commodities1020006, DOI 10.3390/COMMODITIES1020006]
+   Studer Isabel, 2019, The Nature Conservancy
+   Tawiah VK, 2021, SCI TOTAL ENVIRON, V756, DOI 10.1016/j.scitotenv.2020.143603
+   Tsani S, 2013, RESOUR POLICY, V38, P181, DOI 10.1016/j.resourpol.2012.11.001
+   Tzanakakis VA, 2020, WATER-SUI, V12, DOI 10.3390/w12092347
+   Wang HM, 2020, APPL ENERG, V258, DOI 10.1016/j.apenergy.2019.114081
+   Wassie Simachew Bantigegn, 2020, Environmental Systems Research, V9, DOI [10.1186/s40068-020-00194-1, 10.1186/s40068-020-00194-1]
+   Wen J, 2022, RESOUR POLICY, V75, DOI 10.1016/j.resourpol.2021.102472
+   Wu D, 2022, RESOUR POLICY, V76, DOI 10.1016/j.resourpol.2022.102621
+   Wu XM, 2021, SUSTAIN DEV, V29, P1037, DOI 10.1002/sd.2192
+   Zahoor Z, 2022, ENVIRON SCI POLLUT R, V29, P16006, DOI 10.1007/s11356-021-16832-9
+   Zakari A, 2022, Energy RESEARCH LETTERS, V3, DOI [10.46557/001c.29977, 10.46557/001c.29977, DOI 10.46557/001C.29977]
+   Zakari A, 2022, J CHIN ECON BUS STUD, V20, P1, DOI [10.9734/jgeesi/2021/v25i730294, 10.1080/14765284.2021.1968709]
+   Zhang CH, 2022, TECHNOL FORECAST SOC, V178, DOI 10.1016/j.techfore.2022.121570
+   Zhang YY, 2022, ENVIRON SCI POLLUT R, V29, P89029, DOI 10.1007/s11356-022-22005-z
+   Zhang YC, 2022, RESOUR POLICY, V76, DOI 10.1016/j.resourpol.2022.102584
+NR 68
+TC 1155
+Z9 1297
+U1 19
+U2 330
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 1674-9871
+J9 GEOSCI FRONT
+JI Geosci. Front.
+PD MAR
+PY 2024
+VL 15
+IS 2
+AR 101757
+DI 10.1016/j.gsf.2023.101757
+PG 15
+WC Geology; Geosciences, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Geology
+GA AV3U9
+UT WOS:001121196800001
+OA hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Hayden, FG
+   Mahin, TA
+AF Hayden, F. Gregory
+   Mahin, Tasnim Ahmed
+TI Meaningful Climate-Change Mitigation Policy Requires Accurate
+   Measurement: Analysis and Critique of EPA Greenhouse-Gas Emissions
+   Reporting Equations
+SO JOURNAL OF ECONOMIC ISSUES
+LA English
+DT Article
+DE climate change; EPA formulas; greenhouse-gas emissions; production
+   functions
+AB The United States Environmental Protection Agency (EPA) requires that some institutional organizations (corporations, government entities, NGOs, universities, and so forth) report annually the amount of different greenhouse-gas (GHG) emissions generated. The organizations are to select and utilize various EPA equations for calculating various kinds of GHG emissions. That database is then available to plan for climate-change mitigation. The simplistic linear production functions expressed in the equations, along with exemptions, allows for the totals reported by EPA for carbon dioxide, methane, and the other GHG emissions to be significantly understated. Although understated, that database is utilized by various agencies of government in the United States for policy mitigation and in negotiations with other countries. Because meaningful climate-change mitigation policy requires accurate measurement, the purpose here is the analysis and critique of EPA equations for reporting greenhouse-gas emissions and to offer advice about what EPA ought to be doing.
+C1 [Hayden, F. Gregory; Mahin, Tasnim Ahmed] Univ Nebraska Lincoln, Econ, Lincoln, NE 68588 USA.
+C3 University of Nebraska System; University of Nebraska Lincoln
+RP Hayden, FG (corresponding author), Univ Nebraska Lincoln, Econ, Lincoln, NE 68588 USA.
+CR Cong Y, 2020, J CLEAN PROD, V247, DOI 10.1016/j.jclepro.2019.119111
+   Hayden FG, 2006, POLICYMAKING FOR A GOOD SOCIETY: THE SOCIAL FABRIC MATRIX APPROACH TO POLICY ANALYSIS AND PROGRAM EVALUATION, P1, DOI 10.1007/0-387-29370-1
+   Jonas M, 2019, MITIG ADAPT STRAT GL, V24, P839, DOI 10.1007/s11027-019-09867-4
+   Legal Information Institute, 2022, 40 CFR SECT 98 253 C
+   National Archives and Records Administration, 2022, GREENH GAS CALC 40 C
+   Sharma S, 2019, FRONT ENERGY RES, V7, DOI 10.3389/fenrg.2019.00143
+   U.S. Securities and Exchange Commission, 2022, The enhancement and standardization of climate-related disclosures for investors (SEC Proposed Rule Release No. 33-11042)
+   West TO, 2003, ENVIRON SCI TECHNOL, V37, P1057, DOI 10.1021/es025786a
+NR 8
+TC 0
+Z9 0
+U1 2
+U2 9
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 0021-3624
+EI 1946-326X
+J9 J ECON ISSUES
+JI J. Econ. Issues
+PD APR 3
+PY 2023
+VL 57
+IS 2
+BP 414
+EP 422
+DI 10.1080/00213624.2023.2200644
+PG 9
+WC Economics
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA I1GV0
+UT WOS:001000338200007
+DA 2026-11-18
+ER
+
+PT J
+AU Carr, TW
+   Zárate-Ortiz, AG
+   Reuzé, A
+   O'Donovan, G
+   Hassan, M
+   Espinosa, SN
+   Green, R
+   Scheelbeek, PFD
+AF Carr, Tony W.
+   Zarate-Ortiz, Arli Guadalupe
+   Reuze, Anouk
+   O'Donovan, Grace
+   Hassan, Mahfouz
+   Espinosa, Sarah Najera
+   Green, Rosemary
+   Scheelbeek, Pauline F. D.
+TI Eating habits and sociodemographic factors impact household dietary
+   greenhouse gas emissions reduction in Great Britain
+SO COMMUNICATIONS EARTH & ENVIRONMENT
+LA English
+DT Article
+ID SUSTAINABLE DIETS; FOOD; UK; HEALTHY
+AB Dietary changes can substantially reduce greenhouse gas emissions in Great Britain. Guidelines recommend reducing meat and dairy consumption while increasing plant-based foods, but household purchasing habits achieving these shifts are not well understood. Here we analysed food purchase data from similar to 30,000 British households (2012-2019), identifying 709 households that reduced their dietary greenhouse gas emissions by 34%. Using latent class analysis, we identified two distinct clusters among these households: plant-based adopters who reduced meat and dairy, adopting healthier diets; and households replacing meat with dairy and convenience foods, showing less healthy dietary changes. Plant-based adopters typically had higher education, higher incomes, were older (45+ years), and smaller in size. Households shifting toward dairy and convenience foods were older and smaller. Supporting healthy and sustainable diets requires targeted policies to enhance affordability, availability, and convenience of nutritious plant-based foods.
+C1 [Carr, Tony W.; Zarate-Ortiz, Arli Guadalupe; Reuze, Anouk; O'Donovan, Grace; Hassan, Mahfouz; Espinosa, Sarah Najera; Green, Rosemary; Scheelbeek, Pauline F. D.] London Sch Hyg & Trop Med, Dept Populat Hlth, London, England.
+   [Carr, Tony W.; Reuze, Anouk; Espinosa, Sarah Najera; Green, Rosemary; Scheelbeek, Pauline F. D.] London Sch Hyg & Trop Med, Ctr Climate Change & Planetary Hlth, London, England.
+   [Zarate-Ortiz, Arli Guadalupe] Wageningen Univ & Res, Div Human Nutr & Hlth, Wageningen, Netherlands.
+   [Hassan, Mahfouz] Kings Coll London, Fac Life Sci & Med, London, England.
+C3 University of London; London School of Hygiene & Tropical Medicine;
+   University of London; London School of Hygiene & Tropical Medicine;
+   Wageningen University & Research; University of London; King's College
+   London
+RP Carr, TW (corresponding author), London Sch Hyg & Trop Med, Dept Populat Hlth, London, England.; Carr, TW (corresponding author), London Sch Hyg & Trop Med, Ctr Climate Change & Planetary Hlth, London, England.
+EM tony.carr@lshtm.ac.uk
+RI ; Reuzé, Anouk/LVR-9224-2024
+OI Carr, Tony/0000-0002-1754-0842; O'Donovan, Grace/0009-0000-1926-3634;
+   Green, Rosemary/0000-0001-5850-6715; Reuzé, Anouk/0000-0001-7043-2624;
+   Scheelbeek, Pauline/0000-0002-6209-2284; Zarate Ortiz, Arli
+   Guadalupe/0000-0002-7420-8766
+FU Stichting af Jochnick Foundation (Jochnick Foundation); The af Jochnick
+   Foundation
+FX We thank Michael Clark for making greenhouse gas footprint data for food
+   products accessible, which greatly supported the analysis in this study.
+   This work was funded by The af Jochnick Foundation.
+CR Aggarwal A, 2011, EUR J CLIN NUTR, V65, P1059, DOI 10.1038/ejcn.2011.72
+   Alae-Carew C, 2022, SCI TOTAL ENVIRON, V807, DOI 10.1016/j.scitotenv.2021.151041
+   [Anonymous], **DATA OBJECT**, DOI 10.6084/m9.figshare.28616369.v1
+   Baudry J, 2022, PUBLIC HEALTH NUTR, DOI 10.1017/S1368980022002208
+   Berger N, 2019, BMJ NUTR PREV HLTH, V2, P63, DOI [10.1136/bmjnph-2019-000036, 10.1136/bmjnph-2019-000036, DOI 10.1136/BMJNPH-2019-000036]
+   Berners-Lee M, 2012, ENERG POLICY, V43, P184, DOI 10.1016/j.enpol.2011.12.054
+   Brunner TA, 2010, APPETITE, V55, P498, DOI 10.1016/j.appet.2010.08.017
+   Bryant C, 2023, FOOD QUAL PREFER, V107, DOI 10.1016/j.foodqual.2023.104854
+   Buckley M, 2007, APPETITE, V49, P600, DOI 10.1016/j.appet.2007.03.226
+   Burke DT, 2025, FOOD QUAL PREFER, V126, DOI 10.1016/j.foodqual.2024.105417
+   Burke DT, 2023, NUTRIENTS, V15, DOI 10.3390/nu15143256
+   CCC, 2024, Progress in reducing emissions: 2024 report to parliament
+   Chang KR, 2024, ECLINICALMEDICINE, V78, DOI 10.1016/j.eclinm.2024.102931
+   Clark M, 2022, P NATL ACAD SCI USA, V119, DOI 10.1073/pnas.2120584119
+   Cobiac LJ, 2019, EUR J CLIN NUTR, V73, P624, DOI 10.1038/s41430-019-0401-5
+   Colombet Z, 2019, EUR J NUTR, V58, P1991, DOI 10.1007/s00394-018-1752-8
+   Darmon N, 2008, AM J CLIN NUTR, V87, P1107, DOI 10.1093/ajcn/87.5.1107
+   Desbouys L, 2020, PUBLIC HEALTH NUTR, V23, P843, DOI 10.1017/S1368980019002362
+   Giezenaar C, 2024, FOOD QUAL PREFER, V117, DOI 10.1016/j.foodqual.2024.105153
+   Gonera A, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13084477
+   Grassian DT, 2020, APPETITE, V154, DOI 10.1016/j.appet.2020.104788
+   Green R, 2015, CLIMATIC CHANGE, V129, P253, DOI 10.1007/s10584-015-1329-y
+   Hielkema MH, 2021, FOOD QUAL PREFER, V93, DOI 10.1016/j.foodqual.2021.104257
+   Laine JE, 2021, LANCET PLANET HEALTH, V5, pE786, DOI 10.1016/S2542-5196(21)00250-3
+   legislation, 2019, Climate Change Act 2008 (2050 Target Amendment) Order 2019, Climate Change Act 2008 (2050 Target Amendment) Order 2019
+   Macdiarmid JI, 2012, AM J CLIN NUTR, V96, P632, DOI 10.3945/ajcn.112.038729
+   Maguire ER, 2015, BRIT J NUTR, V113, P181, DOI 10.1017/S0007114514002621
+   Michel F, 2021, FOOD QUAL PREFER, V87, DOI 10.1016/j.foodqual.2020.104063
+   Murakami K, 2018, NUTR J, V17, DOI 10.1186/s12937-018-0338-x
+   O'Connell R, 2014, CHILDHOOD, V21, P87, DOI 10.1177/0907568213476900
+   Onwezen MC, 2021, APPETITE, V159, DOI 10.1016/j.appet.2020.105058
+   Penny JC, 2015, P NUTR SOC, V74, pE313, DOI 10.1017/S0029665115003602
+   Perignon M, 2017, NUTR REV, V75, P2, DOI 10.1093/nutrit/nuw043
+   Rickerby A, 2024, NUTRIENTS, V16, DOI 10.3390/nu16060823
+   Rosenfeld DL, 2017, APPETITE, V116, P456, DOI 10.1016/j.appet.2017.05.039
+   Scarborough P, 2023, NAT FOOD, DOI 10.1038/s43016-023-00795-w
+   Scarborough P, 2014, CLIMATIC CHANGE, V125, P179, DOI 10.1007/s10584-014-1169-1
+   Scarborough P, 2011, J PUBLIC HEALTH-UK, V33, P527, DOI 10.1093/pubmed/fdr033
+   Scheelbeek P, 2020, BMJ OPEN, V10, DOI 10.1136/bmjopen-2020-037554
+   Smith LP, 2013, NUTR J, V12, DOI 10.1186/1475-2891-12-45
+   Stewart C, 2021, LANCET PLANET HEALTH, V5, pE699, DOI 10.1016/S2542-5196(21)00228-X
+   Thomas M, 2023, NUTR BULL, V48, P353, DOI 10.1111/nbu.12627
+   Tomé-Carneiro J, 2023, CURR HYPERTENS REP, V25, P127, DOI 10.1007/s11906-023-01243-7
+   Vonderschmidt A, 2024, NAT FOOD, V5, DOI 10.1038/s43016-024-01070-2
+   Willett W, 2019, LANCET, V393, P447, DOI 10.1016/S0140-6736(18)31788-4
+NR 46
+TC 7
+Z9 8
+U1 1
+U2 7
+PU SPRINGERNATURE
+PI LONDON
+PA CAMPUS, 4 CRINAN ST, LONDON, N1 9XW, ENGLAND
+EI 2662-4435
+J9 COMMUN EARTH ENVIRON
+JI Commun. Earth Environ.
+PD APR 22
+PY 2025
+VL 6
+IS 1
+AR 312
+DI 10.1038/s43247-025-02252-x
+PG 9
+WC Environmental Sciences; Geosciences, Multidisciplinary; Meteorology &
+   Atmospheric Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology; Geology; Meteorology & Atmospheric
+   Sciences
+GA 1SV1D
+UT WOS:001472823200001
+OA Green Submitted, Green Accepted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Thanatrakolsri, P
+   Sirithian, D
+AF Thanatrakolsri

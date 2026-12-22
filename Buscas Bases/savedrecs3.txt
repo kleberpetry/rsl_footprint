@@ -1,0 +1,1475 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Alooghareh, MH
+   Kabipour, A
+   Ghazavi, M
+   Sisakht, SMM
+   Razavifar, M
+AF Alooghareh, Masoud Hatami
+   Kabipour, Atefeh
+   Ghazavi, Mohamadhosein
+   Sisakht, Seyyed Mohammad Mousavi
+   Razavifar, Mehdi
+TI Effects of different gases on the performance of foams stabilized by
+   Cocamidopropyl betaine surfactant and silica nanoparticles: A
+   comparative experimental study
+SO PETROLEUM
+LA English
+DT Article
+DE Foam; Carbon dioxide; Nitrogen; Methane; Silica nanoparticles;
+   Surfactant; Mobility ratio
+ID WET SANDSTONE SURFACE; WETTABILITY ALTERATION; OIL
+AB Application of CO2 gas in foam enhanced oil recovery (EOR) processes has emerged as a win-win strategy for achieving higher oil recovery factor and reducing greenhouse gas emission, which can significantly help the protection of the ozone layer from depletion. However, lower stability of CO2-foam, as compared to the N2- and CH4-foams, has tempted us to examine combinations of CO2 with these gases to not only improve the stability of the produced foam but also have CO2 as the gaseous phase of the foam. In this study, we investigated the effect of different gases and the mixture thereof on the performance of foams in EOR while the aqueous phase of foams is a constant mixture of Cocamidopropyl betaine surfactant (0.03 wt%) and silica nanoparticle (0.1 wt%). To this end, seven different gases, including N2, CO2, CH4, 80% N2 + 20% CO2, 80% CH4 + 20% CO2, 50% CH4 + 50% CO2, 50% N2 + 50% CO2 were used as the gases phase for foam generation and the performance of the produced foams were examined through the following experiments: bulk foam stability tests, apparent foam viscosity measurements and core flooding tests. The results of foam stability tests showed that half-life time for the CO2-, CH4- and N2foams are 13.5, 17.0 and 44.0 min, respectively. Also, as revealed from apparent viscosity measurements, the N2- and 80% N2+20% CO2 foams have higher apparent foam viscosity values followed by 50% N2+50% CO2 foam. Furthermore, we showed that a combination of 80% N2 + 20% CO2 as the gaseous phase for foam generation could not only improve CO2-foam stability, as compared to other foams, but also can substantially increase ultimate oil recovery (56.6 %OOIP), even more than that for N2 foam (48.6 %OOIP), obtained from core flooding experiments.(c) 2021 Southwest Petroleum University. Publishing services by Elsevier B.V. on behalf of KeAi Communications Co. Ltd. This is an open access article under the CC BY-NC-ND license (http:// creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Alooghareh, Masoud Hatami] Shahid Chamran Univ Ahvaz, Fac Engn, Dept Chem Engn, Ahvaz, Iran.
+   [Kabipour, Atefeh] Islamic Azad Univ, Khark Branch, Khark Isl, Boushehr, Iran.
+   [Ghazavi, Mohamadhosein; Sisakht, Seyyed Mohammad Mousavi] Lamerd Higher Educ Ctr, Petr Engn Dept, Lamerd, Fars, Iran.
+   [Razavifar, Mehdi] Shiraz Univ, Sch Chem & Petr Engn, Dept Petr Engn, Shiraz, Iran.
+C3 Shahid Chamran University of Ahvaz; Islamic Azad University; Shiraz
+   University
+RP Razavifar, M (corresponding author), Shiraz Univ, Sch Chem & Petr Engn, Dept Petr Engn, Shiraz, Iran.
+EM m.razavifar@shirazu.ac.ir
+RI Razavifar, Mehdi/ABA-4769-2021
+OI Razavifar, Mehdi/0000-0001-8474-5314
+CR Aarra MG, 2014, J PETROL SCI ENG, V116, P72, DOI 10.1016/j.petrol.2014.02.017
+   Adkins SS, 2010, LANGMUIR, V26, P5335, DOI 10.1021/la903663v
+   [Anonymous], 1989, 19518 SPE
+   ARONSON AS, 1994, COLLOID SURFACE A, V83, P109, DOI 10.1016/0927-7757(94)80094-4
+   Blaker T, 2002, SPE RESERV EVAL ENG, V5, P317, DOI 10.2118/78824-PA
+   Danov KD, 2004, CISM COUR L, P1
+   Derikvand Z, 2020, COLLOID SURFACE A, V587, DOI 10.1016/j.colsurfa.2019.124327
+   Derikvand Z, 2016, J MOL LIQ, V224, P1311, DOI 10.1016/j.molliq.2016.10.119
+   Emadi A., 2011, Fuel, DOI DOI 10.1016/J.FUEL.2019.05.158
+   Farajzadeh R, 2010, IND ENG CHEM RES, V49, P1910, DOI 10.1021/ie901109d
+   Farajzadeh R., 2014, J SOC MARKET, V2014, DOI [10.1155/2014/145352, DOI 10.1155/2014/145352]
+   Hou BF, 2020, ENERG FUEL, V34, P6871, DOI 10.1021/acs.energyfuels.0c00521
+   Hou BF, 2019, ENERG FUEL, V33, P4062, DOI 10.1021/acs.energyfuels.9b00304
+   Hou BF, 2018, ENERG FUEL, V32, P12462, DOI 10.1021/acs.energyfuels.8b03450
+   Hunter TN, 2009, COLLOID SURFACE A, V347, P81, DOI 10.1016/j.colsurfa.2008.12.027
+   Kumar S, 2017, J PETROL SCI ENG, V157, P696, DOI 10.1016/j.petrol.2017.07.066
+   Li W., 2019, ENERG FUEL
+   PRINCEN HM, 1965, J COLL SCI IMP U TOK, V20, P353, DOI 10.1016/0095-8522(65)90082-6
+   Razavifar M, 2021, TRANSPORT POROUS MED, V136, P431, DOI 10.1007/s11242-020-01518-6
+   Rezaei A, 2022, PETROLEUM-PRC, V7, P499, DOI 10.1016/j.petlm.2021.03.009
+   Rezaei A, 2021, J MOL LIQ, V325, DOI 10.1016/j.molliq.2020.115091
+   Rezaei A, 2020, J MOL LIQ, V308, DOI 10.1016/j.molliq.2020.113106
+   Rezaei A, 2020, NANOMATERIALS-BASEL, V10, DOI 10.3390/nano10050972
+   Rezaei F, 2021, ENERGIES, V14, DOI 10.3390/en14113045
+   Risal AR, 2018, J DISPER SCI TECHNOL, V39, P1767, DOI 10.1080/01932691.2018.1462201
+   Simjoo M, 2013, COLLOID SURFACE A, V438, P148, DOI 10.1016/j.colsurfa.2013.05.062
+   Simjoo M., 2012, IMMISCIBLE FOAM ENHA
+   Skauge A., 2011, P SPE MIDDL E OIL GA
+   Stanley B., 2014, SPE NIGER ANN INT C
+   Xu ZX, 2020, ACS OMEGA, V5, P19092, DOI 10.1021/acsomega.0c02434
+   Yekeen N, 2018, J PETROL SCI ENG, V164, P43, DOI 10.1016/j.petrol.2018.01.035
+   Zeng YC, 2019, J IND ENG CHEM, V72, P133, DOI 10.1016/j.jiec.2018.12.013
+NR 32
+TC 31
+Z9 35
+U1 2
+U2 11
+PU KEAI PUBLISHING LTD
+PI BEIJING
+PA 16 DONGHUANGCHENGGEN NORTH ST, Building 5, Room 411, BEIJING, DONGCHENG
+   DISTRICT 100009, PEOPLES R CHINA
+SN 2405-6561
+EI 2405-5816
+J9 PETROLEUM-PRC
+JI Petroleum
+PD DEC
+PY 2022
+VL 8
+IS 4
+BP 546
+EP 551
+DI 10.1016/j.petlm.2021.09.002
+PG 6
+WC Energy & Fuels; Engineering, Chemical; Engineering, Petroleum
+WE Emerging Sources Citation Index (ESCI)
+SC Energy & Fuels; Engineering
+GA H5AJ5
+UT WOS:000996085400001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Morris, V
+   Jacquet, J
+AF Morris, Viveca
+   Jacquet, Jennifer
+TI The animal agriculture industry, US universities, and the obstruction of
+   climate understanding and policy
+SO CLIMATIC CHANGE
+LA English
+DT Article
+DE Animal agriculture; Climate change; Conflicts of interest; Methane; Meat
+   and dairy; Policy obstruction; Universities; University donations
+ID CONFLICTS-OF-INTEREST; STATEMENTS; SCIENCE; FOOD
+AB The 2006 United Nations report "Livestock's Long Shadow" provided the first global estimate of the livestock sector's contribution to anthropogenic climate change and warned of dire environmental consequences if business as usual continued. In the subsequent 17 years, numerous studies have attributed significant climate change impacts to livestock. In the USA, one of the largest consumers and producers of meat and dairy products, livestock greenhouse gas emissions remain effectively unregulated. What might explain this? Similar to fossil fuel companies, US animal agriculture companies responded to evidence that their products cause climate change by minimizing their role in the climate crisis and shaping policymaking in their favor. Here, we show that the industry has done so with the help of university experts. The beef industry awarded funding to Dr. Frank Mitloehner from the University of California, Davis, to assess "Livestock's Long Shadow," and his work was used to claim that cows should not be blamed for climate change. The animal agriculture industry is now involved in multiple multi-million-dollar efforts with universities to obstruct unfavorable policies as well as influence climate change policy and discourse. Here, we traced how these efforts have downplayed the livestock sector's contributions to the climate crisis, minimized the need for emission regulations and other policies aimed at internalizing the costs of the industry's emissions, and promoted industry-led climate "solutions" that maintain production. We studied this phenomenon by examining the origins, funding sources, activities, and political significance of two prominent academic centers, the CLEAR Center at UC Davis, established in 2018, and AgNext at Colorado State University, established in 2020, as well as the influence and industry ties of the programs' directors, Dr. Mitloehner and Dr. Kimberly Stackhouse-Lawson. We developed 20 questions to evaluate the nature, extent, and societal impacts of the relationship between individual researchers and industry groups. Using publicly available evidence, we documented how the ties between these professors, centers, and the animal agriculture industry have helped maintain the livestock industry's social license to operate not only by generating industry-supported research, but also by supporting public relations and policy advocacy.
+C1 [Morris, Viveca] Yale Univ, Yale Sch Law, New Haven, CT 06520 USA.
+   [Jacquet, Jennifer] Univ Miami, Dept Environm Sci & Policy, Miami, FL 33146 USA.
+   [Jacquet, Jennifer] Univ Miami, Abess Ctr Ecosyst Sci & Policy, Miami, FL 33146 USA.
+C3 Yale University; University of Miami; University of Miami
+RP Morris, V (corresponding author), Yale Univ, Yale Sch Law, New Haven, CT 06520 USA.; Jacquet, J (corresponding author), Univ Miami, Dept Environm Sci & Policy, Miami, FL 33146 USA.; Jacquet, J (corresponding author), Univ Miami, Abess Ctr Ecosyst Sci & Policy, Miami, FL 33146 USA.
+EM viveca.morris@yale.edu; jjacquet@miami.edu
+OI Morris, Viveca/0009-0009-9684-9693
+FU Climate Social Science Network; Climate Science Legal Defense Fund
+FX Thank you to Maya Bach for helping with manuscript preparation, the
+   Climate Science Legal Defense Fund, and to two anonymous reviewers for
+   their very helpful feedback.
+CR Adekunle L, 2020, BMJ-BRIT MED J, V368, DOI 10.1136/bmj.m7
+   Allen MR, 2018, NPJ CLIM ATMOS SCI, V1, DOI 10.1038/s41612-018-0026-8
+   Allen MR, 2016, NAT CLIM CHANGE, V6, P773, DOI [10.1038/nclimate2998, 10.1038/NCLIMATE2998]
+   Almond D, 2022, NAT CLIM CHANGE, V12, P1122, DOI 10.1038/s41558-022-01521-3
+   Anderson K, 2019, Brownfield Ag News
+   [Anonymous], 2023, Meat consumption (indicator), DOI DOI 10.1787/44DB9980-EN
+   [Anonymous], 2013, The Boston Globe.
+   [Anonymous], 2019, Inventory of U.S. Greenhouse Gas Emissions and Sinks
+   [Anonymous], NATL DEFENSE AUTHORI
+   [Anonymous], 2005, Associated Press (AP)
+   [Anonymous], 2023, FAOSTAT
+   Bakan Joel., 2003, The Corporation: The Pathological Pursuit of Profit and Power
+   Barnes RM, 2018, PLOS ONE, V13, DOI 10.1371/journal.pone.0192025
+   BERO LA, 1994, JAMA-J AM MED ASSOC, V271, P612, DOI 10.1001/jama.271.8.612
+   BERO LA, 1992, NEW ENGL J MED, V327, P1135, DOI 10.1056/NEJM199210153271606
+   Bero L, 2019, TOB CONTROL, V28, P1, DOI 10.1136/tobaccocontrol-2018-054386
+   Bero LA, 2016, PLOS BIOL, V14, DOI 10.1371/journal.pbio.2001221
+   Bertrand M, 2021, Q J ECON, V136, P2413, DOI 10.1093/qje/qjab023
+   Bes-Rastrollo M, 2013, PLOS MED, V10, DOI 10.1371/journal.pmed.1001578
+   Black Richard., 2010, BBC NEWS
+   Bloch S., 2019, The Counter
+   Brandt AM, 2012, AM J PUBLIC HEALTH, V102, P63, DOI 10.2105/AJPH.2011.300292
+   Brulle RJ, 2021, CLIMATIC CHANGE, V169, DOI 10.1007/s10584-021-03244-4
+   Brulle RJ, 2014, CLIMATIC CHANGE, V122, P681, DOI 10.1007/s10584-013-1018-7
+   Bustillo M., 2005, Los Angeles Times
+   Cain M, 2019, NPJ CLIM ATMOS SCI, V2, DOI 10.1038/s41612-019-0086-4
+   California Air Resources Board (CARB), Compliance offset program
+   Chopra SS, 2003, JAMA-J AM MED ASSOC, V290, P113, DOI 10.1001/jama.290.1.113
+   Clancy M., 2016, Amber Waves
+   Clark MA, 2020, SCIENCE, V370, P705, DOI 10.1126/science.aba7357
+   Cohen J, 1996, SCIENCE, V272, P488, DOI 10.1126/science.272.5261.488
+   Cohen-Shields N, 2023, FRONT CLIM, V5, DOI 10.3389/fclim.2023.1163557
+   Conley KL, 2019, APPL ECON PERSPECT P, V41, P650, DOI 10.1093/aepp/ppy025
+   Data for Progress, 2023, Accountable Allies: The Undue Influence of Fossil Fuel Money in Academia
+   Donnison CL, 2024, ENVIRON RES LETT, V19, DOI 10.1088/1748-9326/ad0f75
+   Eilperin J, 2005, The Washington Post
+   Elgin B, 2023, BLOOMBERG NEWS
+   Emery I, 2018, P NATL ACAD SCI USA, V115, pE1703, DOI 10.1073/pnas.1720760115
+   Eshel G, 2016, ENVIRON SCI TECHNOL, V50, P8164, DOI 10.1021/acs.est.6b01006
+   Evich HelenaBottemiller., 2019, POLITICO
+   Fabbri A, 2018, AM J PUBLIC HEALTH, V108, pE9, DOI 10.2105/AJPH.2018.304677
+   Food and Agriculture Organization of the United Nations, 2023, Methane emissions in livestock and rice systems - sources, quantification, mitigation and metrics, DOI [10.4060/cc7607-n, DOI 10.4060/CC7607-N]
+   Forster P., 2021, CLIM CHANG 2021 PHYS, P923, DOI [DOI 10.1017/9781009157896, DOI 10.1017/9781009157896.009]
+   Franta B, 2022, ENVIRON POLIT, V31, P555, DOI 10.1080/09644016.2021.1947636
+   Friend T., 2019, The New Yorker
+   Gaber N, 2023, ANN GLOB HEALTH, V89, DOI 10.5334/aogh.4013
+   Gerber P.J., 2013, Tackling Climate Change through Livestock - A Global Assessment of Emissions and Mitigation Opportunities
+   Gillam C., 2017, Whitewash: the story of a weed killer, cancer, and the corruption of science, DOI [10.5822/978-1-61091-833-6, DOI 10.5822/978-1-61091-833-6]
+   Glenna L, 2021, RES POLICY, V50, DOI 10.1016/j.respol.2021.104290
+   Hakim Danny, 2017, New York Times
+   Halper Evan., 2021, Los Angeles Times
+   Hayes J, 2022, USDA livestock subsidies near $50 billion, EWG analysis finds
+   Hickman L., 2010, The Guardian
+   Ivanovich CC, 2023, NAT CLIM CHANGE, V13, P297, DOI 10.1038/s41558-023-01605-8
+   Jacquet J., 2022, The playbook: how to deny science, sell lies, and make a killing in the corporate world
+   Ladd Anthony E., 2020, Humanity Society, V44, P151, DOI [DOI 10.1177/0160597619879191, 10.1177/0160597619879191]
+   Lazarus O, 2021, CLIMATIC CHANGE, V165, DOI 10.1007/s10584-021-03047-7
+   Lefebvre B., 2023, Politico
+   Legg T, 2021, PLOS ONE, V16, DOI 10.1371/journal.pone.0253272
+   Lehner P., 2017, Environmental Law Reporter, V47, P10845
+   Lipton Eric., 2015, The New York Times
+   Lipton Eric., 2014, New York Times
+   Liu SL, 2021, CABI AGR BIOSCI, V2, DOI 10.1186/s43170-021-00041-y
+   Lundh A, 2012, COCHRANE DB SYST REV, DOI [10.1002/14651858.MR000033.pub2, 10.1002/14651858.MR000033.pub3]
+   Lynch J, 2020, ENVIRON RES LETT, V15, DOI 10.1088/1748-9326/ab6d7e
+   Mccabe CJ, 2023, CABI REV, V18, DOI [10.1079/cabireviews.2023.0015, 10.1079/cabireviews.2023.0015]
+   McWilliams J, 2010, The Atlantic
+   Meinshausen M, 2022, ENVIRON RES LETT, V17, DOI 10.1088/1748-9326/ac5930
+   Mello MM, 2018, PLOS ONE, V13, DOI 10.1371/journal.pone.0203179
+   Mitloehner F, 2019, EAT-Lancet's environmental claims are an epic fail -and the Commission knows it
+   Mitloehner F, 2021, The bogus burger blame
+   Mitloehner F, 2018, The Conversation
+   Mitloehner FM., 2020, Methane, cows, and climate change: California dairy's path to climate neutrality
+   Moreland-Russell S, 2015, INT J HEALTH POLICY, V4, P91, DOI 10.15171/ijhpm.2015.13
+   Nelson K. P., 2022, Investment in U.S. public agricultural research and development has fallen by a third over past two decades
+   Nestle M., 2018, Unsavory truth: How food companies skew the science of what we eat
+   Nestle M, 2016, JAMA INTERN MED, V176, P13, DOI 10.1001/jamainternmed.2015.6667
+   Ocko IB, 2021, ENVIRON RES LETT, V16, DOI 10.1088/1748-9326/abf9c8
+   Oreskes N, 2015, ENVIRON SCI TECHNOL, V49, P7527, DOI 10.1021/acs.est.5b02726
+   Perna LW, 2019, AM EDUC RES J, V56, P111, DOI 10.3102/0002831218788824
+   Pitesky ME, 2009, ADV AGRON, V103, P1, DOI 10.1016/S0065-2113(09)03001-6
+   Place SE, 2022, J DAIRY SCI, V105, P8558, DOI 10.3168/jds.2021-21413
+   Place S.E., 2021, Pathway to climate neutrality for U.S. Beef and Dairy cattle production
+   Popkin BM, 2009, ARCH INTERN MED, V169, P543, DOI 10.1001/archinternmed.2009.2
+   Pressman EM, 2023, FRONT SUSTAIN FOOD S, V6, DOI 10.3389/fsufs.2022.1072805
+   Proctor RN, 2011, GOLDEN HOLOCAUST: ORIGINS OF THE CIGARETTE CATASTROPHE AND THE CASE FOR ABOLITION, P1
+   Proctor RN, 2004, LANCET, V363, P1174, DOI 10.1016/S0140-6736(04)15981-3
+   Reed G, 2021, J PUBLIC HEALTH POL, V42, P622, DOI 10.1057/s41271-021-00318-6
+   Reisinger A, 2021, PHILOS T R SOC A, V379, DOI 10.1098/rsta.2020.0452
+   Rocha A., 2022, GWP*-a Better Way of Measuring Methane and How it Impacts Global Temperatures
+   Rogelj J, 2019, ENVIRON RES LETT, V14, DOI 10.1088/1748-9326/ab4928
+   Rutherford B., 2013, Beef Magazine
+   Scudellari M, 2016, The Boston Globe
+   Shindell D., 2021, Global methane assessment: Benefits and costs of mitigating methane emissions
+   Song L., 2015, Inside Climate News
+   Springmann M, 2018, P NATL ACAD SCI USA, V115, pE1704, DOI 10.1073/pnas.1721335115
+   Stackhouse-Lawson KR, 2015, APPL ANIM BEHAV SCI, V162, P1, DOI 10.1016/j.applanim.2014.11.001
+   Stanescu V, 2020, ROUTL NEW DIR PUB RE, P178
+   Steinfeld H., 2006, Renewable Resources Journal, V24, P15
+   Stuckler D, 2018, J PUBLIC HEALTH POL, V39, P49, DOI 10.1057/s41271-017-0095-7
+   Tabuchi H., 2022, New York Times
+   Van Meerbeek K, 2018, P NATL ACAD SCI USA, V115, pE1701, DOI 10.1073/pnas.1720738115
+   Washburn J., 2010, BIG OIL GOES COLL
+   Wazana A, 2000, JAMA-J AM MED ASSOC, V283, P373, DOI 10.1001/jama.283.3.373
+   Wei Sisi., 2019, ProPublica
+   Wetts R, 2020, P NATL ACAD SCI USA, V117, P19054, DOI 10.1073/pnas.1921526117
+   White J., 2010, Stanford Law Policy Rev, V21, P105
+   White RR, 2017, P NATL ACAD SCI USA, V114, pE10301, DOI 10.1073/pnas.1707322114
+   Willett W, 2019, LANCET, V393, P447, DOI 10.1016/S0140-6736(18)31788-4
+   Wynne B, 2010, NATURE, V466, P441, DOI 10.1038/466441a
+   Xu XM, 2021, NAT FOOD, V2, P724, DOI 10.1038/s43016-021-00358-x
+NR 266
+TC 35
+Z9 40
+U1 1
+U2 19
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 0165-0009
+EI 1573-1480
+J9 CLIMATIC CHANGE
+JI Clim. Change
+PD MAR
+PY 2024
+VL 177
+IS 3
+AR 41
+DI 10.1007/s10584-024-03690-w
+PG 42
+WC Environmental Sciences; Meteorology & Atmospheric Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology; Meteorology & Atmospheric Sciences
+GA JE6Y0
+UT WOS:001171538800003
+OA hybrid
+DA 2026-11-18
+ER
+
+PT J
+AU Walia, SS
+   Babu, S
+   Gill, RS
+   Kaur, T
+   Kohima, N
+   Panwar, AS
+   Yadav, DK
+   Ansari, MA
+   Ravishankar, N
+   Kumar, S
+   Kaur, K
+   Ansari, MH
+AF Walia, Sohan Singh
+   Babu, Subhash
+   Gill, Roopinder Singh
+   Kaur, Tamanpreet
+   Kohima, Noopur
+   Panwar, Azad Singh
+   Yadav, Dinesh Kumar
+   Ansari, Meraj Alam
+   Ravishankar, Natesan
+   Kumar, Sanjeev
+   Kaur, Karmjeet
+   Ansari, Majhrool Hak
+TI Designing Resource-Efficient and Environmentally Safe Cropping Systems
+   for Sustainable Energy Use and Economic Returns in Indo-Gangetic Plains,
+   India
+SO SUSTAINABILITY
+LA English
+DT Article
+DE energy use efficiency; greenhouse gases emission; system productivity;
+   water productivity
+ID LIFE-CYCLE ASSESSMENT; CARBON FOOTPRINT; CONSERVATION AGRICULTURE; YIELD
+   TRENDS; COVER CROPS; NO-TILL; EMISSIONS; MANAGEMENT; ROTATION; IMPACT
+AB Achieving an economically feasible and environmentally robust model in agriculture while satisfying the expanding population's food demands is a global challenge. Hence, a three-year (2014-2017) study was conducted at Punjab Agricultural University, Ludhiana to design environmentally clean, energy-efficient, and profitable cropping systems. Twelve cropping systems viz., rice-wheat (CS1), basmati rice-hayola (transplanted)-mung bean (CS2), basmati rice-radish-maize (CS3), maize-potato-maize (CS4), maize + turmeric-barley + linseed (CS5), maize + turmeric-wheat + linseed (CS6), maize + radish-wheat + linseed-mung bean (CS7), groundnut + pigeon pea (5:1)-wheat + sarson (9:1) (CS8), maize + black gram-pea (bed) + celery (furrows) (CS9),(:) maize + pigeon pea-chickpea (bed) + gobhi sarson (furrows) (CS10), maize (green cobs) + vegetable cowpea + dhaincha (Sesbania spp.)-chickpea + gobhi sarson (CS11) and sorghum + cowpea (fodder)-wheat + gobhi sarson (9:1) (CS12) were tested in a four-times-replicated randomized block design. CS11 had the maximum system productivity (28.57 Mg ha(-1)), production efficiency (78.27 Kg Day(-1) ha(-1)), irrigation water use efficiency (2.38 kg m(-3)), system net returns (4413.3 US$ ha(-1)), and benefit to cost (B:C) ratio (2.83) over others. In comparison to the CS1 system, this cropping system required similar to 78% less irrigation water for a unit economic production. However, the cultivation of CS12 registered the highest energy use efficiency (49.06%), net energy returns (6.46 x 10(3) MJ ha(1)), and global warming potential (GWP) (Mg CO2 e ha(-1)) at spatial scale. Among all the intensified systems, CS11 had the lowest GHGI (0.29 kg CO2 e kg(-1)). Furthermore, cultivation of CS6 resulted in the maximum bacterial and actinomycetes population in the soil, while CS5 yielded the highest fungal count (23.8 x 10(3) cfu g(-1) dry soil) in soil. Our study suggests that the cultivation of CS11 is a resource-efficient, economically viable, and environmentally clean production system and could be a potential alternative to rice-wheat systems for developing a green economy policy for agricultural development in the Indo-Gangetic Plains (IGP) of India.
+C1 [Walia, Sohan Singh; Kaur, Tamanpreet; Kaur, Karmjeet] Punjab Agr Univ, Sch Organ Farming, Ludhiana 141004, Punjab, India.
+   [Babu, Subhash] ICAR Indian Agr Res Inst, Div Agron, New Delhi 110012, India.
+   [Gill, Roopinder Singh] Punjab Agr Univ, Dept Agron, Ludhiana 141004, Punjab, India.
+   [Kohima, Noopur] Sher Kashmir Univ Agr & Technol, Div Vegetable Sci & Floriculture, Jammu 180009, India.
+   [Panwar, Azad Singh; Ansari, Meraj Alam; Ravishankar, Natesan; Kumar, Sanjeev] ICAR Res Complex, Indian Inst Farming Syst Res, Meerut 250110, Uttar Pradesh, India.
+   [Yadav, Dinesh Kumar] ICAR Res Complex, Indian Inst Soil Sci, Div Environm Soil Sci, Bhopal 462038, India.
+   [Kumar, Sanjeev] Cent Agr Univ, Coll Agr, Dept Soil Sci & Agr Chem, Imphal 795004, Manipur, India.
+   [Ansari, Majhrool Hak] Aligarh Muslim Univ, Fac Agr Sci, Aligarh 141004, Uttar Pradesh, India.
+C3 Punjab Agricultural University; Indian Council of Agricultural Research
+   (ICAR); ICAR - Indian Agricultural Research Institute; Punjab
+   Agricultural University; Indian Council of Agricultural Research (ICAR);
+   ICAR - Indian Institute of Farming Systems Research; Indian Council of
+   Agricultural Research (ICAR); ICAR - Indian Institute of Soil Sciences;
+   Aligarh Muslim University
+RP Babu, S (corresponding author), ICAR Indian Agr Res Inst, Div Agron, New Delhi 110012, India.; Kohima, N (corresponding author), Sher Kashmir Univ Agr & Technol, Div Vegetable Sci & Floriculture, Jammu 180009, India.; Ansari, MA (corresponding author), ICAR Res Complex, Indian Inst Farming Syst Res, Meerut 250110, Uttar Pradesh, India.
+EM subhiari@gmail.com; kohimapanwar@gmail.com; meraj.ansari@icar.gov.in
+RI Walia, Sohan/JPL-4218-2023; Ansari, Majhrool Hak/JPX-8131-2023; N,
+   Ravisankar/PGU-4773-2026; Ansari, Meraj Alam/JPX-8131-2023; Babu,
+   Subhash/AFL-0729-2022; Yadav, Dinesh Kumar/GLN-7481-2022; Ansari,
+   Majhrool Hak/JPX-8131-2023
+OI Walia, Sohan/0000-0002-2688-2481; Ansari, Majhrool
+   Hak/0009-0005-2619-1647; N, Ravisankar/0000-0002-0166-7558; Ansari,
+   Meraj Alam/0000-0001-6833-2608; Ansari, Meraj Alam/0000-0001-6833-2608;
+   Babu, Subhash/0000-0003-4469-0157; Yadav, Dinesh
+   Kumar/0000-0001-6615-1002; Ansari, Majhrool Hak/0009-0005-2619-1647
+CR Babu S, 2022, CHEMOSPHERE, V292, DOI 10.1016/j.chemosphere.2021.133451
+   Babu S, 2020, SCI TOTAL ENVIRON, V722, DOI 10.1016/j.scitotenv.2020.137874
+   Banjara TR, 2022, ARCH AGRON SOIL SCI, V68, P1568, DOI 10.1080/03650340.2021.1912324
+   Beri V., 2003, ORGANIC RESOURCES PA
+   Bhatt R, 2021, PADDY WATER ENVIRON, V19, P345, DOI 10.1007/s10333-021-00846-7
+   Bhunia Gouri Sankar, 2018, Annals of Agrarian Science, V16, P436, DOI [10.1016/j.aasci.2018.06.003, 10.1016/j.aasci.2018.06.003]
+   Bohra J.S., 2007, Oryza, V44, P320, DOI [10.1300/J064v26n01-05, DOI 10.1300/J064V26N01-05]
+   Chaudhary J. B., 2001, Himachal Journal of Agricultural Research, V27, P31
+   Cole CV, 1997, NUTR CYCL AGROECOSYS, V49, P221, DOI 10.1023/A:1009731711346
+   Congreves KA, 2015, SOIL TILL RES, V152, P17, DOI 10.1016/j.still.2015.03.012
+   Devasenapathy P., 2009, Indian Journal of Agronomy, V54, P80
+   Dhanda S, 2022, FRONT PLANT SCI, V13, DOI 10.3389/fpls.2022.832683
+   Druckman A, 2009, ECOL ECON, V68, P2066, DOI 10.1016/j.ecolecon.2009.01.013
+   Ellouze W, 2014, BIOMED RES INT, V2014, DOI 10.1155/2014/531824
+   FERRY JG, 1992, CRIT REV BIOCHEM MOL, V27, P473, DOI 10.3109/10409239209082570
+   Gan YT, 2011, AGRON SUSTAIN DEV, V31, P643, DOI 10.1007/s13593-011-0011-7
+   Gao B, 2015, AGR ECOSYST ENVIRON, V203, P46, DOI 10.1016/j.agee.2015.01.020
+   Gathala MK, 2013, AGR ECOSYST ENVIRON, V177, P85, DOI 10.1016/j.agee.2013.06.002
+   Gelfand I, 2010, ENVIRON SCI TECHNOL, V44, P4006, DOI 10.1021/es903385g
+   Gill M. S., 2006, Indian Journal of Fertilisers, V2, P125
+   Gill MS., 2005, J FARMING SYSTEMS RE, V11, P127
+   Gill S, 2016, ECON POLIT WEEKLY, V51, P37
+   Hatirli SA, 2006, RENEW ENERG, V31, P427, DOI 10.1016/j.renene.2005.04.007
+   Hillier J, 2009, INT J AGR SUSTAIN, V7, P107, DOI 10.3763/ijas.2009.0419
+   Houghton JT, 2001, CLIMATE CHANGE 2001: THE SCIENTIFIC BASIS, P1
+   IPCC, 2013, CONTRIBUTION WORKING, P710, DOI DOI 10.1017/CBO9781107415324
+   Janzen HH, 2004, AGR ECOSYST ENVIRON, V104, P399, DOI 10.1016/j.agee.2004.01.040
+   Jat ML, 2020, NAT SUSTAIN, V3, P336, DOI 10.1038/s41893-020-0500-2
+   Jat RK, 2014, FIELD CROP RES, V164, P199, DOI 10.1016/j.fcr.2014.04.015
+   Kumari CP, 2020, International Research Journal of Pure and Applied Chemistry, P56, DOI [10.9734/irjpac/2020/v21i1830271, 10.9734/irjpac/2020/v21i1830271, DOI 10.9734/IRJPAC/2020/V21I1830271]
+   Ladha J.K., 2009, Integrated Crop and Resource Management in the Rice-Wheat System of South Asia, P69
+   Lal R, 2004, ENVIRON INT, V30, P981, DOI 10.1016/j.envint.2004.03.005
+   Mahapatra B. S., 2002, Annals of Agricultural Research, V23, P365
+   Meena JR, 2015, INT SOIL WATER CONSE, V3, P261, DOI 10.1016/j.iswer.2015.11.001
+   Meng QF, 2012, AGR ECOSYST ENVIRON, V146, P93, DOI 10.1016/j.agee.2011.10.015
+   MERWIN HD, 1950, SOIL SCI SOC AM PRO, V15, P125
+   Micle V, 2018, SOIL SEDIMENT CONTAM, V27, P692, DOI 10.1080/15320383.2018.1503229
+   Mosier AR, 1998, CLIMATIC CHANGE, V40, P39, DOI 10.1023/A:1005338731269
+   Nagoli S.A., 2016, ECOL ENVIRON CONSERV, V22, P445
+   Oenema O, 2005, NUTR CYCL AGROECOSYS, V72, P51, DOI 10.1007/s10705-004-7354-2
+   Olsen SR., 1954, CIRCULAR US DEP AGR, V939, P1
+   PADHI AK, 1993, INDIAN J AGRON, V38, P351
+   Pal MS, 2003, AUST J EXP AGR, V43, P605, DOI 10.1071/EA01197
+   Perry S, 2008, ENERGY, V33, P1489, DOI 10.1016/j.energy.2008.03.008
+   Pishgar-Komleh SH, 2012, J CLEAN PROD, V33, P183, DOI 10.1016/j.jclepro.2012.04.008
+   Plaza-Bonilla D, 2018, AGR SYST, V167, P92, DOI 10.1016/j.agsy.2018.09.004
+   Porpavai S., 2011, Journal of Cereals and Oilseeds, V2, P43
+   Pratibha G, 2016, ATMOS ENVIRON, V145, P239, DOI 10.1016/j.atmosenv.2016.09.039
+   Prechsl UE, 2017, AGR SYST, V157, P39, DOI 10.1016/j.agsy.2017.06.011
+   Purushothaman S., 1979, THESIS TNAU COIMBATO
+   RAO MR, 1980, EXP AGR, V16, P105, DOI 10.1017/S0014479700010796
+   Rathore SS, 2022, SUSTAIN ENERGY TECHN, V52, DOI 10.1016/j.seta.2022.102190
+   Samui RC, 2004, INDIAN J AGRON, V49, P71
+   Sehgal J., 1994, Soil Degradation in India: Status and Impact
+   Sharma SK, 2011, CURR SCI INDIA, V101, P405
+   Singh VK, 2016, SOIL TILL RES, V155, P133, DOI 10.1016/j.still.2015.08.001
+   Singh VK, 2002, INDIAN J AGRON, V47, P12
+   Smith KA, 2004, SOIL USE MANAGE, V20, P255, DOI 10.1079/SUM2004238
+   Smith P, 2004, SCOPE SER, V62, P479
+   Solomon S., 2007, Climate change 2007: the Physical Science Basis. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change. Summary for Policymakers
+   SUBBIAH B. V., 1956, CURRENT SCI, V25, P259
+   Suresh A, 2014, INDIAN J AGR SCI, V84, P1415
+   Thind HS, 2019, NUTR CYCL AGROECOSYS, V113, P113, DOI 10.1007/s10705-018-09967-8
+   Thomas P, 2015, BIOTECHNOL REP-AMST, V8, P45, DOI [10.1016/j.btre.2015.08.003, 10.1016/j.btre.2015.08.003, DOI 10.1016/J.BTRE.2015.08.003]
+   Tubiello F. N., 2015, Estimating greenhouse gas emissions in agriculture: a manual to address data requirements for developing countries
+   Walia S. S., 2011, Indian Journal of Agronomy, V56, P20
+   Walia S. S., 2010, Indian Journal of Ecology, V37, P23
+   Walkley A, 1934, SOIL SCI, V37, P29, DOI 10.1097/00010694-193401000-00003
+   Wang HN, 2015, SUSTAINABILITY-BASEL, V7, P15772, DOI 10.3390/su71115772
+   Wassmann R, 2000, NUTR CYCL AGROECOSYS, V58, P23, DOI 10.1023/A:1009874014903
+   West TO, 2002, AGR ECOSYST ENVIRON, V91, P217, DOI 10.1016/S0167-8809(01)00233-X
+   Yadav GS, 2021, RENEW SUST ENERG REV, V151, DOI 10.1016/j.rser.2021.111602
+   Yadav GS, 2021, FIELD CROP RES, V264, DOI 10.1016/j.fcr.2021.108080
+   Yadav GS, 2020, J CLEAN PROD, V271, DOI 10.1016/j.jclepro.2020.122700
+   Yadav GS, 2019, AGR ECOSYST ENVIRON, V275, P81, DOI 10.1016/j.agee.2019.02.001
+   Yadav GS, 2018, J CLEAN PROD, V191, P144, DOI 10.1016/j.jclepro.2018.04.173
+   Yadav M. P., 2005, Indian Journal of Agronomy, V50, P83
+   Yang XL, 2014, J CLEAN PROD, V76, P131, DOI 10.1016/j.jclepro.2014.03.063
+   Zhang H, 2000, AUST J AGR RES, V51, P295, DOI 10.1071/AR99059
+   Zhang XQ, 2016, ECOL INDIC, V67, P821, DOI 10.1016/j.ecolind.2016.03.046
+NR 80
+TC 7
+Z9 10
+U1 1
+U2 28
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD NOV
+PY 2022
+VL 14
+IS 21
+AR 14636
+DI 10.3390/su142114636
+PG 18
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 6F5XA
+UT WOS:000884132100001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Zakari, A
+   Li, G
+   Khan, I
+   Jindal, A
+   Tawiah, V
+   Alvarado, R
+AF Zakari, Abdulrasheed
+   Li, Guo
+   Khan, Irfan
+   Jindal, Abhinav
+   Tawiah, Vincent
+   Alvarado, Rafael
+TI Are abundant energy resources and Chinese business a solution to
+   environmental prosperity in Africa?
+SO ENERGY POLICY
+LA English
+DT Article
+DE Abundant energy resource; Chinese business in Africa; Environmental
+   prosperity; PDSE and S-GMM
+ID FOREIGN DIRECT-INVESTMENT; CO2 EMISSIONS; ECONOMIC-GROWTH; FINANCIAL
+   ACCESS; CONSUMPTION; FDI; IMPACT; TRADE; REDUCTION; INCOME
+AB Africa is abundantly endowed with oil and mineral resources and investment (Habiyaremye, 2020; Zakari and Khan, 2021). However, the region has failed to transform this ample advantage for environmental prosperity. This study centers on the influence of energy resources, Chinese investment, and trade in Africa on the environmental quality of the 40 SSA countries. To achieve this objective, we applied Panel Driscoll-Kraay Standard Errors (PDSE) and System-Generalized Method of Moment (S-GMM) estimators for yearly data spanning the period of 1992-2018. The empirical finding demonstrates that there is a positive relationship between energy resources and environmental degradation. This suggests that energy resources cannot help improve the environmental degradation in Africa. However, we find a negative relationship between Chinese investment, trade, and environmental degradation, indicating that Chinese investment and trade are associated with improving environmental quality. In the light of this, we strongly advise that the SSA states should direct their foreign business to China. With that, environmental-friendly technologies can be obtained to cut down environmental pollution. However, the government should formulate and enforce regulations against non-environmentally friendly energy resources systems capable of damaging the environment.
+C1 [Zakari, Abdulrasheed; Li, Guo; Khan, Irfan] Beijing Inst Technol, Sch Management & Econ, Beijing, Peoples R China.
+   [Zakari, Abdulrasheed] Alma Mater Europaea ECM Maribor, Maribor, Slovenia.
+   [Li, Guo] Beijing Inst Technol, Ctr Energy & Environm Policy Res, Beijing, Peoples R China.
+   [Jindal, Abhinav] Indian Inst Management Indore, Econ Area, Rau Pithampur Rd, Indore, India.
+   [Tawiah, Vincent] Dublin City Univ, Dublin, Ireland.
+   [Alvarado, Rafael] Univ Espiritu Santo, Esai Business Sch, Samborondon, Ecuador.
+C3 Beijing Institute of Technology; Beijing Institute of Technology; Indian
+   Institute of Management (IIM System); Indian Institute of Management
+   Indore; Dublin City University; Universidad de Especialidades Espiritu
+   Santo
+RP Li, G (corresponding author), Beijing Inst Technol, Sch Management & Econ, Beijing, Peoples R China.; Li, G (corresponding author), Beijing Inst Technol, Ctr Energy & Environm Policy Res, Beijing, Peoples R China.
+EM el_rasheed81@yahoo.com; liguo@bit.edu.cn; khan.Irfan4032@yahoo.com;
+   fi17abhinavj@iimidr.ac.in; vincent.tawiah@dcu.ie;
+   rafaalvaradolopez@gmail.com
+RI ; Khan, Irfan/AAF-7932-2021; Zakari, Abdulrasheed/AAV-7440-2020;
+   Alvarado, Rafael/AAL-4488-2020; Li, Guo/ACY-6481-2022; Tawiah,
+   Vincent/HMD-1478-2023
+OI Jindal, Abhinav/0000-0001-5651-9301; Khan, Irfan/0000-0002-8839-167X;
+   Zakari, Abdulrasheed/0000-0001-5252-6977; Alvarado,
+   Rafael/0000-0002-3213-5431; 
+FU National Natural Science Foundation of China [71971027, 91746110,
+   71521002]; Beijing Philosophy and Social Science Foundation
+   [19JDGLB017]; Special Items Fund of Beijing Municipal Commission of
+   Education
+FX Acknowledgements The authors sincerely thank the editors and anonymous
+   reviewers for their constructive comments and suggestions. This research
+   is partially supported by the National Natural Science Foundation of
+   China under the grant nos. 71971027, 91746110 and 71521002; Beijing
+   Philosophy and Social Science Foundation under the grant no.19JDGLB017;
+   the Special Items Fund of Beijing Municipal Commission of Education.
+CR ACHARYYA JOYSRI, 2009, Journal of Economic Development, V34, P43
+   Acheampong AO, 2018, ENERG ECON, V74, P677, DOI 10.1016/j.eneco.2018.07.022
+   Adisu K., 2010, INT J BUSINESS MANAG, V5, P3, DOI [DOI 10.5539/IJBM.V5N9P3, 10.5539/ijbm.v5n9p3]
+   Ali QU, 2021, J CLEAN PROD, V281, DOI 10.1016/j.jclepro.2020.124974
+   [Anonymous], 2013, REV MARKET INTEGRATI
+   ARELLANO M, 1991, REV ECON STUD, V58, P277, DOI 10.2307/2297968
+   ARELLANO M, 1995, J ECONOMETRICS, V68, P29, DOI 10.1016/0304-4076(94)01642-D
+   Asongu SA, 2020, EUR J DEV RES, V32, P672, DOI 10.1057/s41287-019-00234-2
+   Asongu SA, 2019, INT CRIM JUSTICE REV, V29, P105, DOI 10.1177/1057567718759584
+   Balezentis T, 2020, ENERG POLICY, V140, DOI 10.1016/j.enpol.2020.111433
+   Bamisile O, 2021, INT J HYDROGEN ENERG, V46, P2755, DOI 10.1016/j.ijhydene.2020.10.134
+   Bekun F.V., 2021, ENV SCI POLLUT CONTR, P1
+   Bekun FV, 2022, ENVIRON SCI POLLUT R, V29, P16653, DOI 10.1007/s11356-021-16820-z
+   Bekun FV, 2021, J CLEAN PROD, V314, DOI 10.1016/j.jclepro.2021.127924
+   Bekun FV, 2021, ENVIRON SCI POLLUT R, V28, P66695, DOI 10.1007/s11356-021-14758-w
+   Bekun FV, 2019, SCI TOTAL ENVIRON, V655, P759, DOI 10.1016/j.scitotenv.2018.11.271
+   Demena BA, 2020, ENERG POLICY, V138, DOI 10.1016/j.enpol.2019.111192
+   Dones R., 2004, Greenhouse gas emissions from energy systems: comparison and overview
+   Dong KY, 2020, ENERG POLICY, V140, DOI 10.1016/j.enpol.2020.111420
+   Driscoll JC, 1998, REV ECON STAT, V80, P549, DOI 10.1162/003465398557825
+   Du KR, 2020, ENERG ECON, V92, DOI 10.1016/j.eneco.2020.104983
+   Essandoh OK, 2020, SCI TOTAL ENVIRON, V712, DOI 10.1016/j.scitotenv.2019.136437
+   Fauzel S, 2017, ECON BUS LETT, V6, P6
+   Flores RJ, 2018, APPL ENERG, V232, P119, DOI 10.1016/j.apenergy.2018.09.029
+   Frank C., 2014, WHY BEST PATH LOW CA
+   Friedman M, 1937, J AM STAT ASSOC, V32, P675, DOI 10.2307/2279372
+   Gellers JC, 2019, J ENVIRON DEV, V28, P111, DOI 10.1177/1070496518825282
+   Hao Y, 2015, NAT HAZARDS, V76, P1079, DOI 10.1007/s11069-014-1534-4
+   Hasan MM, 2020, ENERGY STRATEG REV, V32, DOI 10.1016/j.esr.2020.100565
+   Haug AA, 2019, ENERG ECON, V81, P297, DOI 10.1016/j.eneco.2019.04.006
+   Hdom HAD, 2020, ENERGY STRATEG REV, V30, DOI 10.1016/j.esr.2020.100488
+   Heidari H, 2015, INT J ELEC POWER, V64, P785, DOI 10.1016/j.ijepes.2014.07.081
+   Huang R, 2020, ENERG POLICY, V144, DOI 10.1016/j.enpol.2020.111544
+   Huang Y, 2019, MATH PROBL ENG, V2019, DOI 10.1155/2019/9612492
+   Jayanthakumaran K, 2012, ENERG POLICY, V42, P450, DOI 10.1016/j.enpol.2011.12.010
+   Jun W, 2021, ENERG POLICY, V153, DOI 10.1016/j.enpol.2021.112230
+   Kumar M, 2020, Wind, Solar, Renewable Energy Hybrid Systems
+   Lema R, 2021, WORLD DEV, V141, DOI 10.1016/j.worlddev.2020.105365
+   Li G, 2017, ANN OPER RES, V255, P507, DOI 10.1007/s10479-016-2202-8
+   Lockley A, 2021, FRONT ENG MANAG, V8, P456, DOI 10.1007/s42524-020-0102-8
+   Marques AC, 2020, STRUCT CHANGE ECON D, V55, P107, DOI 10.1016/j.strueco.2020.08.005
+   Mukhtarov S, 2021, INT J SUST DEV WORLD, V28, P246, DOI [10.36106/ijsr/0130708, 10.1080/13504509.2020.1804479]
+   Nathaniel SP, 2021, J CLEAN PROD, V285, DOI 10.1016/j.jclepro.2020.125409
+   Pata UK, 2021, RESOUR POLICY, V70, DOI 10.1016/j.resourpol.2020.101923
+   Pesaran MH, 2008, J ECONOMETRICS, V142, P50, DOI 10.1016/j.jeconom.2007.05.010
+   Pesaran MH, 2007, J APPL ECONOMET, V22, P265, DOI 10.1002/jae.951
+   Pesaran MH, 2021, EMPIR ECON, V60, P13, DOI [10.17863/cam.5113, 10.1007/s00181-020-01875-7]
+   Qin M, 2023, FRONT ENG MANAG, V10, P262, DOI 10.1007/s42524-021-0168-y
+   Ren SG, 2014, CHINA ECON REV, V28, P123, DOI 10.1016/j.chieco.2014.01.003
+   Salahuddin M, 2018, RENEW SUST ENERG REV, V81, P2002, DOI 10.1016/j.rser.2017.06.009
+   Tchamyou VS, 2019, J AFR BUS, V20, P317, DOI 10.1080/15228916.2019.1584262
+   Tchamyou VS, 2019, TECHNOL FORECAST SOC, V139, P169, DOI 10.1016/j.techfore.2018.11.004
+   Tchamyou VS, 2017, J AFR BUS, V18, P24, DOI 10.1080/15228916.2016.1216233
+   Wang C., PLOS ONE, V15
+   Wang R, 2020, J ENVIRON MANAGE, V271, DOI 10.1016/j.jenvman.2020.111027
+   Wang ZH, 2014, J RENEW SUSTAIN ENER, V6, DOI 10.1063/1.4898363
+   Wu HT, 2020, RESOUR POLICY, V67, DOI 10.1016/j.resourpol.2020.101678
+   Wu T, 2021, FRONT ENG MANAG, V8, P183, DOI 10.1007/s42524-020-0148-7
+   Xie QC, 2021, ENVIRON IMPACT ASSES, V89, DOI 10.1016/j.eiar.2021.106584
+   Xu HL, 2020, J ENVIRON MANAGE, V270, DOI 10.1016/j.jenvman.2020.110893
+   Yang XH, 2021, ENERGY REP, V7, P2233, DOI 10.1016/j.egyr.2021.04.028
+   Yu Y, 2019, ATMOS POLLUT RES, V10, P1627, DOI 10.1016/j.apr.2019.06.003
+   Zakari A, 2022, ENERGY, V239, DOI 10.1016/j.energy.2021.122365
+   Zakari A, 2021, ENVIRON SCI POLLUT R, V28, P52295, DOI 10.1007/s11356-021-14463-8
+   Zhang CG, 2016, RENEW SUST ENERG REV, V58, P943, DOI 10.1016/j.rser.2015.12.226
+   Zhang GL, 2018, J CLEAN PROD, V202, P510, DOI 10.1016/j.jclepro.2018.08.146
+   Zhou DQ, 2021, FRONT ENG MANAG, V8, P212, DOI 10.1007/s42524-020-0146-9
+   Zubair AO, 2020, CURR RES ENVIRON SUS, V2, DOI 10.1016/j.crsust.2020.100009
+NR 68
+TC 101
+Z9 105
+U1 3
+U2 59
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0301-4215
+EI 1873-6777
+J9 ENERG POLICY
+JI Energy Policy
+PD APR
+PY 2022
+VL 163
+AR 112829
+DI 10.1016/j.enpol.2022.112829
+EA FEB 2022
+PG 12
+WC Economics; Energy & Fuels; Environmental Sciences; Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Energy & Fuels; Environmental Sciences & Ecology
+GA ZZ8GL
+UT WOS:000773503000004
+DA 2026-11-18
+ER
+
+PT J
+AU Gimpfl, S
+   Ohlhaut, N
+   Rohm, F
+   Wawro, N
+   Röger, C
+   Senger, M
+   Kussmann, M
+   Linseisen, J
+   Gedrich, K
+AF Gimpfl, Sebastian
+   Ohlhaut, Nadine
+   Rohm, Florian
+   Wawro, Nina
+   Roger, Christine
+   Senger, Melanie
+   Kussmann, Martin
+   Linseisen, Jakob
+   Gedrich, Kurt
+TI Alignment between healthy and sustainable diets: comparing the 2019 and
+   2025 adaptations of the planetary health diet with the healthy eating
+   index in the Bavarian population
+SO FRONTIERS IN NUTRITION
+LA English
+DT Article
+DE 3rd Bavarian Food Consumption Survey; Bavaria; BVS III; environmental
+   impact; healthy eating index; planetary health diet; planetary health
+   diet index; sustainable nutrition
+ID STOP HYPERTENSION SCORE; QUALITY; METAANALYSIS; OUTCOMES
+AB Introduction: Global food systems face the double challenge of ensuring human health and reducing environmental impacts. While the Healthy Eating Index (HEI) evaluates nutritional quality, the Planetary Health Diet (PHD) attempts to integrate ecological sustainability with healthy nutrition in its framework. This study assessed the agreement between the metric HEI-2015 (mHEI-2015) and two versions of a Planetary Health Diet Index (PHDI-2019 and its updated version PHDI-2025), as well as their associations with environmental indicators in a Bavarian population. Methods: Cross-sectional data from the 3rd Bavarian Food Consumption Survey (BVS III, 2021-2023, n = 1,100, 18-75 years) were used to calculate mHEI-2015, PHDI-2019, and PHDI-2025, with the latter newly operationalized to reflect the updated 2025 PHD framework. Dietary greenhouse gas emissions (GHGE), land use (LU), and water footprint (WFP) were estimated. Statistical analyses included weighted kappa (kw) for agreement, correlation analyses, and survey-weighted regression models adjusted for sociodemographic factors. Results: Mean mHEI-2015 was 51.3 out of 100 points, PHDI-2019 19.3 out of 42 points, and PHDI-2025 20.6 out of 45 points. Regression analyses showed that female participants, individuals with higher education, and residents of large cities (>= 500,000 inhabitants) consistently scored higher across all indices (all p <= 0.047), whereas age was positively associated only with mHEI-2015 (beta = 1.9 per 10 years; p < 0.001). Agreement between PHDI-2025 and PHDI-2019 was nearly perfect [weighted kappa (kw) = 0.84, p < 0.001]. Agreement between PHDI-2025 and mHEI-2015 was modest (kw = 0.38, 95% CI 0.35-0.42; r = 0.58; p < 0.001). Across PHDI-2025 quintiles, higher adherence was associated with lower GHGE (-12.5%; p-trend <0.001) and LU (-28.6%; p-trend <0.001), while WFP was unchanged (p-trend = 0.146). Across quintiles, the mHEI-2015 showed reduced LU (-16.3%; p-trend = 0.008), increased WFP (+16.7%; p-trend <0.001), and no GHGE change (p-trend = 0.849). Conclusion: Health- and sustainability-focused diet indices aligned only partially in the Bavarian population. Both PHDI versions, but not mHEI-2015, were associated with lower GHGE and LU. PHDI-2025 closely mirrored PHDI-2019, indicating refinement rather than redefinition.
+C1 [Gimpfl, Sebastian; Ohlhaut, Nadine; Gedrich, Kurt] Tech Univ Munich, Inst Food & Hlth, ZIEL, AG Publ Hlth Nutr, Freising Weihenstephan, Germany.
+   [Rohm, Florian; Wawro, Nina; Linseisen, Jakob] Univ Augsburg, Chair Epidemiol, Augsburg, Germany.
+   [Wawro, Nina] Helmholtz Ctr Munich, Inst Epidemiol, Neuherberg, Germany.
+   [Roger, Christine; Senger, Melanie; Kussmann, Martin] Bavarian Res Inst Agr LfL, Competence Ctr Nutr KErn, Freising Weihenstephan, Germany.
+   [Linseisen, Jakob] Ludwig Maximilians Univ Munchen, Inst Med Informat Proc, Med Fac, Biometry & Epidemiol, Munich, Germany.
+C3 Technical University of Munich; University of Augsburg; Helmholtz
+   Association; Helmholtz-Center Munich - German Research Center for
+   Environmental Health; University of Munich
+RP Gimpfl, S; Gedrich, K (corresponding author), Tech Univ Munich, Inst Food & Hlth, ZIEL, AG Publ Hlth Nutr, Freising Weihenstephan, Germany.
+EM sebastian.gimpfl@tum.de; kgedrich@tum.de
+RI Gedrich, Kurt/I-2312-2019; Linseisen, Jakob/B-5353-2014
+OI Wawro, Nina/0000-0001-8144-0291
+FU Bavarian State Ministry for Food, Agriculture, Forestry, and Tourism
+   (StMELF) [A/19/15]
+FX The author(s) declared that financial support was received for this work
+   and/or its publication. This study was funded by the Bavarian State
+   Ministry for Food, Agriculture, Forestry, and Tourism (StMELF; Grant No.
+   A/19/15). All authors received funding from the grant and funding body.
+   The funding body was not involved in the study's design, execution, data
+   analysis, or manuscript preparation.
+CR Aburto TC, 2024, NUTR J, V23, DOI 10.1186/s12937-024-01002-7
+   [Anonymous], 1985, WHO TECH REP SER, P1
+   [Anonymous], 2024, R Foundation for Statistical Computing
+   [Anonymous], 2000, Obesity: preventing and managing the global epidemic. Report of a WHO consultation, V894
+   Bayerisches Landesamt fur Statistik, 2023, BEVOLKERUNGSSTAND FU
+   Beal T, 2023, LANCET PLANET HEALTH, V7, pE233, DOI 10.1016/S2542-5196(23)00006-2
+   Bergman K, 2020, SOCIOL HEALTH ILL, V42, P1785, DOI 10.1111/1467-9566.13172
+   Bringer E, 2019, PROCEEDINGS OF THE 3RD INTERNATIONAL WORKSHOP ON DATA MANAGEMENT FOR END-TO-END MACHINE LEARNING, DEEM 2019, DOI [10.1017/S1368980019001435, 10.1145/3329486.3329492]
+   Burlingame B., 2012, Sustainable Diets and Biodiversity: Directions and Solutions for Policy, Research and Action. International Scientific Symposium, Biodiversity and Sustainable Diets United Against Hunger, FAO Headquarters, Rome, Italy, 3-5 November 2010
+   Cacau LT, 2021, NUTRIENTS, V13, DOI 10.3390/nu13051698
+   Cannon G, 2005, PUBLIC HEALTH NUTR, V8, P673, DOI 10.1079/PHN2005819
+   Cicchetti D. V., 1971, American Journal of EEG Technology, V11, P101
+   DeSalvo KB, 2016, JAMA-J AM MED ASSOC, V315, P457, DOI 10.1001/jama.2015.18396
+   EAT-Lancet Commission, 2019, EAT LANCET COMMISSIO
+   Ellis GF., 2026, SRVYR DPLYR LIKE SYN
+   eurostat, 2021, GLOSSARYEQUIVALISED
+   Fanzo Jessica, 2019, Food Ethics, V4, P159, DOI [10.1007/s41055-019-00052-6, 10.1007/s41055-019-00052-6]
+   Fleiss JL., 2003, STAT METHODS RATES P, V3rd, DOI [10.1002/0471445428, DOI 10.1002/0471445428]
+   Frank SM, 2024, INT J BEHAV NUTR PHY, V21, DOI 10.1186/s12966-024-01581-y
+   Frank SM, 2024, AM J CLIN NUTR, V119, P384, DOI 10.1016/j.ajcnut.2023.10.018
+   Frank SM, 2024, PLOS ONE, V19, DOI 10.1371/journal.pone.0296069
+   Gebara CH, 2025, NAT FOOD, V6, DOI 10.1038/s43016-025-01133-y
+   Gerrior Shirley, 2006, Prev Chronic Dis, V3, pA129
+   Gimpfl S, 2025, FRONT NUTR, V12, DOI 10.3389/fnut.2025.1542254
+   Gimpfl S, 2025, NUTR BULL, V50, P617, DOI 10.1111/nbu.70029
+   GUSSOW JD, 1986, J NUTR EDUC, V18, P1
+   Hagenaars AJ., 1994, POVERTY STAT LATE 19
+   Hirvonen K, 2020, LANCET GLOB HEALTH, V8, pE59, DOI 10.1016/S2214-109X(19)30447-4
+   Ibsen DB, 2022, STROKE, V53, P154, DOI 10.1161/STROKEAHA.121.036738
+   Jaime PC, 2025, EPIDEMIOL SERV SAUDE, V34, DOI 10.1590/S2237-96222025v34e20240267.en
+   Jungbluth N., 2024, ANAL FOOD ENV IMPACT
+   Karg G., 2004, BAYERISCHE VERZEHRSS
+   Katz DL, 2025, FRONT NUTR, V12, DOI 10.3389/fnut.2025.1511230
+   Kesse-Guyot E, 2024, SCI TOTAL ENVIRON, V951, DOI 10.1016/j.scitotenv.2024.175470
+   Kirch W., 2008, ENCY PUBLIC HLTH, DOI [10.1007/978-1-4020-5614-7_2569, DOI 10.1007/978-1-4020-5614-7, DOI 10.1007/978-1-4020-5614-7_2569]
+   Kirkpatrick SI, 2018, J ACAD NUTR DIET, V118, P1603, DOI 10.1016/j.jand.2018.05.020
+   Knuppel A, 2019, LANCET, V394, P213, DOI 10.1016/S0140-6736(19)31236-X
+   Koch F, 2021, FRONT NUTR, V8, DOI 10.3389/fnut.2021.630014
+   Kohl J, 2022, FRONT NUTR, V9, DOI 10.3389/fnut.2022.952223
+   Krems C., 2013, NATIONALE VERZEHRSST
+   Lumley T., 2026, SURVEY ANAL COMPLEX
+   Luzzani G, 2022, CURR OPIN ENV SCI HL, V30, DOI 10.1016/j.coesh.2022.100398
+   Ma YS, 2009, ANN EPIDEMIOL, V19, P553, DOI 10.1016/j.annepidem.2009.04.010
+   Max Rubner-Institut, 2024, BUNDESLEBENSMITTELSC
+   Merten C, 2011, FOOD ADDIT CONTAM A, V28, P975, DOI 10.1080/19440049.2011.576440
+   Mertens E, 2019, DATA BRIEF, V27, DOI 10.1016/j.dib.2019.104617
+   Mishra A, 2025, LANCET PLANET HEALTH, V9, DOI 10.1016/j.lanplh.2025.101325
+   Mortas H, 2024, NUTRIENTS, V16, DOI 10.3390/nu16060868
+   Morze J, 2020, J ACAD NUTR DIET, V120, P1998, DOI 10.1016/j.jand.2020.08.076
+   Petersson T, 2021, SCI DATA, V8, DOI 10.1038/s41597-021-00909-8
+   Reedy J, 2014, J NUTR, V144, P881, DOI 10.3945/jn.113.189407
+   Richter A, 2024, EUR J NUTR, V63, P2943, DOI 10.1007/s00394-024-03476-x
+   Rockström J, 2025, LANCET, V406, P1625, DOI 10.1016/S0140-6736(25)01201-2
+   Rohm F, 2025, FRONT NUTR, V11, DOI 10.3389/fnut.2024.1537637
+   Sachs JD, 2012, LANCET, V379, P2206, DOI 10.1016/S0140-6736(12)60685-0
+   Schafer AC., 2024, ERNAHRUNGS UMSCHAU, V71, pM158, DOI [10.4455/eu.2024.009, DOI 10.4455/EU.2024.009]
+   Schober P, 2018, ANESTH ANALG, V126, P1763, DOI 10.1213/ANE.0000000000002864
+   Schwingshackl L, 2018, J ACAD NUTR DIET, V118, P74, DOI 10.1016/j.jand.2017.08.024
+   Sherman HC., 1919, PERMANENT GAINS FOOD
+   Singh R, 2025, EUR J CLIN NUTR, V79, P1007, DOI 10.1038/s41430-025-01644-8
+   Stubbendorff A, 2022, AM J CLIN NUTR, V115, P705, DOI 10.1093/ajcn/nqab369
+   Sturm L., 2024, GESUNDE OKOLOGISCH N
+   Telleria-Aramburu N, 2022, PUBLIC HEALTH NUTR, V25, P183, DOI 10.1017/S1368980021002640
+   Trolle E, 2024, FOOD NUTR RES, V68, DOI 10.29219/fnr.v68.10792
+   United Nations, 2025, 17 GOALS 2015
+   Voss S, 1998, Z ERNAHRUNGSWISS, V37, P227, DOI 10.1007/s003940050021
+   WHO, 2023, SATURATED FATTY ACID
+   WHO, 2015, WHO GUIDELINES APPRO
+   WHO, 2012, GUIDELINE SODIUM INT
+   Willett W, 2019, LANCET, V393, P447, DOI 10.1016/S0140-6736(18)31788-4
+   Zagmutt FJ., 2026, LANCET, V407, P759, DOI [10.1016/S0140-6736(25)02509-7, DOI 10.1016/S0140-6736(25)02509-7]
+NR 71
+TC 0
+Z9 0
+U1 7
+U2 7
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN 2296-861X
+J9 FRONT NUTR
+JI Front. Nutr.
+PD APR 29
+PY 2026
+VL 13
+AR 1740957
+DI 10.3389/fnut.2026.1740957
+PG 18
+WC Nutrition & Dietetics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Nutrition & Dietetics
+GA HW7FC
+UT WOS:001764496800001
+OA Green Submitted, Green Published, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Amru, K
+   Mawardi, MI
+   Aryantie, MH
+   Anjani, R
+   Oktivia, R
+   Ihsan, IM
+   Sudinda, TW
+   Winanti, WS
+   Sachoemar, S
+   Riyadi, A
+   Prayogo, T
+   Syaefudin
+   Widodo, L
+   Adhi, RP
+   Djajadihardja, YS
+AF Amru, Khaerul
+   Mawardi, Moch Ikhwanuddin
+   Aryantie, Melania Hanny
+   Anjani, Raissa
+   Oktivia, Ressy
+   Ihsan, Iif Miftahul
+   Sudinda, Teddy Wahyono
+   Winanti, Widiatmini Sih
+   Sachoemar, Suhendar, I
+   Riyadi, Agung
+   Prayogo, Teguh
+   Syaefudin
+   Widodo, Lestario
+   Adhi, Rizky Pratama
+   Djajadihardja, Yusuf Surachman
+TI The Concept of Implementing Net Zero Carbon Emission with a Cluster
+   Approach. Case Study: Central Java Province Projection to 2030
+SO POLISH JOURNAL OF ENVIRONMENTAL STUDIES
+LA English
+DT Article
+DE carbon sequestration; Central Java; individual carbon footprint; land
+   use; Net Zero Emission (NZE)
+AB Indonesia targets the net zero emission (NZE) achievement in 2045 through the forest and other land uses (FOLU) approach. In the NZE target evaluation, it is necessary to compare the carbon emissions and sequestration at the regional level. This study aims to evaluate the NZE achievement in Central Java for further clustering according to the results. Carbon sequestration data is obtained from the land use of Rupa Bumi Indonesia (RBI), while carbon emission data is obtained through an individual carbon footprint approach. In 2022, Central Java achieved the NZE, with a difference between carbon sequestration and emissions of 9,025,367.00 tons of CO2 eq. However, there are almost half, or 15 districts/cities (42.86%), that have not achieved NZE, namely Semarang City, Klaten, Demak, Sukoharjo, Kudus, Tegal, Surakarta, Sragen, Pekalongan City, Karanganyar, Tegal City, Salatiga, Magelang, Magelang City, and Pati. It consists of at least 3 categories of regions, namely, 1) Districts/cities that have reached NZE; 2) Districts/cities that have not reached NZE but are still able to be supported by surrounding districts/cities; 3) Districts/cities that have not reached NZE and cannot be supported by surroundings. There are efforts that are still needed to achieve NZE. Achieving NZE can be done by planting vegetation and reducing carbon emissions, especially from the energy, transport sectors, and waste, considering the availability of the area and its sequestration capability in surrounding districts/ cities.
+C1 [Amru, Khaerul; Mawardi, Moch Ikhwanuddin; Anjani, Raissa; Oktivia, Ressy; Ihsan, Iif Miftahul; Sudinda, Teddy Wahyono; Winanti, Widiatmini Sih; Sachoemar, Suhendar, I; Riyadi, Agung; Prayogo, Teguh; Syaefudin; Widodo, Lestario; Adhi, Rizky Pratama] Natl Res & Innovat Agcy BRIN, Res Ctr Environm & Clean Technol, Management Bldg 720, Puspiptek Serpong, South Tangerang, Indonesia.
+   [Aryantie, Melania Hanny] Innovat Natl Res & Innovat Agcy BRIN, Directorate Policy Evaluat Res Technol & Innovat, BJ Habibie Bldg,Jl MH Thamrin 8, Cent Jakarta, Indonesia.
+   [Sachoemar, Suhendar, I] Inst Teknol Indonesia, Dept Agroind Technol, Puspiptek St, Serpong, South Tangerang, Indonesia.
+   [Djajadihardja, Yusuf Surachman] Natl Res & Innovat Agcy BRIN, Res Ctr Geol Disaster, Geostech Bldg 820, Puspiptek Serpong, South Tangerang, Indonesia.
+C3 National Research & Innovation Agency of Indonesia (BRIN); National
+   Research & Innovation Agency of Indonesia (BRIN)
+RP Amru, K (corresponding author), Natl Res & Innovat Agcy BRIN, Res Ctr Environm & Clean Technol, Management Bldg 720, Puspiptek Serpong, South Tangerang, Indonesia.
+EM khaerul.ambo@gmail.com
+RI ; Suminto, Syaefudin/GPF-5552-2022; Sachoemar, Suhendar/MYR-8840-2025;
+   Oktivia, Ressy/JPX-2329-2023; Aryantie, Melania Hanny/KLZ-6608-2024
+OI sudinda, teddy/0000-0002-5068-3749; Prayogo, Teguh/0009-0009-8082-3181;
+   Oktivia, Ressy/0009-0007-8344-3155; Ihsan, Iif
+   Miftahul/0009-0001-9888-5147; Amru, Khaerul/0009-0009-7065-3916;
+   Aryantie, Melania Hanny/0000-0003-3123-0821
+FX The research team would like to thank all relevant stakeholders for
+   writing this paper. Our special thanks go out to Arisandi Alimin from
+   Mitra Pembangunan
+CR Albasit LZ, 2022, J MAR RES, V11, P620, DOI [10.14710/jmr.v11i4.31734, 10.14710/jmr.v11i4.31734, DOI 10.14710/JMR.V11I4.31734]
+   Amru Khaerul, 2023, Journal of Natural Resources and Environmental Management, V13, P481, DOI [10.29244/jpsl.13.3.481-491, 10.29244/jpsl.13.3.481-491]
+   AQILA N., 2017, Jurnal Bumi Indonesia, V6
+   ARUNARWATI B., 2022, Managing Forest under Climate Change in The Tropic
+   BADAN PUSAT STATISTIK PROVINSI JAWA TENGAH, 2022, Proyeksi Penduduk Kabupaten/Kota Provinsi Jawa Tengah 2020-2035
+   Bandung R&D., 2017, Metodologi Penelitian Kuantitatif, Kualitatif
+   CHOLIL M., 2021, 13 U RES C 2021
+   DAMANIK M., 2022, Jurnal Pengelolaan Sumberdaya Alam Dan Lingkungan, V12, P696
+   Danarto Setyawan Agung, 2018, Journal of Natural Resources and Environmental Management, V8, P319, DOI [10.29244/jpsl.8.3.319-329, 10.29244/jpsl.8.3.319-329]
+   Dewa DD, 2019, Jurnal Penginderaan Jauh Indonesia, V1, P24, DOI 10.12962/jpji.v1i1.254
+   Fatimah AN, 2022, Kebijakan Jurnal Ilmu Administrasi, V13, P129, DOI [10.23969/kebijakan.v13i2.5279, DOI 10.23969/KEBIJAKAN.V13I2.5279]
+   Heinonen J, 2020, J CLEAN PROD, V256, DOI 10.1016/j.jclepro.2020.120335
+   INDONESIAN GOVERNMENT, 2016, UU No. 6/2016 tentang Pengesahan Persetujuan Paris atas Konvensi Kerangka Kerja Perserikatan Bangsa-Bangsa mengenai Perubahan Iklim
+   INDONESIAN GOVERNMENT, 2012, Rencana Aksi DaerahGas Rumah Kaca (RAD-GRK) Jawa Tengah, Peraturan Gubernur Jawa Tengah No. 43/2012 Tentang Rencana Aksi Daerah Penurunan Emisi Gas Rumah Kaca Provinsi Jawa Tengah tahun 2010-2020
+   INDONESIAN GOVERNMENT. NDC, 2022, Enchanced Nationally Determined Contribution Republic of Indonesia
+   Kepel TL, 2019, Jurnal Kelautan Nasional, V14, DOI [10.15578/jkn.v14i2.7711, DOI 10.15578/JKN.V14I2.7711]
+   MAWARDI I., 2022, Jurnal Sains Dan Teknologi Mitigasi Bencana, V16, P71
+   MAWARDI M.I., 2023, IOP Conference Series: Earth and Environmental Science, V1201
+   Mulrow J, 2019, SUSTAIN PROD CONSUMP, V18, P33, DOI 10.1016/j.spc.2018.12.001
+   Nainggolan FA, 2022, J MAR RES, V11, P529, DOI [10.14710/jmr.v11i3.33393, 10.14710/jmr.v11i3.33393, DOI 10.14710/JMR.V11I3.33393]
+   NASIRUDIN N., 2020, Jurnal Rekayasa Lingkungan, V18
+   Ningrum KP, 2020, J MAR RES, V9, P289, DOI 10.14710/jmr.v9i3.27558
+   Novita N, 2022, ENVIRON RES LETT, V17, DOI 10.1088/1748-9326/ac9e0a
+   USTUN S., 2014, EUR 2014 WAST MAN S
+   Utami FP, 2016, Jurnal Geodesi Undip, V5, P305
+NR 25
+TC 0
+Z9 0
+U1 1
+U2 4
+PU HARD
+PI OLSZTYN 5
+PA POST-OFFICE BOX, 10-718 OLSZTYN 5, POLAND
+SN 1230-1485
+EI 2083-5906
+J9 POL J ENVIRON STUD
+JI Pol. J. Environ. Stud.
+PY 2025
+VL 34
+IS 5
+BP 4987
+EP 4999
+DI 10.15244/pjoes/190782
+PG 13
+WC Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology
+GA 4UC2N
+UT WOS:001526701100001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Abd Elsadek, EM
+   Kotb, H
+   Abdel-Khalik, AS
+   Aboelmagd, Y
+   Elbatran, AHA
+AF Abd Elsadek, Esraa M.
+   Kotb, Hossam
+   Abdel-Khalik, Ayman Samy
+   Aboelmagd, Yasser
+   Abdelbaky Elbatran, Aly. H.
+TI Experimental and Techno-Economic Analysis of Solar PV System for
+   Sustainable Building and Greenhouse Gas Emission Mitigation in Harsh
+   Climate: A Case Study of Aswan Educational Building
+SO SUSTAINABILITY
+LA English
+DT Article
+DE experimental model; tracking system; solar energy; environmental
+   sustainability; renewable energy
+ID FEASIBILITY ANALYSIS; PHOTOVOLTAIC SYSTEM; TRACKING TECHNIQUES; ENERGY;
+   PERFORMANCE; TRACKERS; TECHNOLOGIES
+AB Climate change is a global issue that requires collective action to address. One of the most pressing concerns is reducing emissions resulting from combustion processes. The use of renewable energy sources and green energy has become a trend worldwide. Solar energy is one of the most promising sources due to its abundance and simplicity of implementation. The city of Aswan, located in the South of Egypt, has a high solar radiation that makes it ideal for utilizing solar power. The current study investigates the optimal design for a sustainable building electricity system at the Aswan Campus of the Arab Academy for Science, Technology & Maritime Transport (AASTMT) in Egypt. The campus has four electricity sources: a utility grid, PV panels, batteries, and a diesel generator, along with a weather station. Experimental investigations have been carried out in this research paper to study the performance characteristics of solar power. Moreover, HOMER pro software is used to model various configurations of the campus grid, including different photovoltaic (PV) panel types and tracking systems. The simulations are compared with real-world data collected from a weather station on campus. Additionally, CO2 and NO2 emissions are measured to assess the environmental impact of different scenarios. The total net cost over the life cycle is also calculated for different cases. The results demonstrate that the addition of a PV renewable system can reduce traditional grid usage by 38% and emissions by 50%. A decrease in the Levelized Cost of Energy (LOCE) from USD 0.0647 to USD 0.0535 is reported. Moreover, the difference in NCP cost between dual-axis tracking and fixed zero angle is USD 143,488. The dual degree tracker for PV panels can further enhance energy production by 30% more, compared with fixed panels, while reducing carbon dioxide emissions by more than 20%. The simulation results reveal that tracking systems provide greater energy generation, and that a cost-benefit analysis may prioritize fixed panels in some cases. The results from the HOMER software simulations closely match those of the experimental data, which is that the total presentation error does not exceed 8%, demonstrating the software's effectiveness for optimizing renewable energy systems. This study demonstrates that a comprehensive analysis and optimization of a building's energy sources can significantly reduce costs, lower emissions, and promote the use of renewable energy, particularly solar power.
+C1 [Abd Elsadek, Esraa M.; Abdelbaky Elbatran, Aly. H.] Arab Acad Sci Technol & Maritime Transport, Coll Engn & Technol, Aswan 81511, Egypt.
+   [Kotb, Hossam; Abdel-Khalik, Ayman Samy] Alexandria Univ, Fac Engn, Dept Elect Power & Machines, Alexandria 21544, Egypt.
+   [Aboelmagd, Yasser] Univ Business & Technol, Coll Engn, Jeddah 23435, Saudi Arabia.
+C3 Egyptian Knowledge Bank (EKB); Arab Academy for Science, Technology &
+   Maritime Transport; Egyptian Knowledge Bank (EKB); Alexandria
+   University; University of Business & Technology
+RP Abd Elsadek, EM (corresponding author), Arab Acad Sci Technol & Maritime Transport, Coll Engn & Technol, Aswan 81511, Egypt.; Aboelmagd, Y (corresponding author), Univ Business & Technol, Coll Engn, Jeddah 23435, Saudi Arabia.
+EM esraasadek@egypt.aast.edu; hossam.kotb@alexu.edu.eg;
+   ayman.abdel-khalik@alexu.edu.eg; yasser@ubt.edu.sa; a.elbatran@aast.edu
+RI Abdel-Khalik, Ayman/I-8789-2019; Kotb, Hossam/ISV-0066-2023; Aboelmagd,
+   yasser/LSJ-7375-2024
+OI Abdel-Khalik, Ayman/0000-0001-5162-4954; Elbatran, Aly
+   Hassan/0000-0002-4742-4244
+FU AASTMT Fund [2061]
+FX The authors would like to express their sincere gratitude to Alexandria
+   University and AASTMT for providing assistance and access to data and
+   experimental apparatus for this publication. This project is sponsored
+   by the AASTMT Fund No. 2061.
+CR Abbas A, 2022, ENVIRON SCI POLLUT R, V29, P82559, DOI 10.1007/s11356-022-21560-9
+   Ahmad R, 2019, RENEW SUST ENERG REV, V101, P82, DOI 10.1016/j.rser.2018.10.015
+   Ahmed S, 2022, SUSTAIN ENERGY TECHN, V53, DOI 10.1016/j.seta.2022.102390
+   Al Bartamani Bader K. K., 2021, Journal of Physics: Conference Series, V1812, DOI [10.1088/1742-6596/1812/1/012009, 10.1088/1742-6596/1812/1/012009]
+   Al Wahedi A, 2022, ENERGY, V243, DOI 10.1016/j.energy.2021.123008
+   Ali AIM, 2018, INT J ELEC POWER, V99, P192, DOI 10.1016/j.ijepes.2017.12.029
+   Alshibil AMA, 2023, ENERGY SUSTAIN DEV, V74, P185, DOI 10.1016/j.esd.2023.04.001
+   Awasthi A, 2020, ENERGY REP, V6, P392, DOI 10.1016/j.egyr.2020.02.004
+   Azam MS, 2024, ENERGY, V289, DOI 10.1016/j.energy.2023.129989
+   Bahrami A, 2018, RENEW SUST ENERG REV, V97, P138, DOI 10.1016/j.rser.2018.08.035
+   Belay Kebede Asegid, 2020, Global Energy Interconnection, V3, P398, DOI [10.1016/j.gloei.2020.10.008, 10.1016/j.gloei.2020.10.008]
+   Belhachat F, 2018, RENEW SUST ENERG REV, V92, P513, DOI 10.1016/j.rser.2018.04.094
+   Chiang WM, 2022, ENERGY REP, V8, P910, DOI 10.1016/j.egyr.2022.10.264
+   Dai HB, 2023, SUSTAIN CITIES SOC, V98, DOI 10.1016/j.scs.2023.104801
+   Ding B, 2024, APPL ENERG, V365, DOI 10.1016/j.apenergy.2024.123275
+   El Hammoumi A, 2022, ENERGY REP, V8, P11992, DOI 10.1016/j.egyr.2022.09.054
+   Elahi E, 2024, J ENVIRON MANAGE, V350, DOI 10.1016/j.jenvman.2023.119654
+   Elnajjar HM, 2021, ENERGY REP, V7, P116, DOI 10.1016/j.egyr.2021.08.102
+   Elsheikh AH, 2019, SOL ENERGY, V180, P622, DOI 10.1016/j.solener.2019.01.037
+   Gao P, 2021, J CLEAN PROD, V283, DOI 10.1016/j.jclepro.2020.124655
+   Lopez JMG, 2019, APPL SCI-BASEL, V9, DOI 10.3390/app9214480
+   Hafez AZ, 2018, RENEW SUST ENERG REV, V91, P754, DOI 10.1016/j.rser.2018.03.094
+   Herrando M, 2023, PROG ENERG COMBUST, V97, DOI 10.1016/j.pecs.2023.101072
+   homeren, HOMER help manual
+   Iturriaga E, 2018, ENERGY, V160, P1101, DOI 10.1016/j.energy.2018.07.023
+   Khairi NHM, 2022, SUSTAIN HORIZ, V4, DOI [10.1016/j.horiz.2022.100032, 10.1016/j.horiz.2022.100032]
+   Konneh KV, 2021, IEEE ACCESS, V9, P64393, DOI 10.1109/ACCESS.2021.3075732
+   Kumar A., 2022, INTELLIGENT MANUFACT, P257, DOI [10.1007/978-981-16-6482-3_26, DOI 10.1007/978-981-16-6482-3_26]
+   Kumar A, 2021, Journal of Physics Conference Series, V2062, P012030, DOI [10.1088/1742-6596/2062/1/012030, 10.1088/1742-6596/2062/1/012030, DOI 10.1088/1742-6596/2062/1/012030]
+   Kumar P, 2022, ENERGY, V247, DOI 10.1016/j.energy.2022.123560
+   Li GQ, 2018, ENERGY, V158, P41, DOI 10.1016/j.energy.2018.06.021
+   Li ZN, 2024, CSEE J POWER ENERGY, V10, P504, DOI 10.17775/CSEEJPES.2021.04510
+   Lu W, 2024, Measurement Sensors, V33, P101089, DOI [10.1016/j.measen.2024.101089, 10.1016/j.measen.2024.101089, DOI 10.1016/J.MEASEN.2024.101089]
+   Mahmoud H, 2021, SUSTAIN CITIES SOC, V71, DOI 10.1016/j.scs.2021.102965
+   Mao MX, 2018, T I MEAS CONTROL, V40, P2178, DOI 10.1177/0142331217697374
+   Lameirinhas RMA, 2022, ENERGIES, V15, DOI 10.3390/en15051823
+   Mehmood A, 2023, ENERGY STRATEG REV, V49, DOI 10.1016/j.esr.2023.101126
+   Nathaniel S, 2020, ENVIRON SCI POLLUT R, V27, P14601, DOI 10.1007/s11356-020-08017-7
+   Pyae TS, 2024, ENVIRON POLLUT, V347, DOI 10.1016/j.envpol.2024.123718
+   Razmjoo A, 2021, RENEW ENERG, V164, P46, DOI 10.1016/j.renene.2020.09.042
+   Salameh T, 2020, ENERGY, V190, DOI 10.1016/j.energy.2019.116475
+   Sameera, 2024, RENEW ENERG FOCUS, V49, DOI 10.1016/j.ref.2024.100564
+   Seedahmed Mustafa M. A., 2022, Alexandria Engineering Journal, V61, P6523, DOI 10.1016/j.aej.2021.12.013
+   Seme S, 2020, ENERGIES, V13, DOI 10.3390/en13164224
+   Shahbaz M, 2021, RENEW ENERG, V178, P1370, DOI 10.1016/j.renene.2021.06.121
+   Shahzad MK, 2017, RENEW ENERG, V106, P264, DOI 10.1016/j.renene.2017.01.033
+   Shi LJ, 2024, ENERG CONVERS MANAGE, V311, DOI 10.1016/j.enconman.2024.118534
+   Siecker J, 2017, RENEW SUST ENERG REV, V79, P192, DOI 10.1016/j.rser.2017.05.053
+   Sorrell S, 2020, ENERGY RES SOC SCI, V64, DOI 10.1016/j.erss.2020.101439
+   Svetozarevic B, 2019, NAT ENERGY, V4, P671, DOI 10.1038/s41560-019-0424-0
+   Taghavifar H, 2021, RENEW SUST ENERG REV, V143, DOI 10.1016/j.rser.2021.110877
+   Tajouo GF, 2023, ENERGY STRATEG REV, V48, DOI 10.1016/j.esr.2023.101107
+   Tang HD, 2024, ENERG BUILDINGS, V316, DOI 10.1016/j.enbuild.2024.114350
+   Wasim MS, 2022, ENERGY REP, V8, P4871, DOI 10.1016/j.egyr.2022.03.175
+   Wei JP, 2022, FRONT PUBLIC HEALTH, V10, DOI 10.3389/fpubh.2022.870767
+   Yang H, 2022, CHEMOSPHERE, V307, DOI 10.1016/j.chemosphere.2022.135798
+   Zdyb A, 2020, ENERGIES, V13, DOI 10.3390/en13010196
+NR 57
+TC 16
+Z9 17
+U1 2
+U2 19
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD JUL
+PY 2024
+VL 16
+IS 13
+AR 5315
+DI 10.3390/su16135315
+PG 31
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA YD6W6
+UT WOS:001266598200001
+OA Green Submitted, gold
+DA 2026-11-18
+ER
+
+PT J
+AU Madouros, P
+   Katsigiannis, Y
+   Pompodakis, E
+   Karapidakis, E
+   Stavrakakis, G
+AF Madouros, Panagiotis
+   Katsigiannis, Yiannis
+   Pompodakis, Evangelos
+   Karapidakis, Emmanuel
+   Stavrakakis, George
+TI Study of a University Campus Smart Microgrid That Contains Photovoltaics
+   and Battery Storage with Zero Feed-In Operation
+SO SOLAR
+LA English
+DT Article
+DE smart microgrids; renewable energy; photovoltaics; battery storage; zero
+   feed-in; energy transition; optimization; university campus
+ID PROTECTION
+AB Smart microgrids are localized energy systems that integrate distributed energy resources, such as photovoltaics (PVs) and battery storage, to optimize energy use, enhance reliability, and minimize environmental impacts. This paper investigates the operation of a smart microgrid installed at the Hellenic Mediterranean University (HMU) campus in Heraklion, Crete, Greece. The system, consisting of PVs and battery storage, operates under a zero feed-in scheme, which maximizes on-site self-consumption while preventing electricity exports to the main grid. With increasing PV penetration and growing grid congestion, this scheme is an increasingly relevant strategy for microgrid operations, including university campuses. A properly sized PV-battery microgrid operating under zero feed-in operation can remain financially viable over its lifetime, while additionally it can achieve significant environmental benefits. The study performed at the HMU Campus utilizes measured hourly data of load demand, solar irradiance, and ambient temperature, while PV and battery components were modeled based on real technical specifications. The study evaluates the system using financial and environmental performance metrics, specifically net present value (NPV) and annual greenhouse gas (GHG) emission reductions, complemented by sensitivity analyses for battery technology (lead-carbon and lithium-ion), load demand levels, varying electricity prices, and projected reductions in lithium-ion battery costs over the coming years. The findings indicate that the microgrid can substantially reduce grid electricity consumption, achieving annual GHG emission reductions exceeding 600 tons of CO2. From a financial perspective, the optimal configuration consisting of a 760 kWp PV array paired with a 1250 kWh lead-carbon battery system provides a system autonomy of 46% and achieves an NPV of EUR 1.41 million over a 25-year horizon. Higher load demands and electricity prices increase the NPV of the optimal system, whereas lower load demands enhance the system's autonomy. The anticipated reduction in lithium-ion battery costs over the next 5-10 years is expected to provide improved financial results compared to the base-case scenario. These results highlight the techno-economic viability of zero feed-in microgrids and provide valuable insights for the planning and deployment of similar systems in regions with increasing renewable penetration and grid constraints.
+C1 [Madouros, Panagiotis; Stavrakakis, George] Tech Univ Crete, Sch Elect & Comp Engn, GR-73100 Khania, Greece.
+   [Katsigiannis, Yiannis; Pompodakis, Evangelos; Karapidakis, Emmanuel] Hellen Mediterranean Univ, Dept Elect & Comp Engn, GR-71410 Iraklion, Greece.
+C3 Technical University of Crete; Hellenic Mediterranean University
+RP Katsigiannis, Y (corresponding author), Hellen Mediterranean Univ, Dept Elect & Comp Engn, GR-71410 Iraklion, Greece.
+EM panagiotismadour@gmail.com; katsigiannis@hmu.gr; bobodakis@hotmail.com;
+   karapidakis@hmu.gr; gstavrakakis@tuc.gr
+RI Katsigiannis, Yiannis/AAH-8026-2021; Karapidakis, Emmanuel/LGZ-3907-2024
+FU Hellenic Foundation for Research and Innovation (H.F.R.I.) [03698]
+FX This work was supported by the project "Enhancing resilience of Cretan
+   power system using distributed energy resources (CResDER)" (Proposal ID:
+   03698) financed by the Hellenic Foundation for Research and Innovation
+   (H.F.R.I.) under the Action "2nd Call for H.F.R.I. Research Projects to
+   support Faculty Members and Researchers".
+CR Abd Ul Muqeet H, 2020, IEEE ACCESS, V8, P71378, DOI 10.1109/ACCESS.2020.2987915
+   Alhawsawi EY, 2024, ENERGIES, V17, DOI 10.3390/en17102425
+   Ali A, 2023, ENERGIES, V16, DOI 10.3390/en16041863
+   Alrashed S, 2020, SUSTAIN CITIES SOC, V60, DOI 10.1016/j.scs.2020.102264
+   [Anonymous], PV MAGAZINE
+   [Anonymous], PV MAGAZINE
+   Canada N.R., RETSCREEN CLEAN ENER
+   Chedid R, 2020, ENERGY, V200, DOI 10.1016/j.energy.2020.117510
+   Cole W., 2025, COST PROJECTIONS UTI
+   deddie, HELLENIC ELECTRICITY
+   Elenkova MZ, 2017, 2017 52ND INTERNATIONAL UNIVERSITIES POWER ENGINEERING CONFERENCE (UPEC)
+   Eltamaly AM, 2021, SUSTAINABILITY-BASEL, V13, DOI 10.3390/su13158555
+   Fraunhofer Institute for Solar Energy Systems ISE, 2024, LEVELIZED COST ELECT
+   Gao LZ, 2024, ENERGIES, V17, DOI 10.3390/en17143535
+   Gayatri MTL, 2018, RENEW SUST ENERG REV, V81, P1030, DOI 10.1016/j.rser.2017.08.006
+   Gutierrez-Rojas D, 2021, IEEE T IND INFORM, V17, P1539, DOI 10.1109/TII.2020.3006845
+   Henrique LF, 2023, ELECTR POW SYST RES, V217, DOI 10.1016/j.epsr.2022.109095
+   Hu JF, 2021, RENEW SUST ENERG REV, V136, DOI 10.1016/j.rser.2020.110422
+   Huang YY, 2023, SUSTAIN CITIES SOC, V98, DOI 10.1016/j.scs.2023.104778
+   Huang YY, 2021, ENERGIES, V14, DOI 10.3390/en14112853
+   iHOGA/MHOGA, SIMULATION OPTIMIZAT
+   Independent Power Transmission Operator S.A. (IPTO), MONTHLY ENERGY REPOR
+   Javed H, 2021, ENERGIES, V14, DOI 10.3390/en14248501
+   Kabeyi MJB, 2022, FRONT ENERGY RES, V9, DOI 10.3389/fenrg.2021.743114
+   Keskinis S, 2025, ENERGIES, V18, DOI 10.3390/en18246463
+   Kumar P, 2022, ENERGY SUSTAIN DEV, V69, P41, DOI 10.1016/j.esd.2022.05.008
+   Llaria A, 2011, RENEW ENERG, V36, P2052, DOI 10.1016/j.renene.2011.01.010
+   Markaki Marini, 2023, E3S Web of Conferences, DOI [10.1051/e3sconf/202340401003, 10.1051/e3sconf/202340401003]
+   McEvoy A., 2012, PRACTICAL HDB PHOTOV, V2nd ed.
+   Min-Allah N, 2020, SUSTAIN CITIES SOC, V59, DOI 10.1016/j.scs.2020.102231
+   Narada, BESS SERIES CONTAINE
+   Nasir T, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21217133
+   Norouzi F, 2025, ENERG POLICY, V204, DOI 10.1016/j.enpol.2025.114620
+   Paspatis A, 2024, COMPAT POW ELECTR, DOI 10.1109/CPE-POWERENG60842.2024.10604301
+   Paspatis A, 2022, MATHEMATICS-BASEL, V10, DOI 10.3390/math10071065
+   Pereira L, 2019, IEEE IND ELEC, P4569, DOI 10.1109/IECON.2019.8926657
+   Rabbi MF, 2022, ENERGIES, V15, DOI 10.3390/en15218126
+   Rahman A, 2022, RENEW SUST ENERG REV, V161, DOI 10.1016/j.rser.2022.112279
+   Robyns B., 2019, ELECT ENERGY STORAGE
+   Roumpakias E, 2024, ENERGIES, V17, DOI 10.3390/en17081966
+   School of Electrical and Computer Engineering University of Campinas, 2021, Journal of Electronics and Advanced Electrical Engineering, V1, P21, DOI 10.47890/jeaee/2020/rodolfoquadros/11120009
+   Shahgholian G, 2021, INT T ELECTR ENERGY, V31, DOI 10.1002/2050-7038.12885
+   Singh A, 2019, SMART SCI, V7, P91, DOI 10.1080/23080477.2018.1540380
+   static.longi, LONGI LR5 54HIB PV P
+   Tercan SM, 2022, J ENERGY STORAGE, V51, DOI 10.1016/j.est.2022.104561
+   Thomson M, 2007, IET RENEW POWER GEN, V1, P33, DOI 10.1049/iet-rpg:20060009
+   Tsikalakis AG, 2011, IEEE POW ENER SOC GE
+   ul, HOMER MICROGRID HYBR
+   Urquizo J, 2017, 2017 IEEE SECOND ECUADOR TECHNICAL CHAPTERS MEETING (ETCM)
+   Wang W, 2022, J ENERGY STORAGE, V52, DOI 10.1016/j.est.2022.104812
+   Wang XY, 2025, ELECTR POW SYST RES, V238, DOI 10.1016/j.epsr.2024.111126
+   Zhang L, 2018, J MOD POWER SYST CLE, V6, P1113, DOI 10.1007/s40565-018-0381-9
+NR 52
+TC 1
+Z9 2
+U1 0
+U2 1
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2673-9941
+J9 SOLAR-BASEL
+JI Solar
+PD FEB 3
+PY 2026
+VL 6
+IS 1
+AR 8
+DI 10.3390/solar6010008
+PG 21
+WC Energy & Fuels
+WE Emerging Sources Citation Index (ESCI)
+SC Energy & Fuels
+GA EH4DB
+UT WOS:001701143800001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Zhang, JJ
+   Xu, JJ
+   Wu, Y
+   Xie, TY
+   Bo, LM
+   Li, Z
+AF Zhang, Jiajing
+   Xu, Jinjun
+   Wu, Yao
+   Xie, Tianyu
+   Bo, Liming
+   Li, Zhi
+TI Life cycle assessment of steel-glued laminated bamboo (GluBam) hybrid
+   truss in China
+SO ENERGY AND BUILDINGS
+LA English
+DT Article
+DE Steel-GluBam; Hybrid truss; Life cycle assessment; Carbon emission;
+   Energy consumption; Cost
+ID GREENHOUSE-GAS EMISSIONS; ENERGY EFFICIENCY; BUILDINGS SECTOR;
+   CONSTRUCTION; PERFORMANCE; UNCERTAINTY; BEAMS
+AB Glued Laminated Bamboo (GluBam) has been innovated under the support of modern industrial technology, and this renewable material can drive the development of building structural system in a fashion of low carbon footprint. From the perspective of carbon emission, energy consumption and cost-based economy, this paper presents a comprehensive life cycle assessment (LCA) of steel-GluBam hybrid truss and virtually designed steel truss for a comparison. A steel-GluBam hybrid truss constructed at the Nanjing Tech University is used to carry on this study. The system boundary (i.e., production phase, transportation phase, construction phase, operation phase and disposal phase) of life cycle are fist determined. The mechanical properties of the truss structure are considered as the functional equivalence. The inventory of construction materials and the elements in each phase in the life cycle is compiled from the SimaPro and the available literature/specification. Based on the inventory analysis, the Monte Carlo method is employed to conduct the uncertainty analysis of carbon emission of the truss. The assessment results show that the life cycle carbon emission, energy consumption and cost of the steelGluBam hybrid truss are equal to 4572.5 kgCO2eq, 71.15 GJ and 15626.6 CNY, respectively. The production phase is the largest contributor to the carbon emission, energy consumption and cost, and the following one is the operation phase. Whereas the transportation phase, the construction phase and the disposal phase together contribute to only the small parts of emissions and cost. GluBam has the function of carbon sequestration leading to the reduction of carbon emission and energy consumption in the production phase, and other phases have no advantage on the emissions and cost of GluBam. The 95% confidence interval of life cycle carbon emission based on the Monte Carlo simulation is estimated as [4290,6370] kgCO2eq for the steel-GluBam hybrid truss. With respect to the whole life cycle, using GluBam to replace the steel pipe in the upper chord pole and the diagonal web pole of the truss has a little larger cost but its environmental impact and energy consumption reduce a lot. The railway transportation of GluBam reduces 36.5 kgCO2eq carbon emission, 0.68 GJ energy consumption and 83.7 CNY cost in the life cycle with reference to the road transportation. The steel-GluBam hybrid truss optimized based on the functional unit occurs in the case of reducing the cross-section of steel pipe from 42 mm x 4 mm to 32 mm x 2.5 mm.
+C1 [Zhang, Jiajing; Xu, Jinjun; Wu, Yao; Bo, Liming] Nanjing Tech Univ, Coll Civil Engn, Int Ctr Integrated Protect Res Engn Struct, Nanjing 211816, Peoples R China.
+   [Xie, Tianyu; Bo, Liming] Southeast Univ, Sch Civil Engn, Nanjing 211189, Peoples R China.
+   [Li, Zhi] Zhejiang Univ, Coll Civil Engn & Architecture, Hangzhou 310058, Peoples R China.
+C3 Nanjing Tech University; Southeast University - China; Zhejiang
+   University
+RP Xu, JJ; Wu, Y (corresponding author), Nanjing Tech Univ, Coll Civil Engn, Int Ctr Integrated Protect Res Engn Struct, Nanjing 211816, Peoples R China.; Xie, TY (corresponding author), Southeast Univ, Sch Civil Engn, Nanjing 211189, Peoples R China.
+EM jjxu_concrete@njtech.edu.cn
+RI Li, Zhi/D-3956-2015; 张, 嘉靓/IYJ-2299-2023; /O-8305-2019
+OI Li, Zhi/0000-0001-5385-3101; 
+FU National Key Research and Development Project of China [2019YFD1101001];
+   Basic Science (Natural Science) Research Foundation of Jiangsu Higher
+   Education
+FX This research was under the support of National Key Research and
+   Development Project of China (No: 2019YFD1101001) , Basic Science
+   (Natural Science) Research Foundation of Jiangsu Higher Education
+CR [Anonymous], 2006, ISO 14040 2006 ENV M
+   [Anonymous], 2019, GB/T51366-2019
+   Atmaca A, 2022, J CLEAN PROD, V340, DOI 10.1016/j.jclepro.2022.130691
+   Atmaca A, 2016, INT J LIFE CYCLE ASS, V21, P925, DOI 10.1007/s11367-016-1051-7
+   Atmaca A, 2016, INT J LIFE CYCLE ASS, V21, P831, DOI 10.1007/s11367-016-1050-8
+   Atmaca A, 2016, APPL ENERG, V171, P429, DOI 10.1016/j.apenergy.2016.03.058
+   Atmaca A, 2015, ENERG BUILDINGS, V102, P417, DOI 10.1016/j.enbuild.2015.06.008
+   Atmaca N, 2021, ENERG BUILDINGS, V253, DOI 10.1016/j.enbuild.2021.111507
+   Atmaca N, 2017, BUILD RES INF, V45, P524, DOI 10.1080/09613218.2015.1127116
+   Carrasco EVM, 2021, BIOSYST ENG, V203, P98, DOI 10.1016/j.biosystemseng.2020.12.016
+   Caruso MC, 2022, INT J LIFE CYCLE ASS, V27, P281, DOI 10.1007/s11367-021-02017-6
+   Cole RJ, 1999, BUILD ENVIRON, V34, P335, DOI 10.1016/S0360-1323(98)00020-1
+   Souza HHD, 2021, INT J LIFE CYCLE ASS, V26, P435, DOI 10.1007/s11367-020-01854-1
+   Deresa ST, 2021, ENG STRUCT, V233, DOI 10.1016/j.engstruct.2021.111896
+   Goedkoop M., 2016, Introduction to LCA with SimaPro
+   Hong JK, 2016, J CLEAN PROD, V129, P183, DOI 10.1016/j.jclepro.2016.04.085
+   Khalid H, 2021, INT J LIFE CYCLE ASS, V26, P2355, DOI 10.1007/s11367-021-02000-1
+   Kumar D, 2022, CONSTR BUILD MATER, V348, DOI 10.1016/j.conbuildmat.2022.128691
+   Lan-Cui Liu, 2010, International Journal of Energy and Environment, V1, P161
+   Li Z, 2021, J MATER CIVIL ENG, V33, DOI 10.1061/(ASCE)MT.1943-5533.0003657
+   Li Z, 2019, ADV STRUCT ENG, V22, P535, DOI 10.1177/1369433218794327
+   Li Z, 2022, HOLZFORSCHUNG, V76, P765, DOI 10.1515/hf-2022-0027
+   Li Z, 2019, ENG STRUCT, V201, DOI 10.1016/j.engstruct.2019.109781
+   Lloyd SM, 2007, J IND ECOL, V11, P161, DOI 10.1162/jiec.2007.1136
+   McNeil MA, 2016, ENERG POLICY, V97, P532, DOI 10.1016/j.enpol.2016.07.033
+   Ministry of Housing and Urban-Rural Construction of the People's Republic of China, 2010, Structural analysisStability analysis of latticed shells
+   Quaranta G, 2019, J BUILD ENG, V25, DOI 10.1016/j.jobe.2019.100773
+   Reda M, 2019, THIN WALL STRUCT, V135, P21, DOI 10.1016/j.tws.2018.10.038
+   Restrepo A, 2016, J CLEAN PROD, V126, P563, DOI 10.1016/j.jclepro.2016.02.144
+   Rizan C, 2022, INT J LIFE CYCLE ASS, V27, P780, DOI 10.1007/s11367-022-02064-7
+   Sinha A, 2014, J STRUCT ENG, V140, DOI 10.1061/(ASCE)ST.1943-541X.0000807
+   Williams ED, 2009, J IND ECOL, V13, P928, DOI 10.1111/j.1530-9290.2009.00170.x
+   Wu Y, 2018, ENG STRUCT, V171, P140, DOI 10.1016/j.engstruct.2018.05.086
+   Xiao Y, 2017, CONSTR BUILD MATER, V150, P490, DOI 10.1016/j.conbuildmat.2017.06.005
+   Xiao Y, 2013, CONSTR BUILD MATER, V44, P765, DOI 10.1016/j.conbuildmat.2013.03.087
+   Xiao Y, 2008, MODERN BAMBOO STRUCTURES, P41
+   Xu JJ, 2022, J BUILD ENG, V60, DOI 10.1016/j.jobe.2022.105170
+   Xu XX, 2022, SCI TOTAL ENVIRON, V814, DOI 10.1016/j.scitotenv.2021.152697
+   Zeynalian M, 2018, J CONSTR STEEL RES, V147, P53, DOI 10.1016/j.jcsr.2018.04.002
+   Zhang XC, 2021, J BUILD ENG, V39, DOI 10.1016/j.jobe.2021.102295
+   Zhou N, 2018, NAT ENERGY, V3, P978, DOI 10.1038/s41560-018-0253-6
+   Zhou SC, 2022, J BUILD ENG, V49, DOI 10.1016/j.jobe.2021.103453
+NR 42
+TC 34
+Z9 35
+U1 5
+U2 72
+PU ELSEVIER SCIENCE SA
+PI LAUSANNE
+PA PO BOX 564, 1001 LAUSANNE, SWITZERLAND
+SN 0378-7788
+EI 1872-6178
+J9 ENERG BUILDINGS
+JI Energy Build.
+PD SEP 1
+PY 2023
+VL 294
+AR 113218
+DI 10.1016/j.enbuild.2023.113218
+EA JUN 2023
+PG 17
+WC Construction & Building Technology; Energy & Fuels; Engineering, Civil
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Construction & Building Technology; Energy & Fuels; Engineering
+GA K5KF7
+UT WOS:001016819800001
+DA 2026-11-18
+ER
+
+PT J
+AU Singh, S
+   Pratap, S
+   Govindan, K
+AF Singh, Suneet
+   Pratap, Saurabh
+   Govindan, Kannan
+TI Optimizing maritime freight sustainability through berth allocation and
+   quay crane assignment
+SO MARITIME BUSINESS REVIEW
+LA English
+DT Article
+DE Maritime transport; Carbon emission; Berth allocation; Quay crane
+   assignment; Genetic Algorithm
+ID OPTIMIZATION; EMISSIONS; ALGORITHM
+AB PurposeThis research paper seeks to present a holistic, analytics-driven strategy for making integrated planning decisions regarding the Berth Allocation Problem (BAP) and the Quay Crane Assignment Problem (QCAP) while simultaneously curbing carbon emissions.Design/methodology/approachThe study developed a mathematical model aimed at reducing costs associated with vessel waiting times at anchorage, handling operations and carbon emissions from vessels and quay cranes. To achieve this, two approaches have been employed, namely: Gurobi and Elite Genetic Algorithms.FindingsThe performed numerical study highlighted the optimization solver GUROBI excelled in achieving optimal values with higher computational time, while Elite GA demonstrated superior computational efficiency, providing near-optimal solutions. Notably, Elite Genetic Algorithms offer near-optimal solutions with considerably reduced computation times compared to the Exact Solution Approach, highlighting the trade-off between solution quality and computational efficiency.Research limitations/implicationsThe current study centred around berth allocation and quay crane allocation, while further studies can include other complex maritime processes like storage allocation and yard crane scheduling.Practical implicationsManagers could benefit from utilizing Elite GA as an efficient optimization technique to achieve cost-effective solutions for berth and quay crane allocation problems while ensuring reasonable computational times.Originality/valueThis work examines in detail the complexities of the berth allocation problem and the quay crane assignment problem, the main objectives of which are to minimise the time of a ship's return to the port, known as turnaround time. Additionally, it aims to reduce emissions generated by quay cranes and ships while they remain idle.
+C1 [Singh, Suneet; Pratap, Saurabh] Indian Inst Technol BHU, Dept Mech Engn, Varanasi, India.
+   [Pratap, Saurabh] Indian Inst Technol BHU, Sch Decis Sci & Engn, Varanasi, India.
+   [Govindan, Kannan] Adelaide Business Sch, Fac Arts Business Law & Econ, Adelaide, Australia.
+C3 Indian Institute of Technology System (IIT System); Indian Institute of
+   Technology BHU Varanasi (IIT BHU Varanasi); Indian Institute of
+   Technology System (IIT System); Indian Institute of Technology BHU
+   Varanasi (IIT BHU Varanasi); Adelaide University; University of Adelaide
+RP Pratap, S (corresponding author), Indian Inst Technol BHU, Dept Mech Engn, Varanasi, India.; Pratap, S (corresponding author), Indian Inst Technol BHU, Sch Decis Sci & Engn, Varanasi, India.
+EM suneet445165@gmail.com; s.pratapiitkgp@gmail.com;
+   kannan.govindan@adelaide.edu.au
+RI Pratap, Saurabh/A-6064-2013; govindan, kannan/M-5996-2017
+OI govindan, kannan/0000-0002-6204-1196
+CR Abou Kasm O, 2020, ANN OPER RES, V291, P435, DOI 10.1007/s10479-018-3125-3
+   Agra A, 2022, TRANSPORT RES B-METH, V164, P1, DOI 10.1016/j.trb.2022.07.009
+   Al Samrout M, 2024, COMPUT OPER RES, V161, DOI 10.1016/j.cor.2023.106409
+   Alsalfiti A, 2025, MARIT BUS REV, V10, P76, DOI 10.1108/MABR-04-2024-0030
+   Azevedo AT, 2018, APPL SOFT COMPUT, V65, P495, DOI 10.1016/j.asoc.2018.01.006
+   Bacalhau ET, 2021, EXPERT SYST APPL, V167, DOI 10.1016/j.eswa.2020.114198
+   Chargui K, 2023, OMEGA-INT J MANAGE S, V118, DOI 10.1016/j.omega.2023.102868
+   Chargui K, 2021, TRANSPORT RES E-LOG, V154, DOI 10.1016/j.tre.2021.102449
+   Cho SW, 2021, MARIT ECON LOGIST, V23, P123, DOI 10.1057/s41278-020-00173-4
+   Chu LY, 2024, J MAR SCI ENG, V12, DOI 10.3390/jmse12091541
+   Comer B., 2021, TRANSPORTATION AIR P, DOI [10.1007/978-3-030-59691-0_2, DOI 10.1007/978-3-030-59691-0_2]
+   Cordeau JF, 2005, TRANSPORT SCI, V39, P526, DOI 10.1287/trsc.1050.0120
+   Dettner F, 2023, TRANSPORT RES D-TR E, V119, DOI 10.1016/j.trd.2023.103745
+   El Mekkaoui S, 2023, FLEX SERV MANUF J, V35, P5, DOI 10.1007/s10696-022-09471-w
+   Fazli M, 2019, INT J ENG-IRAN, V32, P1186, DOI 10.5829/ije.2019.32.08b.15
+   GAMS, 2023, GUROBI
+   Goerigk M, 2013, COMPUT OPER RES, V40, P1363, DOI 10.1016/j.cor.2012.08.018
+   Gong HL, 2022, EUR J OPER RES, V297, P496, DOI 10.1016/j.ejor.2021.04.039
+   Goswami R. D., 2023, APPL GENETIC ALGORIT, P1, DOI DOI 10.1007/978-981-99-3428-7_1
+   Holland J.H., 1992, ADAPTATION NATURAL A
+   IMO, 2023, IMOS WORK CUT GHG EM
+   IMO, 2023, FUT FUELS TECHN PROJ
+   Iris Ç, 2019, TRANSPORT RES B-METH, V122, P365, DOI 10.1016/j.trb.2019.02.013
+   Jebari K., 2013, INT J EMERGING SCI, V3, P333, DOI DOI 10.14355/ijes.2013.0305.05
+   Jiang X, 2024, EXPERT SYST APPL, V255, DOI 10.1016/j.eswa.2024.124604
+   Katoch S, 2021, MULTIMED TOOLS APPL, V80, P8091, DOI 10.1007/s11042-020-10139-6
+   Kenan N, 2022, COMPUT IND ENG, V165, DOI 10.1016/j.cie.2021.107734
+   Khan RU, 2023, OCEAN ENG, V284, DOI 10.1016/j.oceaneng.2023.115211
+   Krimi I, 2020, J GLOBAL OPTIM, V78, P349, DOI 10.1007/s10898-020-00884-1
+   Li XM, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12197893
+   Li Y, 2022, IEEE T INTELL TRANSP, V23, P2938, DOI 10.1109/TITS.2020.3023701
+   Lim S, 2019, TRANSPORT RES D-TR E, V72, P47, DOI 10.1016/j.trd.2019.04.009
+   Lin SM, 2023, MARIT POLICY MANAG, V50, P1080, DOI 10.1080/03088839.2022.2047816
+   Liu JG, 2023, COMPUT IND ENG, V183, DOI 10.1016/j.cie.2023.109474
+   Lujan E, 2021, J MAR SCI ENG, V9, DOI 10.3390/jmse9020152
+   Ma XM, 2025, OCEAN COAST MANAGE, V261, DOI 10.1016/j.ocecoaman.2024.107529
+   Malekahmadi A, 2020, COMPUT IND ENG, V147, DOI 10.1016/j.cie.2020.106672
+   Mishra T.K., 2024, MODELING APPL OPERAT, P37
+   Nishimura E, 2001, EUR J OPER RES, V131, P282, DOI 10.1016/S0377-2217(00)00128-4
+   Nishi Tatsushi, 2020, Annals of Operations Research, V286, P391, DOI 10.1007/s10479-017-2715-9
+   Notteboom T, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12041688
+   Pereira MT, 2025, J MAR SCI ENG, V13, DOI 10.3390/jmse13010119
+   Port Skills and Safety, 2019, SIP005 GUIDANCE MOOR
+   Poulsen RT, 2020, TRANSPORT RES D-TR E, V86, DOI 10.1016/j.trd.2020.102460
+   Rahimian E, 2017, EUR J OPER RES, V258, P411, DOI 10.1016/j.ejor.2016.09.030
+   Rodrigues F, 2022, EUR J OPER RES, V303, P501, DOI 10.1016/j.ejor.2021.12.040
+   Rodseth KL, 2018, TRANSPORT RES D-TR E, V59, P385, DOI 10.1016/j.trd.2017.12.015
+   Shen WJ, 2024, OCEAN ENG, V300, DOI 10.1016/j.oceaneng.2024.117439
+   Tan KY, 2023, MATHEMATICS-BASEL, V11, DOI 10.3390/math11040901
+   Tang M, 2022, J MAR SCI ENG, V10, DOI 10.3390/jmse10040495
+   Tang SX, 2022, COMPUT IND ENG, V172, DOI 10.1016/j.cie.2022.108564
+   Veenstra A, 2024, MARIT TRANSPORT RES, V6, DOI 10.1016/j.martra.2024.100109
+   Wang N, 2023, MATHEMATICS-BASEL, V11, DOI 10.3390/math11183955
+   Wang TS, 2020, TRANSPORT SCI, V54, P1307, DOI 10.1287/trsc.2019.0946
+   Wang TS, 2019, INT J SHIP TRANS LOG, V11, P216, DOI 10.1504/IJSTL.2019.099275
+   Wang TS, 2018, TRANSPORT RES B-METH, V117, P18, DOI 10.1016/j.trb.2018.08.012
+   Wang Z, 2024, COMPUT IND ENG, V188, DOI 10.1016/j.cie.2024.109910
+   Xiang X, 2018, COMPUT IND ENG, V126, P196, DOI 10.1016/j.cie.2018.09.033
+   Xu FQ, 2025, OCEAN ENG, V326, DOI 10.1016/j.oceaneng.2025.120843
+   Yu JJ, 2022, TRANSPORT RES E-LOG, V160, DOI 10.1016/j.tre.2022.102651
+   Yu M, 2024, IET COLL INTEL MANUF, V6, DOI 10.1049/cim2.70001
+   Zheng FF, 2019, INT J PROD RES, V57, P3478, DOI 10.1080/00207543.2018.1539265
+   Zheng HX, 2024, OCEAN ENG, V309, DOI 10.1016/j.oceaneng.2024.118430
+   Zis TPV, 2020, TRANSPORT RES D-TR E, V82, DOI 10.1016/j.trd.2020.102316
+NR 64
+TC 4
+Z9 4
+U1 1
+U2 1
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 2397-3757
+EI 2397-3765
+J9 MARIT BUS REV
+JI Marit. Bus. Rev.
+PD MAR 30
+PY 2026
+VL 11
+IS 1
+BP 63
+EP 90
+DI 10.1108/MABR-01-2025-0006
+EA SEP 2025
+PG 28
+WC Business; Management; Transportation
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics; Transportation
+GA FO8NB
+UT WOS:001570272600001
+OA gold
+DA 2026-11-18
+ER
+
+PT J
+AU Pang, YJ
+   Jia, CX
+   Li, WY
+   Meng, WW
+   Yao, LX
+   Zhang, XS
+   Li, JL
+   Huang, ZQ
+   Deng, S
+AF Pang, Yujia
+   Jia, Chenxi
+   Li, Wanyang
+   Meng, Weiwei
+   Yao, Lixin
+   Zhang, Xisheng
+   Li, Jialin
+   Huang, Zhiqiang
+   Deng, Shuai
+TI CO2 adsorption capture for heavy duty trucks: Performance analysis and
+   standardized evaluation
+SO FUEL
+LA English
+DT Article
+DE Mobile Carbon Capture; Heavy duty trucks; Temperature swing adsorption;
+   Vehicle Energy Efficiency Design Index
+ID CARBON-DIOXIDE; OPTIMIZATION; MITIGATION; EMISSIONS; SYSTEM; RATIO
+AB This study centers on curbing carbon emissions from heavy duty trucks (HDT) in operation. A compact Temperature Swing Adsorption (TSA) CO2 capture unit, powered by engine waste heat, is designed. The unit, featuring two parallel adsorption chambers for alternating adsorption and desorption, is tailored to HDT space limits with a three-folded double-layer pipe structure, measuring 860 mm x 800 mm x 600 mm. Using zeolite 13X-APG molecular sieve as a CO2 adsorbent and referencing common internal combustion engine parameters, simulations were performed at an intake temperature of 323.95 degrees C, a target adsorbent temperature during heating stage of 90 degrees C, and an exhaust gas mass flow rate of 0.2354 kg/s, with the exhaust gas composition assumed to be 75 % N2 and 15 % CO2. The results showed that it can process 20 % of HDT exhaust gas, attaining around 86.11 % CO2 recovery and 93.8 % purity. Additionally, a Vehicle Energy Efficiency Design Index (VEEDI) is proposed to gauge CO2 emissions across vehicle types. VEEDI encompasses CO2 emissions, transport workload, and factors like weather and energy efficiency technologies. It also accounts for the CO2 capture unit's impact. Case calculations indicate that the CO2 capture unit can reduce VEEDI from 82.49 to 69.29, underscoring the Mobile Carbon Capture (MCC) technology's emission reduction potential. Amid stringent CO2 reduction policies, VEEDI can guide vehicle design and certification, offering a reference for vehicle environmental performance during operation and a quantifiable metric for emission reduction effects.
+C1 [Pang, Yujia; Jia, Chenxi; Li, Jialin; Deng, Shuai] Tianjin Univ, State Key Lab Engines, Tianjin 300350, Peoples R China.
+   [Pang, Yujia; Jia, Chenxi; Li, Jialin; Deng, Shuai] Int Cooperat Res Ctr Carbon Capture Ultralow Energ, Tianjin 300350, Peoples R China.
+   [Li, Wanyang] Weichai Power CO Ltd, Weifang 261061, Peoples R China.
+   [Meng, Weiwei] North China Municipal Engn Design & Res Inst Co Lt, Tianjin, Peoples R China.
+   [Yao, Lixin] China Automot Technol & Res Ctr Co Ltd, Tianjin 300300, Peoples R China.
+   [Zhang, Xisheng] Tianjin Univ, Key Lab Mech Theory & Equipment Design, Minist Educ, Tianjin 300350, Peoples R China.
+   [Huang, Zhiqiang] Tianjin Univ, Sch Mech Engn, Lab High Speed Aerodynam, Tianjin 300072, Peoples R China.
+C3 Tianjin University; Weichai Power Co., Ltd.; Tianjin University; Tianjin
+   University
+RP Deng, S (corresponding author), Tianjin Univ, State Key Lab Engines, Tianjin 300350, Peoples R China.
+EM sdeng@tju.edu.cn
+RI Deng, Shuai/P-8645-2017; Huang, Zhiqiang/P-9079-2016; Weiwei,
+   Meng/GXG-3310-2022
+OI Deng, Shuai/0000-0002-2365-1944; Jia, Chenxi/0009-0003-7337-8346; 
+FU National Nat-ural Science Foundation of China [52476216, 52306265]; Key
+   Project of Natural Science Funds of Tianjin City [22JCZDJC00540]
+FX The authors are grateful for the support provided by National Nat-ural
+   Science Foundation of China (No. 52476216 and No. 52306265) , Key
+   Project of Natural Science Funds of Tianjin City (22JCZDJC00540) .
+CR Alves PG, 2023, INT J SUSTAIN TRANSP, V17, P711, DOI 10.1080/15568318.2022.2088319
+   Ben-Mansour R, 2016, APPL ENERG, V161, P225, DOI 10.1016/j.apenergy.2015.10.011
+   Boriboonsomsin K, 2024, TRANSPORT RES REC, V2678, P794, DOI 10.1177/03611981231172747
+   Chandrasekaran S, 2023, Springer Handbooks, V1485, P941
+   Chen B, 2020, SOL ENERGY, V209, P628, DOI 10.1016/j.solener.2020.09.017
+   Chen CC, 2024, J MAR SCI TECH-TAIW, V32, DOI 10.51400/2709-6998.2731
+   Chen Jinchun, 2024, 2024 Asia-Pacific Conference on Software Engineering, Social Network Analysis and Intelligent Computing (SSAIC), P332, DOI 10.1109/SSAIC61213.2024.00069
+   consilium, 2025, European Council signs off on stricter CO2 emission standards for heavy-duty vehicles-European Commission
+   D'Ambra L, 2021, SOCIO-ECON PLAN SCI, V75, DOI 10.1016/j.seps.2020.100817
+   Daccord R, 2017, ENRGY PROCED, V129, P740, DOI 10.1016/j.egypro.2017.09.108
+   Dhanraj F, SAE. Techn Pap 2022
+   Dong YP, 2024, ISCIENCE, V27, DOI 10.1016/j.isci.2024.111070
+   Dong YP, 2019, SUSTAINABILITY-BASEL, V11, DOI 10.3390/su11102824
+   Dong ZJ, 2025, NANOMATERIALS-BASEL, V15, DOI 10.3390/nano15050387
+   ec, 2025, Ensuring accuracy: verification of CO2 emissions from heavy-duty vehicles in service-European Commission
+   Faitar C., 2018, Journal of Physics: Conference Series, V1122, DOI [10.1088/1742-6596/1122/1/012013, 10.1088/1742-6596/1122/1/012013]
+   Faridzad A, 2022, Develop Sustain Environ, P25
+   Figari M, 2011, Evaluation of ship efficiency indexes
+   Foytik P, 2015, TRANSPORT RES REC, P119, DOI 10.3141/2503-13
+   García-Mariaca A, 2024, APPL ENERG, V376, DOI 10.1016/j.apenergy.2024.124167
+   García-Mariaca A, 2024, ENERGY, V292, DOI 10.1016/j.energy.2024.130511
+   [葛佳程 Ge Jiacheng], 2024, [全球能源互联网, Journal of Global Energy Interconnection], V7, P662
+   Gülmez Y, 2021, J ETA MARIT SCI, V9, P177, DOI 10.4274/jems.2021.25582
+   Han SJ, 2016, CARBOHYD POLYM, V136, P95, DOI 10.1016/j.carbpol.2015.09.024
+   Hefti M, 2015, MICROPOR MESOPOR MAT, V215, P215, DOI 10.1016/j.micromeso.2015.05.044
+   Ho P, 2018, Emiss Control Sci Technol, V4
+   Holik M, 2019, ENERG CONVERS MANAGE, V188, P333, DOI 10.1016/j.enconman.2019.03.039
+   Hong K.T., 1996, HVACR RES, V2, P27, DOI [10.1080/10789669.1996.10391331, DOI 10.1080/10789669.1996.10391331]
+   Hren DT, 2024, PROCESSES, V12, DOI 10.3390/pr12122843
+   Huang PC, 2024, SUSTAIN ENVIRON RES, V34, DOI 10.1186/s42834-024-00216-y
+   Huang ZX, 2025, SEP PURIF TECHNOL, V364, DOI 10.1016/j.seppur.2025.132581
+   Jo H, 2022, INT J ENV RES PUB HE, V19, DOI 10.3390/ijerph192215314
+   Johnson G, 2021, SAE INT J COMMER VEH, V14, P303, DOI 10.4271/02-14-03-0024
+   Johnson T., 2017, Review of Vehicle Engine Efficiency and Emissions
+   Joshi A, SAE. Techn Pap 2021
+   Kannangara M, 2021, J CLEAN PROD, V317, DOI 10.1016/j.jclepro.2021.128394
+   Khanna N, 2021, SCI REP-UK, V11, DOI 10.1038/s41598-021-99715-w
+   Kim T, 2024, KOREAN J CHEM ENG, V41, P25, DOI 10.1007/s11814-024-00053-0
+   Kowalska K, 2017, ARCH THERMODYN, V38, P191, DOI 10.1515/aoter-2017-0031
+   Li Xin, 2025, The Proceedings of the 19th Annual Conference of China Electrotechnical Society: Volume I Annual Conference of China Electrotechnical Society, ACCES 2024 . Lecture Notes in Electrical Engineering (1308), P439, DOI 10.1007/978-981-96-0897-3_43
+   Lian YH, 2019, INT J GREENH GAS CON, V85, P187, DOI 10.1016/j.ijggc.2019.03.029
+   Liu SV, 2017, INT J ENV RES PUB HE, V14, DOI 10.3390/ijerph14121581
+   Ma ZT, 2023, ENERGY, V263, DOI 10.1016/j.energy.2022.125788
+   Mao S, 2021, Total cost of ownership for heavy trucks in china: battery-electric, fuel cell electric, and diesel trucks
+   Michali M, 2023, LECT N INTELL TRANS, P1501, DOI 10.1007/978-3-031-23721-8_118
+   Pamucar D, 2021, SCI TOTAL ENVIRON, V788, DOI 10.1016/j.scitotenv.2021.147763
+   Payami M, 2025, ENVIRON POLLUT, V373, DOI 10.1016/j.envpol.2025.126061
+   Pérez-López P, 2013, ENERG POLICY, V60, P705, DOI 10.1016/j.enpol.2013.04.075
+   Perugu H, 2019, TRANSPORT RES D-TR E, V68, P150, DOI 10.1016/j.trd.2018.01.031
+   Pezzella G, 2025, CHEM ENG J, V508, DOI 10.1016/j.cej.2025.161168
+   Pezzella G, 2023, CELL REP PHYS SCI, V4, DOI 10.1016/j.xcrp.2023.101467
+   Prats H, 2017, J CO2 UTIL, V21, P261, DOI 10.1016/j.jcou.2017.07.013
+   Quiros DC, 2017, ATMOS ENVIRON, V168, P36, DOI 10.1016/j.atmosenv.2017.08.066
+   Rauca L, 2023, SUSTAINABILITY-BASEL, V15, DOI 10.3390/su151411387
+   Reynolds C, 2020, ENERGY P, V8
+   Roy M, 2022, ENVIRON SCI TECHNOL, V56, P2096, DOI 10.1021/acs.est.1c02052
+   Saafi MA, 2024, Investigating the Future of Road Freight Transport in Europe under different Scenarios: 2024-24-0024
+   Satpute Babasaheb S., 2023, 2023 3rd International Conference on Technological Advancements in Computational Sciences (ICTACS), P511, DOI 10.1109/ICTACS59847.2023.10390183
+   Shen YF, 2025, FUEL, V387, DOI 10.1016/j.fuel.2025.134370
+   Singh B, 2021, Advances in Aerogel Composites For Environmental Remediation, P217, DOI [10.1016/B978-0-12-820732-1.00012-6, DOI 10.1016/B978-0-12-820732-1.00012-6]
+   Smague P, 2021, INT SEM ORC POW SYST
+   [宋晓聪 Song Xiaocong], 2023, [环境科学研究, Research of Environmental Sciences], V36, P2179
+   Su DD, 2022, APPL THERM ENG, V217, DOI 10.1016/j.applthermaleng.2022.119267
+   Suzuki M., 1990, ADSORPTION ENG
+   Ternel C, 2021, TRANSPORT RES D-TR E, V97, DOI 10.1016/j.trd.2021.102897
+   Tian H, 2023, INT J ENERG RES, V2023, DOI 10.1155/2023/8865282
+   Türe Y, 2020, J CLEAN PROD, V247, DOI 10.1016/j.jclepro.2019.119120
+   Twum-Duah NK, 2023, Transportation Research Procedia, V70, P347, DOI [10.1016/j.trpro.2023.11.039, 10.1016/j.trpro.2023.11.039, DOI 10.1016/J.TRPRO.2023.11.039]
+   Tzu FM, 2024, J OPER OCEANOGR, V17, P151, DOI 10.1080/1755876X.2023.2254133
+   Varella RA, 2019, SCI TOTAL ENVIRON, V658, P879, DOI 10.1016/j.scitotenv.2018.12.053
+   Verde M, 2017, APPL THERM ENG, V111, P489, DOI 10.1016/j.applthermaleng.2016.09.099
+   Wang GA, 2024, SEP PURIF TECHNOL, V330, DOI 10.1016/j.seppur.2023.125281
+   Wang Jiacheng, 2023, Electric Power Construction, P33, DOI 10.12204/j.issn.1000-7229.2023.06.004
+   Wang KX, 2022, ONE EARTH, V5, P709, DOI 10.1016/j.oneear.2022.05.013
+   Xiaowei Wang, 2021, 2021 IEEE International Conference on Data Science and Computer Application (ICDSCA), P888, DOI 10.1109/ICDSCA53499.2021.9650209
+   Xu Yuan-yuan, 2024, Huanjing Kexue, V45, P3119, DOI 10.13227/j.hjkx.202305123
+   Yang BR, 2024, J CLEAN PROD, V460, DOI 10.1016/j.jclepro.2024.142569
+   Zacharof N, SAE. Techn Pap 2022
+   Zacharof N, 2025, ATMOS ENVIRON-X, V25, DOI 10.1016/j.aeaoa.2024.100307
+   Zarandi RF, 2019, INT J HYDROGEN ENERG, V44, P30820, DOI 10.1016/j.ijhydene.2019.09.237
+   Zhang M, 2024, CARBON CAPTURE SCI T, V10, DOI 10.1016/j.ccst.2023.100157
+   Zhang Q, 2024, TRANSPORT RES D-TR E, V133, DOI 10.1016/j.trd.2024.104277
+   Zhang WW, 2024, ENVIRON IMPACT ASSES, V109, DOI 10.1016/j.eiar.2024.107618
+   [张志强 ZHANG Zhiqiang], 2008, [地理学报, Acta Geographica Sinica], V63, P693
+   Zhao F, 2024, Journal of Physics: Conference Series, V2826
+   Zhao R, 2019, RENEW SUST ENERG REV, V114, DOI 10.1016/j.rser.2019.109285
+NR 86
+TC 4
+Z9 5
+U1 4
+U2 37
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0016-2361
+EI 1873-7153
+J9 FUEL
+JI Fuel
+PD JAN 15
+PY 2026
+VL 404
+AR 136161
+DI 10.1016/j.fuel.2025.136161
+EA JUL 2025
+PN A
+PG 16
+WC Energy & Fuels; Engineering, Chemical
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels; Engineering
+GA 4SU5S
+UT WOS:001525825400006
+OA Green Submitted
+DA 2026-11-18
+ER
+
+PT J
+AU Silva, GS
+   Waegel, A
+   Kepner, J
+   Evans, G
+   Braham, W
+   Rosenbach, M
+AF Silva, Genevieve S.
+   Waegel, Alex
+   Kepner, Joshua
+   Evans, Greg
+   Braham, William
+   Rosenbach, Misha
+TI Carbon Footprint Analysis of an Outpatient D

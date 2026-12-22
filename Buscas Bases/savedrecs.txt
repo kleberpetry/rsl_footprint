@@ -1,0 +1,1168 @@
+FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Gálvez-Campos, Byron
+   Sosa Escobar, Fabiola
+   de León Alvarado, Andrés
+   Hernández Sosa, Derick
+   Escalante Cantoral, María
+   Castañeda Gramajo, Lucía
+   González Rivera, Fátima
+TI Emisiones de gases de efecto invernadero en un campus universitario de Guatemala: bases para una huella de carbono neutral a 2040
+X1 Greenhouse gas emissions of a university campus in Guatemala: Foundations for a carbon-neutral footprint by 2040
+SO Revista internacional de contaminación ambiental	
+LA Spanish	
+DT research-article	
+DE climate change mitigation; GHG emissions; environmental policy; global warming; Paris Agreement	
+X5 mitigación del cambio climático; emisiones de GEI; política ambiental; calentamiento global; Acuerdo de París	
+AB ABSTRACT In recent years, the impacts of global warming have increased and become more visible through extreme weather phenomena. As part of voluntary commitments under the Paris Agreement, Guatemala pledged in 2021 to reduce 6.09 million tCO2 equivalents by the year 2030. Recognizing itself as a sector that must lead in the design of climate change mitigation strategies, many universities around the world are in the process of establishing baseline emissions and, from there, proposing future scenarios to achieve neutrality in greenhouse gas emissions. That is why the Rafael Landívar University of Guatemala (URL) proposes this research project to establish its baseline greenhouse gas emissions. The emissions calculation methodology follows the guidelines of ISO 14064-1 standard and the Greenhouse Gas Protocol of the World Resources Institute and the World Business Council for Sustainable Development. The spatial boundaries of this research were defined by so-called Scope 1 direct emissions and Scope 2 indirect emissions. In the chosen base year (2019), greenhouse gas emissions reached 2488.16 tCO2 equivalent. The majority of emissions are linked to electricity consumption, followed in descending order by emissions from wastewater treatment, mobile sources, refrigeration and air conditioning equipment, and stationary sources. Based on this research, the Instituto de Investigación en Ciencias Naturales y Tecnología (IARNA) presents initial guidelines for URL to develop climate change mitigation strategies in order to achieve operational neutrality by 2040.	
+X4 RESUMEN En los últimos años, los impactos del calentamiento global han aumentado y se han hecho más visibles a través de fenómenos climáticos extremos. Como parte de los compromisos voluntarios ante el Acuerdo de París, Guatemala se comprometió en 2021 a reducir 6.09 millones de tCO2 equivalentes para el año 2030. Entendiéndose como un sector que debe llevar la batuta en materia de diseño de estrategias de mitigación del cambio climático, muchas universidades alrededor del mundo se encuentran en procesos de establecimiento de líneas de base y, desde ahí, planteando escenarios a futuro para alcanzar la neutralidad en emisiones de gases de efecto invernadero (GEI). Es por esa razón que la Universidad Rafael Landívar de Guatemala (URL) plantea este proyecto de investigación para establecer su línea de base de emisiones de GEI. La metodología de cálculo de emisiones sigue las directrices del estándar ISO 14064-1 y el protocolo de GEI del Instituto Mundial de los Recursos y el Consejo Mundial Empresarial para el Desarrollo Sostenible. Los límites espaciales de esta investigación fueron definidos por las llamadas emisiones directas de alcance 1 e indirectas de alcance 2. En el año de base elegido (2019), las emisiones de GEI alcanzaron 2488.16 tCO2 equivalentes. La mayor parte de las emisiones están vinculadas al consumo de energía eléctrica, seguidas en orden descendente por las emisiones debidas al tratamiento de aguas residuales, fuentes móviles, equipos de refrigeración y aire acondicionado y las fuentes estacionarias. A partir de esta investigación, el Instituto de Investigación en Ciencias Naturales y Tecnología plantea las primeras orientaciones para que la URL trace estrategias de mitigación del cambio climático en aras de alcanzar la neutralidad en sus operaciones al año 2040.	
+C1 [Gálvez-Campos, Byron] Universidad Rafael Landívar, Guatemala.
+   [Sosa Escobar, Fabiola] Universidad Rafael Landívar, Vista Hermosa III, Guatemala.
+   [de León Alvarado, Andrés; Hernández Sosa, Derick; Escalante Cantoral, María; Castañeda Gramajo, Lucía; González Rivera, Fátima] Universidad Rafael Landívar, Guatemala.
+OI Gálvez-Campos, Byron Alejano/0009-0001-7674-7392; Castañeda Gramajo,
+   Lucía María/0009-0002-8445-7843
+CR Cano N, 2023, ENVIRON SCI POLLUT R, V30, P3980, DOI 10.1007/s11356-022-22119-4
+   Castellani V, 2017, J CLEAN PROD, V140, P556, DOI 10.1016/j.jclepro.2016.05.078
+   Djebou Sohoulande., 2016, Environment and Social Psychology, V1, P36, DOI DOI 10.18063/ESP.2016.01.002
+   Herth A, 2022, INT J SUST HIGHER ED, V24, P21, DOI 10.1108/IJSHE-04-2022-0121
+   Kangalawe RYM, 2017, CLIM DEV, V9, P191, DOI 10.1080/17565529.2016.1139487
+   Klein-Banai C, 2013, J CLEAN PROD, V48, P29, DOI 10.1016/j.jclepro.2011.06.004
+   Lamb W F, 2021, Environmental Research Letters, V16
+   Llopis R, 2012, INT J REFRIG, V35, P810, DOI 10.1016/j.ijrefrig.2012.01.001
+   Louis VR, 2016, EUR PHYS J-SPEC TOP, V225, P429, DOI 10.1140/epjst/e2016-60073-9
+   Mendoza-Flores R, 2019, CARBON MANAG, V10, P501, DOI 10.1080/17583004.2019.1642042
+   Ozawa-Meida L, 2013, J CLEAN PROD, V56, P185, DOI 10.1016/j.jclepro.2011.09.028
+   Rockström J, 2009, NATURE, V461, P472, DOI 10.1038/461472a
+   Stoler J, 2021, CURR OPIN ENV SUST, V51, P36, DOI 10.1016/j.cosust.2021.02.008
+   Varón-Hoyos M, 2021, CARBON MANAG, V12, P93, DOI 10.1080/17583004.2021.1876531
+   Vásquez L, 2015, J CLEAN PROD, V108, P924, DOI 10.1016/j.jclepro.2015.06.073
+   Velasco A, 2018, INT J SUST HIGHER ED, V19, P721, DOI 10.1108/IJSHE-04-2017-0054
+NR 26
+TC 0
+Z9 1
+U1 2
+U2 6
+PU Universidad Nacional Autónoma de México, Instituto de Ciencias de la
+   Atmósfera y Cambio Climático
+SN 0188-4999
+PY 2025
+VL 41
+BP 55235
+DI 10.20937/rica.55235
+EC Environmental Sciences
+C2 SciELO Mexico
+SC Environmental Sciences & Ecology
+UT SCIELO:S0188-49992025000100119
+OA gold
+ER
+
+PT J
+AU Oblitas-Romero, Ani Marisol
+   Pérez-Díaz, Anghelly Noella
+   Zúñiga, Candy Lisbeth Ocaña-
+TI Application of the Greenhouse Gas Protocol (GHG Protocol) and the ISO 14064-1: 2006 standard for the estimation of the carbon footprint at the National University of Jaen in 2021
+X1 Aplicación del Protocolo de Gases de Efecto Invernadero (GHG Protocol) y la Norma ISO 14064-1: 2006 para la estimación de la Huella de Carbono (HC) en la Universidad Nacional de Jaén en 2021
+SO DYNA	
+LA English	
+DT research-article	
+DE greenhouse gases; carbon footprint; emission factors	
+X5 gases de efecto invernadero; huella de carbono; factores de emisión	
+AB Abstract The objective of the study is to estimate the Carbon Footprint of the National University of Jaen (UNJ), for the period 2021. The direct Scope 1 (fuel consumption) and indirect Scope 2 (electricity consumption) greenhouse gas (GHG) emissions were calculated from CO2, CH4 and N2O produced in 29 administrative offices of the university campus. The methodology used was proposed by the GHG Protocol and ISO 14064-1:2006. For fuel emission factors, the indicators established by the Intergovernmental Panel on Climate Change (IPCC) were used, and for electrical energy: 1.56E-01 tCO2/MWh, 9.70E-06 tCH4/MWh, 1.20E-06 tN2O/MWh, and specific conversion factors established by the Ministry of the Environment (MINAM) were used. The results show that a total of 29.3937 tCO2eq were emitted, being CO2 the predominant GHG (23.1364 t). Scope 1 contributed 15,6827 tCO2eq, occupying the highest participation with 53.35 %.	
+X4 Resumen El objetivo del estudio es estimar la Huella de Carbono de la Universidad Nacional de Jaén (UNJ), para el periodo 2021. Se calculó las emisiones directas de Alcance 1 (consumo de combustible) e indirectas del Alcance 2 (consumo de energía eléctrica) en gases de efecto invernadero (GEI) a partir de CO2, CH4 y N2O producidos en 29 oficinas administrativas del campus universitario. La metodología utilizada fue propuesta por el GHG Protocol y la Norma ISO 14064-1:2006. Para los factores de emisión de combustible se utilizaron los indicadores establecidos por el Panel Intergubernamental de Cambio Climático (IPCC) y para energía eléctrica: 1.56E-01 tCO2/MWh, 9.70E-06 tCH4/MWh, 1.20E-06 tN2O/MWh, además, se utilizaron factores de conversión específicos establecidos por el Ministerio del Ambiente (MINAM). Los resultados muestran que se emitió un total de 29.3937 tCO2eq, siendo el CO2 el GEI predominante (23.1364 t). El Alcance 1 aporto 15.6827 tCO2eq ocupando la mayor participación con 53.35 %.	
+C1 [Oblitas-Romero, Ani Marisol; Pérez-Díaz, Anghelly Noella] National University of Jaen, Peru.
+   [Zúñiga, Candy Lisbeth Ocaña-] National University of Jaen, Peru.
+CR Arbaiza M., 2020, Revista Stakeholders, V112, P11
+   Helmers E, 2021, ENVIRON SCI EUR, V33, DOI 10.1186/s12302-021-00454-6
+   Kiehle J, 2023, J ENVIRON MANAGE, V329, DOI 10.1016/j.jenvman.2022.117056
+   Malik A, 2018, LANCET PLANET HEALTH, V2, pE27, DOI 10.1016/S2542-5196(17)30180-8
+   Morales-Blas R.E., 2018, Huella de carbono en el alcance 1 y 2, utilizando la metodología del Green House Gas Protocol (GHG Protocol) y la Norma ISO 14064-1:2006, en el Centro de Producción “Productos Unión”
+   Muños-Morales K.L., 2016, Cálculo de la huella de carbono de la Corporación Financiera Nacional. Caso de estudio: oficina principal Quito, 2013
+   Pérez-Ruiz M., 2019, Cálculo de la huella de carbono en la Facultad de Ciencias Forestales y Ambientales de la Universidad Nacional de Ucayali para la elaboración de un plan de carbono neutro
+   Ranganathan J., 2004, Protocolo de gases efecto invernadero: estándar corporativo de contabilidad y reporte, P7
+   Ray RL, 2022, SCI TOTAL ENVIRON, V816, DOI 10.1016/j.scitotenv.2021.151503
+NR 19
+TC 0
+Z9 4
+U1 0
+U2 2
+PU Universidad Nacional de Colombia
+SN 2346-2183
+PD 06
+PY 2023
+VL 90
+IS 226
+BP 90
+EP 97
+DI 10.15446/dyna.v90n226.106038
+EC Engineering, Multidisciplinary
+C2 SciELO Colombia
+SC Engineering
+UT SCIELO:S0012-73532023000200090
+OA gold
+ER
+
+PT J
+AU Bautista, Jesica
+   Sierra, Yineth
+   Bermeo, Juan Felipe
+TI Emisiones de Gases de Efecto Invernadero en las Instituciones de Educación Superior
+X1 Greenhouse Gas Emissions in Higher Education Institutions
+Y1 Emissões de Gases Com Efeito de Estufa em Instituições de Ensino Superior
+SO Producción + Limpia	
+LA Spanish	
+DT research-article	
+DE Corporate carbon footprint; ISO 14064; higher education institutions; greenhouse gasses; CO2 emissions	
+X5 huella de carbono corporativa; ISO 14064; instituciones de educación superior; gases de efecto invernadero; emisiones de CO2	
+Y5 pegada de carbono empresarial; ISO 14064; instituições de ensino superior; gases com efeito de estufa; emissões de CO2	
+AB Abstract Introduction: governments, businesses, and individuals have become increasingly concerned about the increase in greenhouse gas emissions, mostly produced by human activities. In order to mitigate the environmental impact, a series of tools, objectives and agreements have been created for their respective control. One of the tools presented to solve this problem is the carbon footprint, since it allows estimating the CO2 emissions generated to the atmosphere due to personal or organizational activities. Objective: measure the corporate carbon footprint in a Higher Education Institution; to promote corrective actions in the optimization of the use of fossil fuels, energy consumption, paper, among others that allow mitigating its impact; and to generate guidelines so that other Higher Education Institutions can carry out their corporate carbon footprint measurements. As a fundamental axis of training, Higher Education Institutions should be leading entities in the implementation of environmental sustainability strategies. Materials and Methods: the present study is developed in an important Colombian higher education institution, committed to the environment and its respective mitigation of greenhouse gasses, making use of the corporate carbon footprint under the guidelines of the ISO 14064-1/2006 standard. Results: the results show that emission sources classified in scopes 1, 2 and 3 generated 4.76 %, 65.12 % and 30.12 %, respectively of total emissions. Conclusions: scope 2, product of energy use, generates the greatest impact, followed by Scope 3, denominated as other indirect emissions, which in this case are generated by trips made by employees, mostly teaching staff to congresses, research stays, among others. Finally, scope 1 has a low impact on total emissions.	
+X4 Resumen Introducción: los gobiernos, las empresas y las personas han incrementado su preocupación por el aumento en las emisiones de gases de efecto invernadero, producido en su mayor parte por las actividades humanas. Para mitigar el impacto ambiental se han creado una serie de herramientas, objetivos, y acuerdos para su respectivo control. Una de las herramientas que se presenta para dar solución a esta problemática es la huella de carbono, ya que permite estimar las emisiones de CO2 generadas a la atmósfera a causa de actividades a nivel personal u organizacional. Objetivo: el objetivo del presente estudio es medir la huella de carbono corporativa en una Institución de Educación Superior; promover acciones correctivas en la optimización del uso de combustibles fósiles, el consumo de energía, el papel, entre otros que permitan mitigar su impacto; y generar unos lineamientos para que otras Instituciones de educación superior puedan realizar sus mediciones de Huella de carbono corporativa. Como eje fundamental de la formación, las Instituciones de Educación Superior deben ser entidades líderes en la realización de estrategias de sostenibilidad ambiental. Materiales y métodos: el presente estudio se desarrolla en una importante institución de educación superior colombiana, comprometida con el medio ambiente y su respectiva mitigación de gases de efecto invernadero, haciendo uso de la huella de carbono corporativa bajo los lineamientos de la norma ISO 14064-1/2006. Resultados: los resultados muestran que las fuentes de emisión clasificadas en los alcances 1, 2 y 3 generaron el 5,4 %, el 60,6 % y el 34,1 %, respectivamente de las emisiones totales. Conclusiones: el alcance 2, producto del uso de la energía, es el que mayor impacto genera, seguido del alcance 3, denominado como otras emisiones indirectas, que en este caso se generan por los viajes que realizan los empleados, en su mayoría el personal docente a congresos, estancias de investigación, entre otros. Finalmente, el alcance 1, tiene un impacto bajo en las emisiones totales.	
+Y4 Resumo Introdução: governos, empresas e indivíduos têm-se preocupado cada vez mais com o aumento das emissões de gases com efeito de estufa, na sua maioria causados por atividades humanas. A fim de mitigar o impacto ambiental, foi criada uma série de ferramentas, objectivos e acordos para o seu respectivo controlo. Uma das ferramentas apresentadas para fornecer uma solução para este problema é a pegada de carbono, pois permite estimar as emissões de CO2 geradas na atmosfera devido a atividades a nível pessoal ou organizacional. Objectivo: o objectivo deste estudo é medir a pegada de carbono empresarial numa Instituição de Ensino Superior; promover acções correctivas para optimizar a utilização de combustíveis fósseis, consumo de energia, papel, entre outros, a fim de mitigar o seu impacto; e gerar diretrizes para que outras Instituições de Ensino Superior possam realizar as suas medições da pegada de carbono empresarial. Como eixo fundamental da formação, as Instituições de Ensino Superior devem ser líderes na implementação de estratégias de sustentabilidade ambiental. Materiais e métodos: este estudo é realizado numa importante instituição de ensino superior colombiana, comprometida com o ambiente e a respectiva mitigação dos gases com efeito de estufa, fazendo uso da pegada de carbono empresarial sob as directrizes da norma ISO 14064-1/2006. Resultados: os resultados mostram que as fontes de emissão classificadas nos âmbitos 1, 2 e 3 geraram 4,76 %, 65,12% e 30,12 %, respectivamente, do total das emissões. Conclusões: o âmbito 2, produto da utilização de energia, gera o maior impacto, seguido pelo âmbito 3, designado como outras emissões indirectas, que neste caso são geradas pelas viagens efectuadas pelos empregados, na sua maioria pessoal docente a congressos, estadias de investigação, entre outros. Finalmente, o âmbito de aplicação 1 tem um baixo impacto no total de emissões.	
+C1 [Bautista, Jesica] Fundación Universitaria Konrad Lorenz.
+   [Sierra, Yineth] Fundación Universitaria Konrad Lorenz.
+   [Bermeo, Juan Felipe] Fundación Universitaria Konrad Lorenz.
+CR Aroonsrimorakot S, 2013, APCBEE PROC, V5, P175, DOI 10.1016/j.apcbee.2013.05.031
+   Bermeo Juan Felipe, 2018, Environmental Quality Management, V27, P135, DOI [10.1002/tqem.21535, 10.1002/tqem.21535]
+   Gamboa Lozano P. A., 2018, Esteticas Decoloniales
+   Kulkarni SD, 2019, J CLEAN PROD, V231, P633, DOI 10.1016/j.jclepro.2019.05.194
+   Li X., 2015, J CLEAN PROD, V106, P97, DOI DOI 10.1016/J.JCLEPRO.2014.11.084
+   Luo T., 2015, Technical note
+   Ozawa-Meida L, 2013, J CLEAN PROD, V56, P185, DOI 10.1016/j.jclepro.2011.09.028
+   Pandey D, 2011, ENVIRON MONIT ASSESS, V178, P135, DOI 10.1007/s10661-010-1678-y
+   Robinson OJ, 2018, J CLEAN PROD, V172, P4435, DOI 10.1016/j.jclepro.2017.02.147
+   Varón-Hoyos M, 2021, CARBON MANAG, V12, P93, DOI 10.1080/17583004.2021.1876531
+   Yue XL, 2018, ADV CLIM CHANG RES, V9, P243, DOI 10.1016/j.accre.2018.12.003
+   2007, IPCC Fourth Assessment Report
+NR 32
+TC 0
+Z9 2
+U1 0
+U2 2
+PU Corporación Universitaria Lasallista
+SN 1909-0455
+PD 06
+PY 2022
+VL 17
+IS 1
+BP 169
+EP 186
+DI 10.22507/pml.v17n1a10
+EC Environmental Studies
+C2 SciELO Colombia
+SC Environmental Sciences & Ecology
+UT SCIELO:S1909-04552022000100169
+OA gold
+ER
+
+PT J
+AU Milagre, Jocimar Caiafa
+   Mendes, Lucas José
+   Pereira, Rudiney Soares
+   Tabaldi, Luciane Almeri
+TI A review of greenhouse gas emissions and their removal by green areas in Brazilian higher education institutions
+X1 Uma revisão das emissões de gases de efeito estufa e sua remoção por áreas verdes em instituições de ensino superior brasileiras
+SO Engenharia Sanitaria e Ambiental	
+LA English	
+DT review-article	
+DE carbon footprint; urban green spaces; universities; urban forests; carbon compensation	
+Y5 pegada de carbono; espaços verdes urbanos; universidades; florestas urbanas; compensação de carbono	
+AB ABSTRACT Higher education institutions (HEIs) play a crucial role in society by acting as drivers of sustainability in their education, research, and outreach activities. While promoting sustainable practices, their activities also generate environmental impacts, including greenhouse gas (GHG) emissions. An exploratory literature review was conducted to evaluate inventories of GHG emissions and removals at Brazilian HEIs. Data from 12 HEIs that reported emissions using the GHG Protocol methodology between 2010 and 2024 were analyzed. The results showed that the number of HEIs in Brazil that quantified their GHG emissions and removals is very limited. A considerable variation in the scopes and total volumes of emissions was observed, with scope 3 being the main emissions group for many HEIs, primarily due to emissions from commuting to campus. The capacity of HEIs to compensate for their emissions in green areas was limited and showed significant variation. The management of GHG emissions by HEIs can be improved by increasing the inventoried sources, standardizing methodologies, and developing specific reduction strategies for each scope. The adoption of these practices by HEIs may serve as a model for other institutions, amplifying the impact of GHG emission reduction actions across the country.	
+Y4 RESUMO As instituições de ensino superior (HEIs) têm papel crucial na sociedade ao atuarem como impulsionadoras da sustentabilidade em suas atividades de educação, pesquisa e extensão. Ao mesmo tempo que promovem práticas sustentáveis, suas atividades geram impactos ambientais, incluindo emissões de gases de efeito estufa (GEE). Uma revisão de literatura exploratória foi realizada para avaliar inventários de emissões e remoções de GEE em HEIs brasileiras. Dados de 12 HEIs que reportaram emissões pela metodologia GHG Protocol entre 2010 e 2024 foram analisados. Os resultados mostraram que o número de HEIs brasileiras que quantificaram suas emissões e remoções de GEE é muito reduzido. Uma considerável variação nos escopos e volumes totais de emissões foi verificada, sendo o escopo 3 o principal grupo de emissões para muitas HEIs, principalmente em função das emissões resultantes dos deslocamentos residência-campus. A capacidade das HEIs em compensar suas emissões em áreas verdes foi limitada e apresentou grande variação. A gestão das emissões das HEIs pode ser aprimorada com o aumento das fontes inventariadas, padronização de metodologias e elaboração de estratégias de redução específicas para cada escopo. A adoção dessas práticas pode incentivar outras instituições, ampliando o impacto das ações de redução de emissões de GEE no país.	
+C1 [Milagre, Jocimar Caiafa; Mendes, Lucas José] Universidade Federal de Santa Maria, Brazil.
+   [Pereira, Rudiney Soares] Universidade Federal de Santa Maria, Brazil.
+   [Tabaldi, Luciane Almeri] Universidade Federal de Santa Maria, Brazil.
+RI ; Mendes, Lucas José/PII-8178-2026; Mendes, Lucas José/PII-8178-2026;
+   TABALDI, LUCIANE ALMERI/M-7309-2018; Milagre, Jocimar/AAZ-8724-2021
+OI Pereira, Rudiney/0000-0002-9846-4879; Mendes, Lucas
+   José/0000-0002-0446-2259; TABALDI, LUCIANE ALMERI/0000-0002-3644-2543;
+   Milagre, Jocimar/0000-0002-2555-4806
+CR Akbar YK, 2024, COGENT BUS MANAG, V11, DOI 10.1080/23311975.2024.2375404
+   Almas AD, 2016, URBAN FOR URBAN GREE, V17, P54, DOI 10.1016/j.ufug.2016.01.015
+   Alves EBBM, 2020, CARBON MANAG, V11, P499, DOI 10.1080/17583004.2020.1809293
+   AREVALO Luis Alberto, 2002, Metodologia para estimar o estoque de carbono em diferentes sistemas de uso da terra
+   Bailey G, 2016, SUSTAINABILITY-BASEL, V8, DOI 10.3390/su8010080
+   Cano N, 2023, ENVIRON SCI POLLUT R, V30, P3980, DOI 10.1007/s11356-022-22119-4
+   Clabeaux R, 2020, J CLEAN PROD, V273, DOI 10.1016/j.jclepro.2020.122600
+   CRUZ Flávia Alves da, 2013, Inventário de emissões de gases de efeito estufa da Universidade Tecnológica Federal do Paraná - campus Curitiba – sede Central e Ecoville
+   da Silva LA, 2023, SUSTAINABILITY-BASEL, V15, DOI 10.3390/su15054043
+   Carvalho João Paulo Andrade F. de, 2017, Eng. Sanit. Ambient., V22, P591, DOI 10.1590/S1413-41522017155865
+   Ge JJ, 2023, BUILD ENVIRON, V232, DOI 10.1016/j.buildenv.2023.110054
+   Gómez N, 2016, J CLEAN PROD, V138, P119, DOI 10.1016/j.jclepro.2016.06.009
+   Helmers E, 2021, ENVIRON SCI EUR, V33, DOI 10.1186/s12302-021-00454-6
+   Jung J, 2016, CARBON MANAG, V7, P55, DOI 10.1080/17583004.2016.1166426
+   Klein-Banai C, 2013, J CLEAN PROD, V48, P29, DOI 10.1016/j.jclepro.2011.06.004
+   Paredes-Canencio KN, 2024, ENVIRON DEV SUSTAIN, V26, P30239, DOI 10.1007/s10668-024-04596-4
+   Ridhosari B, 2020, J CLEAN PROD, V246, DOI 10.1016/j.jclepro.2019.119172
+   Rocha TD, 2023, ENVIRON DEV, V46, DOI 10.1016/j.envdev.2023.100860
+   Roos N, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12020655
+   Valls-Val K, 2021, CLEAN TECHNOL ENVIR, V23, P2523, DOI 10.1007/s10098-021-02180-2
+   Vetroni Barros Murillo, 2018, Environmental Quality Management, V28, P139, DOI [10.1002/tqem.21578, 10.1002/tqem.21578]
+   2024, Brazil’s NDC: National Determination to contribute and transform
+   2024, Resumo técnico do Censo da Educação Superior 2022
+   2023, AR6 Synthesis Report: Climate Change 2023
+NR 41
+TC 0
+Z9 1
+U1 3
+U2 10
+PU Associação Brasileira de Engenharia Sanitária e Ambiental - ABES
+SN 1809-4457
+PY 2025
+VL 30
+BP e20240105
+DI 10.1590/s1413-415220240105
+EC Water Resources
+C2 SciELO Brazil
+SC Water Resources
+UT SCIELO:S1413-41522025000100211
+OA gold
+ER
+
+PT J
+AU Lobo, A. A. G.
+   Akhtar, H. M. B.
+   Moreno, D. P. S.
+   Cortés, C. F. Alvarez
+   Cumbe, T. A.
+   Péra, T. G.
+   Gameiro, A. H.
+TI Maximizing profits while reducing environmental impacts in silvopastoral systems for Nellore: an idealized, simplified farm-level mathematical model
+X1 Maximizando lucros enquanto reduz impactos ambientais em sistemas silvipastoris para Nelore: um modelo matemático idealizado e simplificado ao nível da fazenda
+SO Brazilian Journal of Biology	
+LA English	
+DT research-article	
+DE ecological sustainability; economic feasibility; GAMS CPLEX®; linear programming; operations research	
+Y5 sustentabilidade ecológica; viabilidade econômica; GAMS CPLEX®; programação linear; pesquisa operacional	
+AB Abstract This study focuses on maximizing profits and reducing environmental impacts in silvopastoral systems for Nellore cattle through an idealized farm-level mathematical model. The research team from various Brazilian universities and institutions aimed to develop a framework using linear programming to optimize resource allocation, integrate different plant and animal species, and minimize costs. The model considers parameters such as plant density, animal nutrition, and greenhouse gas emissions. Results indicate that a well-managed silvopastoral system can significantly improve profitability (R$ 867,712.72) and sequester substantial amounts of CO2 (1,341.39 tons CO2-equivalent). The study highlights the potential of integrated farming systems to enhance economic sustainability while mitigating environmental impacts.	
+Y4 Resumo Este estudo foca em maximizar lucros e reduzir impactos ambientais em sistemas silvipastoris para gado Nelore através de um modelo matemático idealizado ao nível da fazenda. A equipe de pesquisa de várias universidades e instituições brasileiras visou desenvolver um quadro usando programação linear para otimizar a alocação de recursos, integrar diferentes espécies de plantas e animais e minimizar custos. O modelo considera parâmetros como densidade de plantas, nutrição animal e emissões de gases de efeito estufa. Os resultados indicam que um sistema silvipastoril bem gerido pode melhorar significativamente a rentabilidade (R$ 867.712,72) e sequestrar quantidades substanciais de CO2 (1.341,39 toneladas de CO2-equivalente). O estudo destaca o potencial dos sistemas agrícolas integrados para melhorar a sustentabilidade econômica enquanto mitiga os impactos ambientais.	
+C1 [Lobo, A. A. G.] Universidade Federal de São Carlos, Brazil.
+   [Akhtar, H. M. B.] Pakistan Agricultural Research Council, Pakistan.
+   [Moreno, D. P. S.] University of the Llanos, Colombia.
+   [Cortés, C. F. Alvarez] Universidad Cooperativa de Colombia, Colombia.
+   [Cortés, C. F. Alvarez] Universidad Santo Tomás, Colombia.
+   [Cumbe, T. A.] Universidade Zambeze, Moçambique.
+   [Péra, T. G.] Universidade de São Paulo, Brazil.
+   [Gameiro, A. H.] Universidade de São Paulo, Brazil.
+OI Alvarez Cortes, Carlos Francisco/0000-0001-7202-8422
+CR Barbero R.P., 2021, Ciência Animal Brasileira, V22
+   Bonaudo T, 2014, EUR J AGRON, V57, P43, DOI 10.1016/j.eja.2013.09.010
+   BRONSON K.F., 2019, IEEE Technology and Society Magazine, V38, P2
+   Brown Joel R., 2008, Rangelands, V30, P3, DOI 10.2111/1551-501X(2008)30[3:CCARRR]2.0.CO;2
+   Calsavara L.H.F., 2016, Livest Res Rural Dev, V28, P1
+   Chará J, 2017, ADV AGROFOR, V12, P395, DOI 10.1007/978-3-319-69371-2_16
+   Costa S. B. M., 2021, Livestock Science, V252
+   Costa Benedito Marques da, 2004, R. Bras. Zootec., V33, P1969, DOI 10.1590/S1516-35982004000800007
+   Da silva Ricardo Franceli, 2022, Procedia Computer Science, P1325, DOI [10.1016/j.procs.2022.11.312, 10.1016/j.procs.2022.11.312]
+   Eifediyi EK, 2023, INT J RECYCLING ORG, V12, P291, DOI 10.30486/ijrowa.2022.1945769.1377
+   GAMEIRO A.H., 2010, Novos desafios da pesquisa em nutrição e produção animal, P165
+   Gomes FJ, 2022, AGROFOREST SYST, V96, P79, DOI 10.1007/s10457-021-00696-6
+   Havstad KM, 2007, ECOL ECON, V64, P261, DOI 10.1016/j.ecolecon.2007.08.005
+   Herrera AM, 2021, AGROFOREST SYST, V95, P1061, DOI 10.1007/s10457-021-00625-7
+   HÖTZEL M.J., 2022, Meat Science, V192
+   Jama B, 2000, AGROFOREST SYST, V49, P201, DOI 10.1023/A:1006339025728
+   Koutsoyiannis D, 2006, J HYDROL, V322, P25, DOI 10.1016/j.jhydrol.2005.02.030
+   Kul E, 2020, TROP ANIM HEALTH PRO, V52, P159, DOI 10.1007/s11250-019-01996-x
+   Kumar S, 2012, BIORESOURCE TECHNOL, V110, P723, DOI 10.1016/j.biortech.2012.01.142
+   Lal R, 2020, J SOIL WATER CONSERV, V75, p123A, DOI 10.2489/jswc.2020.0620A
+   Madden JC, 2020, ATLA-ALTERN LAB ANIM, V48, P146, DOI 10.1177/0261192920965977
+   Marín-Garzón NA, 2021, GENOMICS, V113, P1386, DOI 10.1016/j.ygeno.2021.02.021
+   Marquez S., 2021, Livest. Res. Rural Dev., V33, P66
+   Marsetyo, 2021, ANIM PROD SCI, V61, P761, DOI 10.1071/AN20297
+   Mauricio RM, 2019, AGROECOSYSTEM DIVERSITY: RECONCILING CONTEMPORARY AGRICULTURE AND ENVIRONMENTAL QUALITY, P287, DOI 10.1016/B978-0-12-811050-8.00018-2
+   Montagnini F, 2013, BOIS FOR TROP, P3
+   Murgueitio E., 2015, Livestock Res Rural Dev, V27, P1
+   Murgueitio E, 2011, FOREST ECOL MANAG, V261, P1654, DOI 10.1016/j.foreco.2010.09.027
+   Odedire J. A., 2014, WORLD J AGR RES, V2, P280, DOI [10.12691/wjar-2-6-6, DOI 10.12691/WJAR-2-6-6]
+   Ogawa S, 2021, AGRICULTURE-BASEL, V11, DOI 10.3390/agriculture11111055
+   Oliveira A. F., 2022, Livestock Science, V262
+   Oliveira V.A.V., 2021, Arq. Bras. Med. Vet. Zootec., V73, P665, DOI 10.1590/1678-4162-12253
+   Opala P. A., 2020, Agricultural Reviews, V41, P256, DOI [10.18805/ag.r-141, 10.18805/ag.R-141]
+   Pagliari P., 2020, Animal Manure: Production, Characteristics, Environmental Concerns, and Management, V67, P1, DOI [DOI 10.2134/ASASPECPUB67.C1, 10.2134/asaspecpub67.c1, 10.2134/ASASPECPUB67.C1]
+   Pahmeyer C, 2020, J DAIRY SCI, V103, P8218, DOI 10.3168/jds.2019-17354
+   Paixão MVS, 2020, Brazilian Journal of Development, V6, P59048, DOI [10.34117/bjdv6n8-354, 10.34117/bjdv6n8-354, DOI 10.34117/BJDV6N8-354]
+   Pazla R, 2021, Advances in Animal and Veterinary Sciences, V9, DOI [10.17582/journal.aavs/2021/9.10.1608.1615, 10.17582/journal.aavs/2021/9.10.1608.1615, DOI 10.17582/JOURNAL.AAVS/2021/9.10.1608.1615]
+   Araújo PPDE, 2022, Archivos de Zootecnia, V71, P46, DOI [10.21071/az.v71i273.5610, 10.21071/az.v71i273.5610, DOI 10.21071/AZ.V71I273.5610]
+   Pierce F. J., 1999, Advances in Agronomy, V67, P1
+   Pingali PL, 2012, P NATL ACAD SCI USA, V109, P12302, DOI 10.1073/pnas.0912953109
+   Portes JV, 2020, LIVEST SCI, V242, DOI 10.1016/j.livsci.2020.104309
+   Reis MM, 2015, Caderno de Ciências Agrárias, V7, P233
+   Resende LD, 2020, AGROFOREST SYST, V94, P893, DOI 10.1007/s10457-019-00460-x
+   Reutlinger A, 2018, BRIT J PHILOS SCI, V69, P1069, DOI 10.1093/bjps/axx005
+   Rhodes CJ, 2017, SCI PROGRESS-UK, V100, P80, DOI 10.3184/003685017X14876775256165
+   Rivera-Acosta Javier, 2023, Rev. Fac. Nac. Agron. Medellín, V76, P10135, DOI [10.15446/rfnam.v76n1.101474, 10.15446/rfnam.v76n1.101474]
+   SANTOS SILVA D. S., 2014, Custos e @gronegocio On line, V10, P317
+   Shaker B, 2021, Computers in Biology and Medicine, V137
+   Silva Eliton de F., 2014, Eng. Agríc., V34, P885, DOI 10.1590/S0100-69162014000500008
+   Silva HW, 2020, V4, P123
+   Sinuany-Stern Z, 2023, EUR J OPER RES, V306, P1069, DOI 10.1016/j.ejor.2022.10.046
+   Smith P, 2014, CLIMATE CHANGE 2014: MITIGATION OF CLIMATE CHANGE, P811
+   Tahuk PK, 2022, Advances in Animal and Veterinary Sciences, V10, DOI [10.17582/journal.aavs/2022/10.6.1339.1349, 10.17582/journal.aavs/2022/10.6.1339.1349, DOI 10.17582/JOURNAL.AAVS/2022/10.6.1339.1349]
+   TROCONIZ JF, 1991, THERIOGENOLOGY, V35, P815, DOI 10.1016/0093-691X(91)90422-A
+   Wolfert S, 2017, AGR SYST, V153, P69, DOI 10.1016/j.agsy.2017.01.023
+   Zavala GR, 2014, STRUCT MULTIDISCIP O, V49, P537, DOI 10.1007/s00158-013-0996-4
+   Zhang NQ, 2002, COMPUT ELECTRON AGR, V36, P113, DOI 10.1016/S0168-1699(02)00096-0
+NR 115
+TC 0
+Z9 0
+U1 0
+U2 0
+PU Instituto Internacional de Ecologia
+SN 1678-4375
+PY 2025
+VL 85
+BP e288557
+DI 10.1590/1519-6984.288557
+EC Biology
+C2 SciELO Brazil
+SC Life Sciences & Biomedicine - Other Topics
+UT SCIELO:S1519-69842025000100339
+OA gold
+ER
+
+PT J
+AU Hernández-Gerónimo, Guadalupe
+   Laines-Canepa, José Ramón
+   Ávila-Lázaro, Israel
+   Solís-Silvan, Rudy
+   Sosa-Olivier, José Aurelio
+TI CÁLCULOS ESTEQUIOMÉTRICOS DE FACTORES DE EMISIÓN PARA ESTIMAR EMISIONES FUGITIVAS DE GASES DE EFECTO INVERNADERO EN UN CENTRO DE ACOPIO DE RESIDUOS SÓLIDOS
+X1 STOICHIOMETRIC CALCULATIONS OF EMISSION FACTORS TO ESTIMATE FUGITIVE GREENHOUSE GASES EMISSIONS OF A SOLID WASTE MANAGEMENT CENTER
+SO Revista internacional de contaminación ambiental	
+LA Spanish	
+DT research-article	
+DE carbon dioxide equivalent; waste management; organic waste; municipal solid waste; university	
+AB ABSTRACT Emission Factors (EF) are representative values which relate the amount of gases released into the atmosphere by the development of an activity, allowing the estimation of emission rates (e.g., in the solid waste generated). The organic fraction of municipal solid waste (OFMSW) requires particular EF. In this study, emissions of carbon dioxide equivalent (CO2e) in a higher education institution (HEI) were estimated. The EFs from OFMSW were obtained based on stoichiometry calculations considering the aerobic and anaerobic decomposition processes. The monitoring of municipal solid waste (MSW) daily generation during 2017 in the HEI and the use of bibliographic EF allowed the calculation of the initial emission rate. The HEI studied has 26 sources of waste generation. It generated 31.05 t/yr of MSW, an average of 146.5 kg/d and a per capita generation of 0.07 kg/d. Eighteen by-products were identified, 13 of them recoverable. Initially, the negative emission was 7617.4 kg CO2e, attributable to 7.08 t of recoverable MSW, and the positive emission was 1178.1 kg CO2e from final disposal. The EFs obtained adjusted the negative final emission to 8153 t CO2e and the positive final emission to 651.3 kg CO2e. Proper management of the MSW generated in work or educational centers allows reducing environmental impacts, recovering raw materials and energy.	
+X4 RESUMEN Los factores de emisión (FE) son valores representativos que relacionan la cantidad de gases liberados a la atmósfera por el desarrollo de una actividad y permiten la estimación de tasas de emisión, por ejemplo en los residuos sólidos generados. La fracción orgánica de los residuos sólidos urbanos (FORSU) requiere FE particulares. En este estudio se estimaron las emisiones de dióxido de carbono equivalente (CO2e) en una institución de educación superior (IES). Los FE de la FORSU fueron obtenidos mediante cálculos estequiométricos considerando los procesos de descomposición aerobia y anaerobia. El monitoreo de la generación diaria de residuos sólidos urbanos (RSU) en 2017 en la IES y el uso de FE bibliográficos permitió el cálculo de la tasa de emisión inicial. La IES estudiada cuenta con 26 fuentes de generación de residuos que generaron 31.05 t/año de RSU, un promedio de 146.5 kg/d y una generación per cápita de 0.07 kg/d. Se identificaron 18 subproductos, de los cuales 13 son valorizables. Inicialmente, la emisión negativa fue de 7617.4 kg CO2e, atribuibles a 7.08 t de RSU valorizables, y la emisión positiva fue de 1178.1 kg CO2e por la disposición final. Los FE obtenidos ajustaron la emisión final negativa a 8153 t CO2e y la emisión final positiva a 651.3 kg CO2e. El manejo adecuado de los RSU generados en centros de trabajo o educativos permite disminuir los impactos ambientales, recuperando materias primas y energía.	
+C1 [Hernández-Gerónimo, Guadalupe; Laines-Canepa, José Ramón; Ávila-Lázaro, Israel; Sosa-Olivier, José Aurelio] Universidad Juárez Autónoma de Tabasco, Mexico.
+   [Solís-Silvan, Rudy] Instituto Tecnológico Superior de Comalcalco, Mexico.
+RI ; SOSA OLIVIER, JOSE AURELIO/AAP-4052-2021
+OI Hernández Gerónimo, Guadalupe/0000-0003-0846-0880; SOSA OLIVIER, JOSE
+   AURELIO/0000-0001-6786-0521
+CR Abeliotis K, 2015, SUSTAIN PROD CONSUMP, V3, P8, DOI 10.1016/j.spc.2015.06.006
+   Adeniran AE, 2017, WASTE MANAGE, V67, P3, DOI 10.1016/j.wasman.2017.05.002
+   [Anonymous], 2008, TECNOL MARCHA
+   Armijo De Vega C., 2006, INGENIERIA-BOGOTA, V10, P13
+   Bogner J, 2007, AR4 CLIMATE CHANGE 2007: MITIGATION OF CLIMATE CHANGE, P585
+   Boyle W. C., 1977, Microbial Energy Conversion (Schlegel, H.G.; Barnea, J. Editors). Proceedings of a Seminar sponsored by the UN Institute for Training and Research (UNITAR) and the Ministry for Research and Technology of the Federal Republic of Germany, Gottingen, 1976., P119
+   Camargo Y., 2009, II Simposio Iberoamericano de Ingeniera de Residuos, P1
+   Castillo Meza Luis Eduardo, 2013, Rev. Fac. ing., V22, P71
+   Chen YC, 2016, WASTE MANAGE, V58, P408, DOI 10.1016/j.wasman.2016.09.007
+   Cucchiella F, 2017, ENERG CONVERS MANAGE, V131, P18, DOI 10.1016/j.enconman.2016.11.012
+   Damgaard A, 2009, WASTE MANAGE RES, V27, P773, DOI 10.1177/0734242X09346838
+   Del Angel M.M., 2017, REV IBEROAMERICANA P, V4, P1
+   Fagnani E, 2017, J CLEAN PROD, V147, P108, DOI 10.1016/j.jclepro.2017.01.080
+   Gallardo A, 2016, WASTE MANAGE, V53, P3, DOI 10.1016/j.wasman.2016.04.013
+   Instituto Nacional de Ecologia y Cambio Climatico (INECC), 2018, Inventario Nacional de Emisiones de Gases y Compuestos de Efecto Invernadero 1990-2015
+   Maldonado L., 2006, Ingenieria, V10, P59
+   Merrild H, 2009, WASTE MANAGE RES, V27, P746, DOI 10.1177/0734242X09348530
+   Ng RS, 2014, J CLEAN PROD, V65, P447, DOI 10.1016/j.jclepro.2013.07.053
+   Ramachandra TV, 2018, RENEW SUST ENERG REV, V82, P1122, DOI 10.1016/j.rser.2017.09.085
+   Robles-Martínez F., 2008, Generación de biogás y lixiviados en los rellenos sanitarios, P115
+   RUIZ MORALES Mariana, 2012, Rev. Int. Contam. Ambient, V28, P93
+   Salmerón Y.A., 2017, Revista Iberoamericana de Ciencias, V4, P64
+   Santley D., 2011, Sierra Leone: Management of Early Stage Petroleum Activities
+   Tchobanoglous G., 1994, Gestion Integral de Residuos Solidos
+   Turner DA, 2015, RESOUR CONSERV RECY, V105, P186, DOI 10.1016/j.resconrec.2015.10.026
+   Universidad de Ciencias y Artes de Chiapas, 2016, Revista Espacio I+D Innovación más Desarrollo, V5, P90, DOI [10.31644/imasd.12.2016.a06, 10.31644/IMASD.12.2016.a06, DOI 10.31644/IMASD.12.2016.A06]
+   Vargas O., 2015, REV IBEROAMERICANA C, V2, P83
+   Vilches R., 2015, Revista de Ciencias de la Vida, V21, P34
+   2020, Inventario de residuos sólidos de la Ciudad de México 2019. Informe, P226
+   2002, Plan de Acción para el Desarrollo Sustentable en las Instituciones de Educación Superior, P35
+   2007, Standard test method for measuring the fastener pull-through resistance of a fiber-reinforced polymer matrix composite: ASTMD 733210 7332M-07
+   2020, Diagnóstico básico para la gestión integral de los residuos, P274
+   2018, Resumen para responsables de políticas. Calentamiento global de 1.5 ºC. Informe especial del IPCC sobre los impactos del calentamiento global de 1.5 ºC con respecto a los niveles preindustriales y las trayectorias correspondientes que deberían seguir las emisiones mundiales de gases de efecto invernadero, en el contexto del reforzamiento de la respuesta mundial a la amenaza del cambio climático, el desarrollo sostenible y los esfuerzos por erradicar la pobreza, P32
+   2004, NOM-083-SEMARNAT-2003, Especificaciones de protección ambiental para la selección del sitio, diseño, construcción, operación, monitoreo, clausura y obras complementarias de un sitio de disposición final de residuos sólidos urbanos y de manejo especial
+   2015, Cambio climático 2014. Mitigación del cambio climático. Resumen para responsables de políticas. Contribución del Grupo de Trabajo III al Quinto Informe de Evaluación del Grupo Intergubernamental de Expertos sobre el Cambio Climático, P33
+   1992, NMX-AA-22-1985. Protección al ambiente. Contaminación del suelo. Residuos sólidos municipales, Selección y Cuantificación de subproductos
+   2018, Secretaría de Medio Ambiente y Recursos Naturales, P53
+   2006, Solid waste management and greenhouse gases: a life-cycle assessment of emissions and sinks
+   1992, NMX-AA-15-1985-Protección al ambiente. Contaminación del suelo. Residuos sólidos municipales. Muestreo. Método de cuarteo
+NR 41
+TC 0
+Z9 2
+U1 1
+U2 5
+PU Universidad Nacional Autónoma de México, Centro de Ciencias de la
+   Atmósfera
+SN 0188-4999
+PY 2022
+VL 38
+BP 54024
+DI 10.20937/rica.54024
+EC Environmental Sciences
+C2 SciELO Mexico
+SC Environmental Sciences & Ecology
+UT SCIELO:S0188-49992022000100106
+OA gold
+ER
+
+PT J
+AU Toé, Lucas Alexandre Franklin
+   Meneguelo, Ana Paula
+   Chaves, Gisele de Lorena Diniz
+TI Environmental Awareness and Public Perception on Carbon Capture and Storage in Brazilian Universities
+X1 Concienciación Ambiental y Percepción Pública Sobre la Captura y Almacenamiento de Carbono en las Universidades Brasileñas
+Y1 Consciência Ambiental e Percepção Pública sobre a Captura e Armazenamento de Carbono em Universidades Brasileiras
+SO Ambiente & Sociedade	
+LA English	
+DT research-article	
+DE CCS; Carbon Dioxide; Greenhouse Gases; Public Perception; Federal University	
+X5 CCS; Dióxido de carbono; Gases de invernadero; Percepción pública; Universidad Federal	
+Y5 CCS; Dióxido de Carbono; Gases do Efeito Estufa; Percepção Pública; Universidade Federal	
+AB Abstract Carbon Capture and Storage (CCS) is a possible alternative in the effort to reduce GHG emissions on the planet. Despite this, the success of a new technology does not depend solely on technical engineering concepts, it also involves social factors, such as public acceptance. The objective of this research was to analyze the public perception about CCS technology, relating it to the environmental awareness of this public, in the context of climate change. To obtain the data, a questionnaire elaborated in federal universities in the southeastern region of Brazil was applied, answered by 671 individuals, including students and professors working in the studied universities. The results point to a low knowledge about the technology, with a majority favorable to its acceptance. In addition, a relationship was found between those concerned about climate change and those who accept the CCS, also showing that greater knowledge about the technology can influence its acceptance.	
+X4 Resumen La Captura y Almacenamiento de Carbono (CCS) es una posible alternativa en el esfuerzo por reducir las emisiones de GEI en el planeta. A pesar de esto, el éxito de una nueva tecnología no depende únicamente de conceptos de ingeniería técnica, también involucra factores sociales, como la aceptación del público. El objetivo de esta investigación fue analizar la percepción del público sobre la tecnología CCS, relacionándola con la conciencia ambiental de este público, en el contexto del cambio climático. Para obtener los datos, se aplicó un cuestionario elaborado en universidades federales de la región sureste de Brasil, respondido por 671 personas, entre estudiantes y profesores que actúan en las universidades estudiadas. Los resultados apuntan a un bajo conocimiento sobre la tecnología, con una mayoría favorable a su aceptación. Además, se encontró una relación entre los preocupados por el cambio climático y los que aceptan la CCS.	
+Y4 Resumo A Captura e Armazenamento de Carbono (CCS) se insere como uma possível alternativa no esforço de reduzir as emissões de GEE no planeta. Apesar disso, o sucesso de uma nova tecnologia não depende unicamente de conceitos técnicos de engenharia, envolve, também, fatores sociais, como a aceitação do público. O objetivo desta pesquisa foi analisar a percepção pública acerca da tecnologia de CCS, relacionando-a com a consciência ambiental, deste público, no âmbito das mudanças climáticas. Para a obtenção dosJUI dados, aplicou-se um questionário elaborado em universidades federais da região sudeste brasileira, respondido por 671 indivíduos, entre alunos e professores atuantes nas universidades estudadas. Os resultados apontam para um baixo conhecimento acerca da tecnologia, porém, com maioria favorável à sua aceitação. Além disso, constatou-se relação entre os preocupados com as mudanças climáticas e os que aceitam a CCS, mostrando, também, que um maior conhecimento acerca da tecnologia pode influenciar em sua aceitação.	
+C1 [Toé, Lucas Alexandre Franklin] Federal University of Espírito Santo, Brasil.
+   [Meneguelo, Ana Paula] Federal University of Espírito Santo, Brasil.
+   [Chaves, Gisele de Lorena Diniz] Federal University of Santa Catarina, Brasil.
+CR Ampomah W, 2017, APPL ENERG, V195, P80, DOI 10.1016/j.apenergy.2017.03.017
+   Barros HR, 2016, GEOUSP Espaço e Tempo (Online), V20, P160, DOI [10.11606/issn.2179-0892.geousp.2016.97783, 10.11606/issn.2179-0892.geousp.2016.97783BEZERRA, A.E., DOI 10.11606/ISSN.2179-0892.GEOUSP.2016.97783BEZERRA,A.E, 10.11606/issn.2179-0892.geousp.2016.97783, DOI 10.11606/ISSN.2179-0892.GEOUSP.2016.97783]
+   Boyd AD, 2017, INT J GREENH GAS CON, V67, P1, DOI 10.1016/j.ijggc.2017.10.010
+   Braun C, 2017, RISK ANAL, V37, P2264, DOI 10.1111/risa.12793
+   CORTESE T. T. P, 2013, Mudanças climáticas na cidade de São Paulo: avaliação da política pública municipal
+   Kemerich PDD, 2016, REV ELECTRON GEST ED, V20, P241
+   Duan HX, 2010, ENERG POLICY, V38, P5281, DOI 10.1016/j.enpol.2010.05.040
+   Gil AC, 2008, Como elaborar projetos de pesquisa
+   Gough C, 2014, ENERG POLICY, V70, P106, DOI 10.1016/j.enpol.2014.03.039
+   Guo YQ, 2019, INT J GREENH GAS CON, V84, P54, DOI 10.1016/j.ijggc.2019.02.021
+   Kauark FS, 2010, Metodologia da pesquisa: um guia prático
+   Lima PR, 2021, INT J GREENH GAS CON, V111, DOI 10.1016/j.ijggc.2021.103467
+   Markus KA, 2012, THEOR PSYCHOL, V22, P452, DOI 10.1177/0959354310381155
+   Marôco J., 2018, Análise estatística com o spss statistics
+   MIGUEL J, 2020, Negacionismo climático no Brasil
+   MILLER DC, 2002, HDB RES DES SOC MEAS
+   Moreira JR, 2016, APPL ENERG, V179, P55, DOI 10.1016/j.apenergy.2016.06.044
+   Morettin P A., 2010, Estatistica Basica
+   NASCIMENTO R. L, 2017, Energia solar no Brasil: situação e perspectivas
+   Pianta S, 2021, ENERG POLICY, V151, DOI 10.1016/j.enpol.2021.112149
+   Saito A, 2019, INT J GREENH GAS CON, V84, P121, DOI 10.1016/j.ijggc.2019.02.014
+   Santini R., 2022, Liinc em Revista, V18
+   Shaw R, 2022, CARBON CAPTURE SCI T, V2, DOI 10.1016/j.ccst.2022.100036
+   Siegel S., 2006, Estatística não-paramétrica para ciência do comportamento
+   UNTERSTELL N., 2022, NDC do Brasil: Avaliação da atualização submetida à UNFCCC em 2022
+   Yang L, 2016, ENERGY, V96, P69, DOI 10.1016/j.energy.2015.12.044
+   Zhang SL, 2018, ENERG POLICY, V116, P299, DOI 10.1016/j.enpol.2018.02.025
+   2020, Censo da Educação Superior
+   2022, Lei n° 14.300, de 6 de Janeiro de 2022
+   2022, Mudanças climáticas na percepção dos brasileiros
+NR 38
+TC 0
+Z9 0
+U1 1
+U2 2
+PU ANPPAS - Revista Ambiente e Sociedade
+SN 1809-4422
+PY 2024
+VL 27
+BP e00068
+DI 10.1590/1809-4422asoc00681vu27l5oa
+EC Environmental Studies
+C2 SciELO Brazil
+SC Environmental Sciences & Ecology
+UT SCIELO:S1414-753X2024000100333
+OA gold
+ER
+
+PT J
+AU Morejón-Mesa, Yanoy
+   Vizcay-Villafranca, Darielis
+   Pelegrín-Rodríguez, Ramón
+TI Determination of the Potential of Solar Energy as a Renewable Source for a Swine Center
+X1 Determinación del potencial de la energía solar como fuente renovable para un Centro Porcino
+SO Revista Ciencias Técnicas Agropecuarias	
+LA English	
+DT research-article	
+DE Photovoltaic Solar Energy; Thermal Solar Energy; Pig Production; Economic-Energetic Feasibility; Environment Impact	
+X5 energía solar fotovoltaica; energía solar térmica; producción porcina; factibilidad económico-energética; impacto ambiental	
+AB ABSTRACT The present investigation is oriented to determine the potential of solar energy as a renewable source for a swine center established in the "El Guayabal" University Farm, belonging to the Agrarian University of Havana, Cuba. For this, the number of animals is considered, as well as the movement of the herd, which would make it possible to determine the energy demand, based on the diagnosis of the energy carriers existing in the scenario. Among the main results obtained, it was evidenced that for the existing conditions, it is pertinent to introduce photovoltaic solar energy technology as a renewable source for driving the electric motor of the mill, the water pump and lighting, which implies an initial investment of 645 500 peso (25 820 USD). On the other hand, the introduction of a solar heater is viable, for the sanitation actions of the workers of the pig center, with the budget required for the acquisition of this technology being 9 650 peso (386 USD). The introduction of both technologies contributes directly to caring for the environment by stopping the emission of CO2 and other greenhouse gases into the atmosphere and its corresponding negative impact on the environment. Finally, it is evident that, with only the commercialization of the pigs to the carcass of the first group, the total amount required for the acquisition of the photovoltaic system and the solar heater is recovered and it is possible to obtain a benefit that amounts to 478 850 pesos (19 154 USD), this element demonstrates the economic feasibility of this investment.	
+X4 RESUMEN La presente investigación se orienta en determinar el potencial de la energia solar como fuente renovable para un centro porcino establecido en la Granja Universitaria “El Guayabal”, perteneciente a la Universidad Agraria de la Habana, Cuba. Para ello se considera la cantidad de animales, así como el movimiento de rebaño, lo cual posibilitaría determinar la demanda energética, sobre el diagnostico de los portadores energéticos existentes en el escenario. Entre los principales resultados obtenidos, se evidenció que para las condiciones existentes, resulta pertinente introducir la tecnología de energía solar fotovoltaica como fuente renovable para el accionamiento del motor eléctrico del molino, la bomba de agua y el alumbrado, lo cual supone una inversión inicial de 645 500 peso (25 820 USD), por otro lado resulta viable la introducción de un calentador solar, para las acciones de higienización de los trabajadores del centro porcino, siendo el presupuesto requerido para la adquisición de esta tecnología de 9 650 peso (386 USD), la introducción de ambas tecnologías contribuye directamente al cuidado del medio ambiente al dejarse de emitir CO2 y otros gases de efecto invernadero a la atmósfera y por correspondiente su impacto negativo al medio ambiente. Finalmente, se evidencia que, con solo con la comercialización de los cerdos a la canal del primer lote, se recupera el monto total requerido para la adquisición del sistema fotovoltaico y del calentador solar y es posible obtener un beneficio que asciende a 478 850 peso (19 154 USD), este elemento demuestra la factibilidad económica de esta inversión.	
+C1 [Morejón-Mesa, Yanoy; Vizcay-Villafranca, Darielis; Pelegrín-Rodríguez, Ramón] Universidad Agraria de La Habana, Cuba.
+CR Bazen EF, 2009, RENEW ENERG, V34, P748, DOI 10.1016/j.renene.2008.04.003
+   Bazilian M, 2013, RENEW ENERG, V53, P329, DOI 10.1016/j.renene.2012.11.029
+   Smyth M, 2012, J CLEAN PROD, V31, P22, DOI 10.1016/j.jclepro.2012.02.019
+   Talavera DL, 2010, RENEW ENERG, V35, P101, DOI 10.1016/j.renene.2009.07.006
+   2011, Guía práctica para el cálculo de emisiones de gases de efecto invernadero (GEI)
+NR 17
+TC 0
+Z9 0
+U1 0
+U2 0
+PU Universidad Agraria de La Habana
+SN 2071-0054
+PD 12
+PY 2023
+VL 32
+IS 4
+BP e08
+EC Agricultural Engineering
+C2 SciELO Cuba
+SC Agriculture
+UT SCIELO:S2071-00542023000400008
+OA gold
+ER
+
+PT J
+AU Martínez Ruíz, Alberto
+   Maroño Boedo, María Jesús
+   Guereca Gala, Ane
+   Escontrela Rodríguez, Blanca Anuncia
+   Bergese, Sergio D
+TI Emisiones Zero. Una responsabilidad compartida. Proyecto captura de gases y reciclado en el Hospital Universitario de Cruces
+X1 Zero Emissions. A shared responsibility. Gas capture and recycling project at the Cruces University Hospital (Spain)
+SO Revista Española de Salud Pública	
+LA Spanish	
+DT research-article	
+DE Anesthetic gases; Zero emissions; Climate change	
+X5 Gases anestésicos; Cero emisiones; Cambio climático	
+AB ABSTRACT Background: The use of volatile anesthetics plays an important role in the production of greenhouse gases and other environmental pollutants that negatively affect global health. Programs to reduce anesthesia contaminants have been shown to be effective and reduce costs. For this reason, we conducted a study to implementing a Zero Emissions Program for zero carbon dioxide emissions derived from anesthetic gases used in the operating room, as recommended by the Green Deal of the European Union by 2030 and be climate neutral in 2050, maintaining satisfaction and current clinical results. Methods: A Zero Emissions Program was implemented within the Zero safety programs of the Cruces University Hospital in order to produce zero emissions of carbon dioxide derived from the anesthetic gases used in the operating rooms. The contribution of anesthetic gases to carbon dioxide production before and after implementation of program was determined. Data analysis was conducted descriptively to analyze program effectiveness. Results: The implementation of a Zero Emissions Program allowed us to achieve a reduction in emissions to zero. Conclusions: Anesthesiologists must understand that minimizing our harmful impact on environmental health sustainability is not only desirable, but ethically necessary. A way to contribute to this ethical responsibility is Zero Emissions Programs which are effective in reducing emissions to zero, probably improving our impact on planet health.	
+X4 RESUMEN Fundamentos: El uso de anestésicos volátiles juega un papel importante en la producción de gases de efecto invernadero y otros contaminantes ambientales que afectan negativamente a la salud mundial. Se ha demostrado que los programas para reducir los contaminantes de la anestesia en el medio ambiente son eficaces y también reducen los costes. Por este motivo nos planteamos como objetivo implementar un Programa de Emisiones Zero para producir cero emisiones de dióxido de carbono derivados de los gases anestésicos utilizados en el quirófano, como recomienda el Pacto Verde de la Unión Europea, para 2030 y ser climáticamente neutros en 2050, manteniendo la satisfacción y los resultados clínicos actuales. Métodos: Se implementó un Programa de Emisiones Zero dentro de los programas Zero de seguridad del Hospital Universitario de Cruces (Barakaldo) con la finalidad de producir cero emisiones de dióxido de carbono derivado de los gases anestésicos utilizados en los quirófanos. Se determinó la contribución de los gases anestésicos a la producción de dióxido de carbono previo y posterior a la implementación del programa. El análisis de los datos se llevó a cabo de forma descriptiva para analizar la efectividad del programa. Resultados: La implementación de un Programa de Emisiones de Zero nos permitió conseguir una disminución de las emisiones a cero. Conclusiones: Los anestesiólogos debemos comprender que minimizar nuestro impacto nocivo en la sostenibilidad de la salud ambiental no es solo deseable, sino éticamente necesario. Una de las formas de contribuir con esta responsabilidad ética es con la implementación de Programas de Emisiones Zero que son eficaces en la reducción a cero de estas emisiones con lo que mejoraremos nuestro impacto en la salud del planeta.	
+C1 [Martínez Ruíz, Alberto; Maroño Boedo, María Jesús; Guereca Gala, Ane] Hospital Universitario de Cruces, Spain.
+   [Martínez Ruíz, Alberto] Universidad del País Vasco, Spain.
+   [Escontrela Rodríguez, Blanca Anuncia] Hospital Universitario Infanta Leonor, Spain.
+   [Escontrela Rodríguez, Blanca Anuncia] Hospital de Emergencias Isabel Zendal, Spain.
+   [Bergese, Sergio D] Universidad Stony Brook, United States of America.
+CR Andersen MPS, 2012, J PHYS CHEM A, V116, P5806, DOI 10.1021/jp2077598
+   Barrick BP, 2018, ASA Monitor, V82, P12, DOI [10.1097/01.asm.0001076784.63544.3c, 10.1097/01.ASM.0001076784.63544.3c, DOI 10.1097/01.ASM.0001076784.63544.3C]
+   Charlesworth M, 2017, LANCET PLANET HEALTH, V1, pE216, DOI 10.1016/S2542-5196(17)30040-2
+   González-Rodríguez R, 2014, REV ESP ANEST REANIM, V61, P133, DOI 10.1016/j.redar.2013.11.011
+   Gordon Diane, 2020, Anesthesiol Clin, V38, P679, DOI [10.1016/j.anclin.2020.06.006, 10.1016/j.anclin.2020.06.006]
+   McGain F, 2020, BRIT J ANAESTH, V125, P680, DOI 10.1016/j.bja.2020.06.055
+   Özelsel TJP, 2019, CAN J ANESTH, V66, P1291, DOI 10.1007/s12630-019-01385-w
+   Romanello M, 2021, LANCET, V398, P1619, DOI [10.1016/S0140-6736(21)01787-6, 10.1016/S0140-6736(23)01859-7]
+   Ryan SM, 2010, ANESTH ANALG, V111, P92, DOI 10.1213/ANE.0b013e3181e058d7
+   Seglenieks R, 2022, BRIT J ANAESTH, V128, pE32, DOI 10.1016/j.bja.2021.10.021
+   Sherman JD, 2021, BRIT J ANAESTH, V126, pE193, DOI 10.1016/j.bja.2020.12.025
+   Van Norman GA, 2020, CURR OPIN ANESTHESIO, V33, P577, DOI 10.1097/ACO.0000000000000887
+   Varughese S, 2021, ANESTH ANALG, V133, P826, DOI 10.1213/ANE.0000000000005504
+   Velders GJM, 2012, SCIENCE, V335, P922, DOI 10.1126/science.1216414
+   Vollmer MK, 2015, GEOPHYS RES LETT, V42, P1606, DOI 10.1002/2014GL062785
+   Yasny Jeffrey S, 2012, Anesth Prog, V59, P154, DOI 10.2344/0003-3006-59.4.154
+NR 26
+TC 0
+Z9 0
+U1 0
+U2 0
+PU Ministerio de Sanidad
+SN 2173-9110
+PY 2023
+VL 97
+BP e202301001
+EC Demography; Health Care Sciences & Services; Health Policy & Services;
+   Infectious Diseases; Public, Environmental & Occupational Health;
+   Sociology
+C2 SciELO Spain
+SC Demography; Health Care Sciences & Services; Infectious Diseases;
+   Public, Environmental & Occupational Health; Sociology
+UT SCIELO:S1135-57272023000100160
+OA gold
+ER
+
+PT J
+AU Gómez-Herrera, Santiago
+   Córdoba-Diaz, Yuly Alexandra
+   Morales-Pabón, Diana Carolina
+   Leonel, Hugo Ferney
+TI Methane degradation in biotrickling filters: Recyclable materials as a support medium
+X1 Degradación de metano en biofiltros percoladores: materiales reciclables como medio de soporte
+SO Revista de Ciencias Agrícolas	
+LA English	
+DT research-article	
+DE air pollution; biofiltration; filter bed; recycled packaging; removal efficiency; specific removal capacity	
+X5 biofiltración; capacidad de eliminación específica; contaminación atmosférica; eficiencia de remoción; empaque reciclado; lecho filtrante	
+AB ABSTRACT Biofiltration is an alternative method for reducing methane, a greenhouse gas with public health risks and climate impacts. However, its feasibility is often limited by the high costs of organic beds and inadequate surface area. This study evaluated the removal efficiency and specific methane removal capacity of biotrickling filters (BTFs). In the air quality laboratory of the Universidad de Nariño, methane was diluted to a concentration of 4% in two BTFs with recycled material (polyethylene terephthalate - BTF1 and expanded polystyrene - BTF2) and inoculated with a methanotrophic microbial consortium. The reactors were operated in parallel for 24 hours per day with countercurrent flow under controlled conditions (25°C, 10 psi, neutral pH), TRLV of 31 min, and a flow rate of 6 L h-1 with a concentration of ~2000 ppmv. BTF1 achieved a maximum removal efficiency (RE) of 75%, higher than BTF2’s 60%, likely due to the greater external specific area of PET. BTF1 and BTF2 showed a positive influence of temperature and humidity on RE, while pH had an opposite effect. However, BTF2 exhibited a higher specific removal capacity (SRC) due to its superior surface properties, though its performance was limited by filter bed compactation. In conclusion, BTFs using these two materials as support media demonstrate biological efficiency in methane removal, highlighting their potential for treating methane emissions from the anaerobic decomposition of organic matter in agricultural activities.	
+X4 RESUMEN La biofiltración es un método alternativo para reducir el metano, un gas de efecto invernadero con riesgos para la salud pública e impactos climáticos. Su viabilidad se ve limitada por los elevados costos del uso de los lechos orgánicos y un área superficial inadecuada. Este estudio evaluó la eficiencia de remoción (ER) y la capacidad de eliminación específica de metano (CER) a través de biofiltros percoladores (BTFs). En el laboratorio de calidad de aire de la Universidad de Nariño, se diluyó el metano a una concentración del 4%, en dos BTFs con material reciclado (tereftalato de polietileno - BTF1 y poliestireno expandido - BTF2), inoculados con un consorcio microbiano metanotrófico. Los reactores operaron en paralelo durante 24 h.d-1, con flujo contracorriente y bajo condiciones controladas (25°C, 10 psi, pH neutro), TRLV de 31 min y un caudal de 6 L.h-1 con concentración de entrada de ~2000 ppmv. El BTF1 alcanzó una ER máxima del 75%, superior al 60% del BTF2, atribuida posiblemente a la mayor área superficial específica externa del PET. En ambos BTF, la temperatura y humedad influyeron positivamente en la ER, mientras el pH tuvo un efecto contrario. Sin embargo, el BTF2 mostró mayor CER, atribuida a sus propiedades superficiales superiores, aunque su desempeño se vio limitado por compactación del lecho. En conclusión, los BTF que emplean estos materiales como medio de soporte muestran una alta eficiencia biológica en la degradación del metano, lo que resalta su potencial para el tratamiento de emisiones generadas por la descomposición anaeróbica de materia orgánica en actividades del sector agropecuario.	
+C1 [Gómez-Herrera, Santiago] Universidad de Nariño, Colombia.
+   [Córdoba-Diaz, Yuly Alexandra] Universidad de Nariño, Colombia.
+   [Morales-Pabón, Diana Carolina] Universidad de Nariño, Colombia.
+   [Leonel, Hugo Ferney] Universidad de Nariño, Colombia.
+OI Morales Pabón, Diana Carolina/0000-0003-4552-074X; Leonel, Hugo
+   Ferney/0000-0002-6455-5182
+CR Borchardt L, 2018, CHEMPHYSCHEM, V19, P1298, DOI 10.1002/cphc.201701250
+   Cáceres M, 2017, ENVIRON SCI POLLUT R, V24, P25702, DOI 10.1007/s11356-016-7133-z
+   Cai L, 2019, SCI TOTAL ENVIRON, V671, P1101, DOI 10.1016/j.scitotenv.2019.03.434
+   Cai SY, 2020, APPL ENVIRON MICROB, V87, DOI 10.1128/AEM.01748-20
+   Cassarini C, 2019, ENVIRON ENG SCI, V36, P431, DOI 10.1089/ees.2018.0283
+   Cassarini C, 2019, CHEMOSPHERE, V236, DOI 10.1016/j.chemosphere.2019.07.021
+   Domingues E, 2021, J CLEAN PROD, V293, DOI 10.1016/j.jclepro.2021.126105
+   Ferdowsi M, 2023, CRIT REV BIOTECHNOL, V43, P1019, DOI 10.1080/07388551.2022.2100735
+   Gassman KI, 2022, MATERIALIA, V24, DOI 10.1016/j.mtla.2022.101481
+   Gómez-Cuervo S, 2017, J CLEAN PROD, V143, P1191, DOI 10.1016/j.jclepro.2016.11.185
+   Jawad J, 2021, J ENVIRON MANAGE, V286, DOI 10.1016/j.jenvman.2021.112214
+   Khabiri B, 2022, CRIT REV BIOTECHNOL, V42, P450, DOI 10.1080/07388551.2021.1940830
+   Khabiri B, 2020, CHEMOSPHERE, V252, DOI 10.1016/j.chemosphere.2020.126492
+   Khabiri B, 2020, ATMOS POLLUT RES, V11, P85, DOI 10.1016/j.apr.2019.09.018
+   Lebrero R, 2021, APPL SCI-BASEL, V11, DOI 10.3390/app11072966
+   Lebrero R, 2019, ADV CHEM ENG, V54, P239, DOI 10.1016/bs.ache.2018.12.003
+   Liu LY, 2020, ENVIRON SCI ECOTECH, V2, DOI 10.1016/j.ese.2020.100029
+   Liu Q, 2020, J HYDROL, V581, DOI 10.1016/j.jhydrol.2019.124418
+   Gómez-Borraz TL, 2017, PROCESS BIOCHEM, V63, P204, DOI 10.1016/j.procbio.2017.08.011
+   Mayer F, 2019, BIORESOURCE TECHNOL, V289, DOI 10.1016/j.biortech.2019.121706
+   Mayhew MJ, 2015, J COLL STUDENT DEV, V56, P170, DOI 10.1353/csd.2015.0019
+   Merouani EO, 2022, ATMOS POLLUT RES, V13, DOI 10.1016/j.apr.2021.101271
+   NISBET E. G., 2020, Reviews of Geophysics, V58
+   Pecorini I, 2020, SUSTAINABILITY-BASEL, V12, DOI 10.3390/su12083203
+   Pratt C, 2018, ENVIRON SCI TECHNOL, V52, P6084, DOI 10.1021/acs.est.7b04711
+   Sáez-Orviz S, 2024, PROCESS SAF ENVIRON, V191, P2361, DOI 10.1016/j.psep.2024.10.009
+   Soeder DJ, 2021, ADV GEO-ENERGY RES, V5, P274, DOI 10.46690/ager.2021.03.04
+   Su QH, 2023, BIORESOURCE TECHNOL, V387, DOI 10.1016/j.biortech.2023.129698
+   Thomasen TB, 2019, WASTE MANAGE, V84, P29, DOI 10.1016/j.wasman.2018.11.011
+   Venturini M, 2022, WATER-SUI, V14, DOI 10.3390/w14142227
+   Vikrant K, 2018, J CLEAN PROD, V187, P131, DOI 10.1016/j.jclepro.2018.03.188
+   Wu H, 2018, J ENVIRON MANAGE, V222, P409, DOI 10.1016/j.jenvman.2018.06.001
+NR 41
+TC 0
+Z9 1
+U1 1
+U2 2
+PU Universidad de Nariño
+SN 2256-2273
+PD 04
+PY 2025
+VL 42
+IS 1
+BP e1250
+DI 10.22267/rcia.20254201.250
+EC Agriculture, Multidisciplinary
+C2 SciELO Colombia
+SC Agriculture
+UT SCIELO:S0120-01352025000100004
+OA gold
+ER
+
+PT J
+AU Callejas-Restrepo, María Mercedes
+   Espinosa-López, Marco Tulio
+TI Educar en la universidad para el cambio climático: ¿qué piensan los estudiantes?
+X1 Educating at the University for Climate Change: What Do Students Think?
+Y1 Educar na universidade para as mudanças climáticas: o que pensam os estudantes?
+SO Tecné, Episteme y Didaxis: TED	
+LA Spanish	
+DT research-article	
+DE climate change; education; university; student; critical thinking	
+X5 cambio climático; educación; universidad; estudiante; pensamiento crítico	
+Y5 mudanças climáticas; educação; universidade; estudante; pensamento crítico	
+AB Abstract The process of building knowledge and capacities to address climate change, as outlined in Target 13.3 of the SDG Climate Action goal, highlights the advantages of greater integration of climate-related issues into university curricula and training programs. This article presents the results of the first phase of a research project aimed at identifying students’ conceptions and everyday practices across various faculties and programs, and raising awareness about climate change and its impact on their lives. A total of 136 students from programs in Agricultural Sciences, Nursing, Environmental Sciences, and Geographical and Environmental Engineering participated in a workshop designed to prompt reflection on climate change and foster debate around the consequences of human actions contributing to it. The students collectively wrote 767 words, with the most frequent terms associated with effects, causes, and solutions-revealing the level of information students hold regarding the causes and risks of climate change. They expressed strong criticism of human activities that contribute to the excessive emission of greenhouse gases and intensify their effect, voiced concern over pollution and biodiversity loss, and acknowledged the impact of globalisation.	
+X4 Resumen El proceso de construir conocimientos y capacidades para hacer frente al cambio climático que se plantea en la meta 13.3 del ODS Acción Climática muestra las ventajas de una mayor integración de las cuestiones climáticas en los currículos y los programas de formación en la universidad. En este artículo se presentan los resultados de la primera fase de una investigación orientada a identificar con estudiantes de diferentes facultades y programas, sus concepciones y prácticas cotidianas y sensibilizar frente al tema del cambio climático y la influencia en sus vidas. Participaron 136 estudiantes de los programas de Ciencias Agropecuarias, Enfermería, Ciencias Ambientales e Ingeniería Geográfica y Ambiental en un taller cuyo propósito fue generar la reflexión de los estudiantes sobre el cambio climático y promover el debate sobre las consecuencias de las acciones humanas que contribuyen a él. Escribieron en total 767 palabras, las más frecuentes están asociadas a efectos, causas y soluciones, y dan cuenta de la información que los estudiantes manejan sobre las causas y los riesgos del cambio climático. Son muy críticos con las acciones humanas que consideran están contribuyendo a generar un exceso de gases de efecto invernadero e intensifican su efecto, les preocupa la contaminación y la pérdida de la biodiversidad y reconocen los efectos de la globalización.	
+Y4 Resumo O processo de construção de conhecimentos e capacidades para enfrentar as mudanças climáticas, conforme proposto na meta 13.3 do ods Ação Climática, evidencia as vantagens de uma maior integração das questões climáticas nos currículos e programas formativos das universidades. Este artigo apresenta os resultados da primeira fase de uma pesquisa voltada a identificar, com estudantes de diferentes faculdades e cursos, suas concepções e práticas cotidianas, além de sensibilizá-los frente ao tema das mudanças climáticas e sua influência em suas vidas. Participaram 136 estudantes dos cursos de Ciências Agrárias, Enfermagem, Ciências Ambientais e Engenharia Geográfica e Ambiental em um workshop com o objetivo de promover a reflexão sobre as mudanças climáticas e fomentar o debate sobre as consequências das ações humanas que contribuem para esse fenômeno. Os estudantes escreveram, ao todo, 767 palavras, sendo que as mais frequentes estavam relacionadas a efeitos, causas e soluções, refletindo o nível de informação que possuem sobre as causas e os riscos das mudanças climáticas. Demonstraram uma postura bastante crítica em relação às ações humanas que consideram responsáveis pela emissão excessiva de gases de efeito estufa e pela intensificação de seus impactos, expressaram preocupação com a poluição e a perda da biodiversidade, além de reconhecerem os efeitos da globalização.	
+C1 [Callejas-Restrepo, María Mercedes] Universidad de Ciencias Aplicadas y Ambientales, Colombia.
+   [Espinosa-López, Marco Tulio] Universidad de Ciencias Aplicadas y Ambientales, Colombia.
+CR Carriazo JG, 2024, REV EUREKA ENSEN DIV, V21, DOI 10.25267/Rev_Eureka_ensen_divulg_cienc.2024.v21.i1.1503
+   Field CB, 2014, CLIMATE CHANGE 2014: IMPACTS, ADAPTATION, AND VULNERABILITY, PT A: GLOBAL AND SECTORAL ASPECTS, P1
+   Leal W, 2023, SCI REP-UK, V13, DOI 10.1038/s41598-023-47746-w
+   Fuertes MÁ, 2020, Education in the Knowledge Society (EKS), V21, P13, DOI [10.14201/eks.22823, https://doi.org/10.14201/eks.22823, DOI 10.14201/EKS.22823]
+   González Gaudiano Édgar J., 2020, RMIE, V25, P843
+   Hess DJ, 2019, J CLEAN PROD, V228, P1157, DOI 10.1016/j.jclepro.2019.04.291
+   Hess DJ, 2018, J CLEAN PROD, V170, P1451, DOI 10.1016/j.jclepro.2017.09.215
+   Keller L, 2019, GAIA, V28, P35, DOI 10.14512/gaia.28.1.10
+   Leal W, 2018, J CLEAN PROD, V170, P269, DOI 10.1016/j.jclepro.2017.09.105
+   Mareque MM, 2024, REV INVEST EDUC-PONT, V22, P108, DOI 10.35869/reined.v22i1.5185
+   Mckenzie M, 2023, RES EDUC, V117, P3, DOI 10.1177/00345237231203073
+   Mochizuki Y, 2015, Journal of Education for Sustainable Development, V9, P4, DOI [10.1177/0973408215569109, 10.1177/0973408215569109, DOI 10.1177/0973408215569109]
+   Molthan-Hill P, 2019, J CLEAN PROD, V226, P1092, DOI 10.1016/j.jclepro.2019.04.053
+   Porras-Contreras Yair Alexander, 2022, Rev. Fac. Cienc. Tecnol., P83, DOI [10.17227/ted.num52-16470, 10.17227/ted.num52-16470]
+   Tomas L, 2019, INT J EDUC TECHNOL H, V16, DOI 10.1186/s41239-019-0135-4
+NR 29
+TC 0
+Z9 0
+U1 1
+U2 1
+PU Universidad Pedagógica Nacional; Facultad de Ciencia y Tecnología
+SN 0121-3814
+PD 12
+PY 2025
+IS 58
+BP 88
+EP 103
+DI 10.17227/ted.num58-22541
+EC Education, Scientific Disciplines
+C2 SciELO Colombia
+SC Education & Educational Research
+UT SCIELO:S0121-38142025000200088
+OA gold
+ER
+
+PT J
+AU Lapushkin, V. M.
+   Lapushkina, A. A.
+   Torshin, S. P.
+   Guseva, Y. E.
+   Seregina, I. I.
+   Naliukhin, A. N.
+   Belopukhov, S. L.
+TI Efficiency of stabilized nitrogen mineral fertilizers for spring wheat
+X1 Eficiência de fertilizantes minerais nitrogenados estabilizados para trigo de primavera
+SO Brazilian Journal of Biology	
+LA English	
+DT research-article	
+DE carbamide; nitrification inhibitor; urease inhibitor; spring wheat; yield; nitrogen fertilizers; utilization coefficient	
+Y5 ureia; inibidor de nitrificação; inibidor de urease; trigo de primavera; produtividade; fertilizantes nitrogenados; coeficiente de utilização	
+AB Abstract It is commonly known that, the use of nitrogen fertilizers is associated with adverse impact on the environment due to greenhouse gases (N2O, NOx) and ammonia emission and groundwater pollution with nitrates. Stabilization of nitrogen-containing fertilizers with nitrification and urease inhibitors reduces inefficient losses of nitrogen from mineral fertilizers and increases their direct consumption in the agricultural crop yields development. The paper presents the results of field trials on the effectiveness of N, NPK and NPS fertilizers (urea, ammophoska and sulfoammophos) stabilized by 3,4-dimethylpyrazole phosphate nitrification inhibitor and N-(n-butyl) thiophosphoric triamide urease inhibitor applied in spring wheat crops. Microplot field trials were carried out in 2022-23 on cultivated sod-podzolic soil of light loamy grain-size distribution within the Field Trial Station of the Russian State Agrarian University - K.A. Timiryazev Moscow Agricultural Academy. Studies proved the use of inhibitors combined with ammophoska and carbamide to obtain a 12-14% yield gain and an increase in protein picking by 10-15%. The use of nitrification and urease inhibitors reduced the adverse affect on the environment due to a higher content of mineral nitrogen in the soil during the growing season and improved consumption of fertilizer nitrogen by plants. The efficiency of NPS, NPK and carbamide nitrogen use under the influence of the nitrification inhibitor increased by 2, 10 and 18%, respectively. The use of a urease inhibitor combined with carbamide enhanced nitrogen use efficiency by 12%. The payback of fertilizers by grain yield under the influence of inhibitors increased by 2-7 kg kg-1. Laboratory tests output on the transformation intensity of mineral fertilizer nitrogen confirmed the results of field trials and showed that combined use of a nitrification inhibitor and carbamide proved to be the most effective in regard that the content of ammonium nitrogen in the soil 1, 2 and 4 is 51-125% higher compared to conventional urea. At the same time, a decrease in the accumulation of nitrate nitrogen in the soil by 53-64% is observed. Thus, the use of stabilized nitrogen-containing fertilizers contributes to a significant increase in crop yields, particularly spring soft wheat, as well as increased nitrogen fertilizer consumption and a reduction in the negative impact on the environment.	
+Y4 Resumo É sabido que o uso de fertilizantes nitrogenados está associado a impactos negativos no meio ambiente, em razão da emissão de gases de efeito estufa (N2O, NOx) e amônia, além da poluição das águas subterrâneas por nitratos. A estabilização de fertilizantes nitrogenados com inibidores de nitrificação e urease reduz as perdas ineficientes de nitrogênio dos fertilizantes minerais e aumenta seu consumo direto no desenvolvimento da produtividade agrícola. Este artigo apresenta os resultados de ensaios de campo sobre a eficácia de fertilizantes N, NPK e NPS (ureia, ammofosca e sulfoamofos), estabilizados com o inibidor de nitrificação 3,4-dimetilpirazol fosfato e o inibidor de urease N-(n-butil) tiofosfórico triamida, aplicados em culturas de trigo de primavera. Ensaios de campo em microparcelas foram conduzidos em 2022-23 em solo podzólico cultivado, com distribuição granulométrica franco-argilosa, na Estação Experimental de Campo da Universidade Estatal Agrária Russa - Academia Agrícola de Moscou K.A. Timiryazev. Os estudos comprovaram que o uso de inibidores combinados com amofóssea e ureia proporcionou ganho de produtividade de 12-14% e aumento na extração de proteína de 10-15%. O uso de inibidores de nitrificação e urease reduziu o impacto ambiental negative, devido ao maior teor de nitrogênio mineral no solo durante o ciclo de crescimento, e melhorou a absorção de nitrogênio fertilizante pelas plantas. A eficiência do uso de nitrogênio NPS, NPK e ureia sob a influência do inibidor de nitrificação aumentou em 2%, 10% e 18%, respectivamente. O uso de um inibidor de urease combinado com ureia aumentou a eficiência do uso de nitrogênio em 12%. O retorno do investimento em fertilizantes, em termos de produtividade de grãos, sob a influência dos inibidores, aumentou em 2-7 kg kg-1. Testes laboratoriais sobre a intensidade de transformação do nitrogênio do fertilizante mineral confirmaram os resultados de campo e mostraram que o uso combinado de um inibidor de nitrificação e ureia se mostrou o mais eficaz, elevando o teor de nitrogênio amoniacal nos solos 1, 2 e 4 em 51-125%, em comparação com a ureia convencional. Ao mesmo tempo, observou-se redução de 53-64% na acumulação de nitrato no solo. Assim, o uso de fertilizantes nitrogenados estabilizados contribui para aumento significativo da produtividade agrícola, particularmente do trigo de primavera, além de melhorar a eficiência de utilização do nitrogênio e reduzir o impacto ambiental negativo.	
+C1 [Lapushkin, V. M.; Lapushkina, A. A.; Torshin, S. P.; Guseva, Y. E.; Seregina, I. I.; Naliukhin, A. N.; Belopukhov, S. L.] Russian State Agrarian University – Moscow Timiryazev Agricultural Academy, Russian Federation.
+RI Seregina, Inga/ACZ-4916-2022
+OI Seregina, Inga/0000-0002-2400-4159
+CR Abalos D, 2014, AGR ECOSYST ENVIRON, V189, P136, DOI 10.1016/j.agee.2014.03.036
+   Akiyama H, 2010, GLOBAL CHANGE BIOL, V16, P1837, DOI 10.1111/j.1365-2486.2009.02031.x
+   BURZACO J.P., 2013, Environmental Research Letters, V3
+   CROSS L., 2022, World outlook for fertilizer demand, nitrogen, phosphates and potash from 2022 to 2023., P1
+   Fan CH, 2018, SCI TOTAL ENVIRON, V612, P480, DOI 10.1016/j.scitotenv.2017.08.159
+   Lapushkin, 2023, PLODORODIE, V6, P15, DOI DOI 10.25680/S19948603.2023.135.04
+   [Лапушкин В.М. Lapushkin V.M.], 2019, [Плодородие, Plodorodie], P19
+   Li QQ, 2017, SCI REP-UK, V7, DOI 10.1038/srep43853
+   Linquist BA, 2013, FIELD CROP RES, V154, P246, DOI 10.1016/j.fcr.2013.08.014
+   Pan BB, 2016, AGR ECOSYST ENVIRON, V232, P283, DOI 10.1016/j.agee.2016.08.019
+   Pasda G, 2001, BIOL FERT SOILS, V34, P85, DOI 10.1007/s003740100381
+   Ti CP, 2022, FRONT AGRIC SCI ENG, V9, P465, DOI 10.15302/J-FASE-2022454
+   Wang WJ, 2016, AGR ECOSYST ENVIRON, V216, P137, DOI 10.1016/j.agee.2015.09.035
+   Wang WJ, 2016, SOIL RES, V54, P572, DOI 10.1071/SR15314
+   Yang Ming Yang Ming, 2016, Scientific Reports, V6, P22075
+NR 47
+TC 0
+Z9 0
+U1 1
+U2 1
+PU Instituto Internacional de Ecologia
+SN 1678-4375
+PY 2026
+VL 86
+BP e301142
+DI 10.1590/1519-6984.301142
+EC Biology
+C2 SciELO Brazil
+SC Life Sciences & Biomedicine - Other Topics
+UT SCIELO:S1519-69842026000100324
+OA gold
+ER
+
+PT J
+AU Louw, Thelma
+TI Enablers and inhibitors of efforts to reduce Scope 3 emissions - The case of an ODeL university
+SO Journal for Transdisciplinary Research in Southern Africa	
+LA English	
+DT research-article	
+DE travel demand management; Scope 3 emissions; telecommuting; distance education; sustainability	
+AB BACKGROUND: The reconfiguration of the South African higher education landscape in 2003 and 2004 had a significant impact on the University of South Africa (UNISA) and Technikon SA (both distance education institutions) which merged to form the 'new' UNISA AIM: The aim of this conceptual study is to explore the extent to which the policies of the post-merger UNISA are enablers or inhibitors of efforts to reduce its Scope 3 carbon emissions SETTING: Staff commuter patterns between the main campuses of UNISA and the policy environment that has an impact on such travel METHODS: The aim is achieved by means of a case study methodology that considers the relevant policies of the university and applicable results of a 2018 UNISA staff travel demand survey to determine whether the policies are incongruous with the institution's attempts to reduce its carbon footprint in general, and its Scope 3 carbon emissions in particular. The impact of the coronavirus disease 2019 (COVID-19) pandemic on defining a 'new normal' for the university's operations, and the impact thereof on staff commuting, have been discussed RESULTS: The study revealed that despite being an Open Distance E-Learning (ODeL) institution, the university has not put a coherent policy framework in place that undeniably supports its efforts to limit or reduce its Scope 3 carbon emissions. This was brought into stark focus by the measures the university was forced to put in place as a result of the COVID-19 lockdown regulations in South Africa, to ensure the continuation of its business CONCLUSION: The conclusions will assist UNISA - and other universities which have had to revisit their operations as a result of the COVID-19 pandemic - to define a true 'new normal'	
+C1 [Louw, Thelma] University of South Africa, South Africa.
+RI /T-1836-2017
+CR Awanthi MGG, 2018, PROCEDIA ENGINEER, V212, P729, DOI 10.1016/j.proeng.2018.01.094
+   Barla P, 2015, CAN PUBLIC POL, V41, P86, DOI 10.3138/cpp.2013-018
+   Batur I, 2017, CITIES, V69, P20, DOI 10.1016/j.cities.2017.05.017
+   Beck MJ, 2020, TRANSPORT POLICY, V96, P76, DOI 10.1016/j.tranpol.2020.07.001
+   Bermeo Juan Felipe, 2018, Environmental Quality Management, V27, P135, DOI [10.1002/tqem.21535, 10.1002/tqem.21535]
+   Bueno PC, 2017, TRANSPORT RES A-POL, V99, P1, DOI 10.1016/j.tra.2017.02.009
+   Carvalho M, 2016, GREEN ENERGY TECHNOL, P61, DOI 10.1007/978-3-319-30127-3_6
+   Ghasri M, 2017, TRANSPORT RES A-POL, V105, P138, DOI 10.1016/j.tra.2017.08.020
+   2019, International Journal for Traffic and Transport Engineering, V9, DOI [10.7708/ijtte.2019.9(4).07, 10.7708/ijtte.2019.9(4).07, DOI 10.7708/IJTTE.2019.9(4).07]
+   Harrington DM, Changes in commuting behaviours in response to the Covid-19 pandemic in the UK [homepage on the Internet]
+   Hillcoat C, 2018, Municip Eng, V171, P51
+   Hu XB, 2017, J INTELL TRANSPORT S, V21, P12, DOI 10.1080/15472450.2016.1171151
+   Jaff MM, 2018, J TRAFFIC TRANSP ENG, V5, P148, DOI 10.1016/j.jtte.2018.03.001
+   Khalilikhah M, 2017, Transport Policy, V45, P136
+   Kim SN, 2017, INT J SUSTAIN TRANSP, V11, P72, DOI 10.1080/15568318.2016.1193779
+   Ko J, 2017, TRANSPORT POLICY, V59, P1, DOI 10.1016/j.tranpol.2017.06.003
+   Lee RJ, 2016, TRANSP LETT, V8, P181, DOI 10.1080/19427867.2015.1106787
+   Lee Y, 2019, Transportation, V47, P2505
+   Lew AA, 2020, TOURISM GEOGR, V22, P455, DOI 10.1080/14616688.2020.1770326
+   Marsden G, 2020, P I CIVIL ENG-CIV EN, V173, P99, DOI 10.1680/jcien.2020.173.3.99
+   Molthan-Hill P, 2020, Int J Manag Educ, V18, P1
+   Olatunji OO, 2017, Procedia Manuf, V35, P992
+   Oum TH, 2020, TRANSPORT POLICY, V96, P94, DOI 10.1016/j.tranpol.2020.07.003
+   Ozawa-Meida L, 2013, J CLEAN PROD, V56, P185, DOI 10.1016/j.jclepro.2011.09.028
+   Pirdavani A, 2014, J TRANSP GEOGR, V39, P96, DOI 10.1016/j.jtrangeo.2014.06.021
+   Robinson OJ, 2018, J CLEAN PROD, V172, P4435, DOI 10.1016/j.jclepro.2017.02.147
+   Rotaris L, 2015, TRANSPORT POLICY, V44, P158, DOI 10.1016/j.tranpol.2015.08.001
+   Ruzevicius J, 2018, QUAL-ACCESS SUCCESS, V19, P112
+   Shabanpour R, 2018, TRANSPORT RES D-TR E, V62, P563, DOI 10.1016/j.trd.2018.04.003
+   Singh V, Psychological impacts on travel behavior post-Covid-19 [homepage on the Internet]: WP #33
+   Soria-Lara JA, 2017, TRANSPORT RES D-TR E, V53, P149, DOI 10.1016/j.trd.2017.04.008
+   Venter I, Engineering News
+   Vij A, 2015, TRANSPORT RES C-EMER, V56, P446, DOI 10.1016/j.trc.2015.04.025
+   Wadud Z, 2016, TRANSPORT RES A-POL, V86, P1, DOI 10.1016/j.tra.2015.12.001
+   Yildirimoglu M, 2020, TRANSPORT RES B-METH, V132, P267, DOI 10.1016/j.trb.2019.02.012
+   Yu C, 2017, J TRANSP GEOGR, V58, P247, DOI 10.1016/j.jtrangeo.2016.11.009
+   Yushimito WF, 2018, TRANSP LETT, V10, P202, DOI 10.1080/19427867.2016.1243297
+   Zhu PY, 2018, TRANSPORTATION, V45, P385, DOI 10.1007/s11116-017-9846-3
+   Zhu PY, 2012, ANN REGIONAL SCI, V48, P619, DOI 10.1007/s00168-011-0460-6
+   2014, Statistical release P0320
+   Remote working in South Africa, 2020 [homepage on the Internet]
+   2015, Parking policy
+   2016, Policy: Professors working from home
+   2018, Transportation patterns and behaviour among Unisa staff working at the Unisa Pretoria and Science campuses: CR147
+   National Household Travel Survey
+NR 48
+TC 0
+Z9 1
+U1 1
+U2 21
+PU AOSIS OpenJournals
+SN 2415-2005
+PY 2022
+VL 18
+IS 1
+BP 1
+EP 8
+DI 10.4102/td.v18i1.1104
+EC Social Sciences, Interdisciplinary
+C2 SciELO South Africa
+SC Social Sciences - Other Topics
+UT SCIELO:S2415-20052022000100001
+OA gold
+ER
+
+PT J
+AU Santamaria Padilla, Adriana
+   Romero Paredes Rubio, Hernando
+   Macias, Juan Daniel
+   Berrío Sánchez, José Miguel
+   Elizalde Galicia, Ana Karina
+TI Solar Thermochemistry Overview: An Approach to Solar Thermal Energy Storage and Hydrogen Production
+SO Journal of the Mexican Chemical Society	
+LA English	
+DT review-article	
+DE Thermochemical energy storage; concentrated solar power; strontium carbonate; effective conversion; volumetric energy density	
+X5 Almacenamiento termoquímico; energía solar concentrada; carbonato de estroncio; conversión efectiva; densidad volumétrica de energía	
+AB Abstract. The solar thermochemistry laboratory of the Metropolitan Autonomous University was created in early 1982 to promote the development of solar technology in our country. A decade ago, the priority objective of designing thermal energy storage systems that allow moderating the effects of intermittent solar radiation was proposed. This not only allows us to reduce the consumption of fossil fuels but also contributes to the mitigation of global warming by reducing carbon dioxide emissions. This paper highlights the benefits of research as a driver for advancing solar thermal technology and research efforts to develop heat storage systems. The work includes an overview of current thermal energy storage methods and their future projection. This work reports research developed with mixtures based on strontium carbonate doped with five compounds. The objective was to reduce agglomeration and sintering problems while significantly increasing the effective conversion and energy storage density. The experimental results demonstrate that the SrCO3+CaCO3 and SrCO3+SnO2 mixtures present better performance and stability than others. Finally, this article emphasizes the potential benefits of research, such as advancing solar technology, reducing carbon emissions, providing cleaner energy, and collaborating to address energy poverty.	
+X4 Resumen. El laboratorio de termoquímica solar de la Universidad Autónoma Metropolitana fue creado a principios de 1982 para impulsar el desarrollo de la tecnología solar en nuestro país. Hace una década se propuso como objetivo prioritario diseñar sistemas de almacenamiento de energía térmica que permitan moderar los efectos de la radiación solar intermitente. Esto no sólo nos permite reducir el consumo de combustibles fósiles, sino que también contribuye a la mitigación del calentamiento global al reducir las emisiones de dióxido de carbono. Este artículo aborda los beneficios de la investigación como motor para el avance de la tecnología solar térmica y los esfuerzos de investigación para desarrollar sistemas de almacenamiento de calor. El trabajo incluye una revisión general de los métodos actuales de almacenamiento de energía térmica y su proyección futura. Se reportan las investigaciones desarrolladas con mezclas a base de carbonato de estroncio dopado con cinco compuestos. El objetivo es reducir los problemas de aglomeración y sinterización, al mismo tiempo que aumentar significativamente la conversión efectiva y la densidad de almacenamiento de energía. Los resultados experimentales demuestran que las mezclas SrCO3+CaCO3 y SrCO3+SnO2 presentan mejor rendimiento y estabilidad que otras. Finalmente, este trabajo enfatiza los beneficios potenciales de la investigación, como el avance de la tecnología solar, la reducción de las emisiones de carbono, el suministro de energía más limpia y la colaboración para abordar la pobreza energética.	
+C1 [Santamaria Padilla, Adriana; Berrío Sánchez, José Miguel; Elizalde Galicia, Ana Karina] Universidad Autónoma Metropolitana, Mexico.
+   [Romero Paredes Rubio, Hernando; Macias, Juan Daniel] Universidad Autónoma Metropolitana, Mexico.
+RI macias, juan daniel/AAK-3086-2020; Santamaria Padilla,
+   Adriana/AAI-8268-2020; Berrío Sánchez, José Miguel/IVH-2992-2023;
+   Romero-Paredes Rubio, Hernando/B-7731-2014
+OI macias, juan daniel/0000-0002-8885-9893; Santamaria Padilla,
+   Adriana/0000-0002-3048-5219; Berrío Sánchez, José
+   Miguel/0000-0001-8303-6858; 
+CR Abanades S, 2006, ENERGY, V31, P2805, DOI 10.1016/j.energy.2005.11.002
+   André L, 2016, RENEW SUST ENERG REV, V64, P703, DOI 10.1016/j.rser.2016.06.043
+   Bayon A, 2021, ADV CHEM ENG, V58, P247, DOI 10.1016/bs.ache.2021.10.004
+   Brown L, 2003, HIGH EFFICIENCY GENE, DOI DOI 10.2172/814014
+   Farid MM, 2004, ENERG CONVERS MANAGE, V45, P1597, DOI 10.1016/j.enconman.2003.09.015
+   Fernandes D, 2012, ENERGY, V39, P246, DOI 10.1016/j.energy.2012.01.024
+   Hua Zhang, 2016, 2016 IEEE Energy Conversion Congress and Exposition (ECCE). Proceedings, DOI 10.1109/ECCE.2016.7854858
+   Instituto Mexicano del Petrleo, 2018, Sener, V1, P83
+   Meier A, 2004, ENERGY, V29, P811, DOI 10.1016/S0360-5442(03)00187-7
+   Pielichowska K., 2014, Phase change materials for thermal energy storage, P67
+   Raganati F, 2023, ENERG FUEL, DOI 10.1021/acs.energyfuels.2c03853
+   Romero M, 2012, ENERG ENVIRON SCI, V5, P9234, DOI 10.1039/c2ee21275g
+   Sánchez-Jiménez PE, 2019, APPL ENERG, V235, P543, DOI 10.1016/j.apenergy.2018.10.131
+   Silvi C, 2011, 30 ISES BIENN SOL WO, DOI [10.18086/ swc.2011.06.12, DOI 10.18086/SWC.2011.06.12]
+   Steinmann W.-D., 2021, Advances in Thermal Energy Storage Systems, P673, DOI [10.1016/B978-0-12-819885-8.00024-3, DOI 10.1016/B978-0-12-819885-8.00024-3]
+   Wu SK, 2018, ENERG CONVERS MANAGE, V168, P421, DOI 10.1016/j.enconman.2018.05.017
+   Zhang HL, 2013, RENEW SUST ENERG REV, V22, P466, DOI 10.1016/j.rser.2013.01.032
+   2020, Renewable Power Generation Costs in 2020
+NR 92
+TC 0
+Z9 1
+U1 2
+U2 15
+PU Sociedad Química de México A.C.
+SN 1870-249X
+PD 12
+PY 2024
+VL 68
+IS 4
+BP 743
+EP 773
+DI 10.29356/jmcs.v68i4.2298
+EC Chemistry, Multidisciplinary
+C2 SciELO Mexico
+SC Chemistry
+UT SCIELO:S1870-249X2024000400743
+OA gold
+ER
+
+PT J
+AU Casas Félix, Vladimir
+   Miranda Torres, Israel Eduardo
+   Rios Soto, Tamy Gabriela
+   García Arvizu, Jesús Fernando
+TI Valoración de edificios dañados, una alternativa para disminuir los RCD, 3 casos de estudio
+X1 Valuation of Damaged Buildings, an Alternative to Reduce CDW, 3 Case Studies
+SO Epistemus (Sonora)	
+LA Spanish	
+DT research-article	
+DE Consumerism; Concrete; Durability; Demolition; Regeneration	
+X5 Consumismo; Concreto; Durabilidad; Demolición; Regeneración	
+AB Abstract The construction industry continues to outpace many in decreasing carbon footprint and other environmental impacts. Although builders seek to mitigate plastic waste by introducing it into walls, highly polluting materials are consumed in construction. In addition, construction and demolition waste (CDW) is also generated, which is one of the most invasive and therefore a focus of alert in the European Union and Mexico, where it is already quantified. Some universities have sought to integrate them as hydraulic and asphalt concrete stones, while others have promoted the concept of Concrete Durability, avoiding demolitions. However, there is also another alternative: to rescue the buildings by doing a new valuation. Here are 3 case studies of buildings in the country, which having the threat of demolition were rescued or recycled, and as an added value, freed the planet of tons of CDW.	
+X4 Resumen La industria constructora sigue superada por muchas en la disminución de la huella de carbono y otros impactos ambientales. Aunque los constructores buscan mitigar residuos plásticos introduciéndolos a muros, en la construcción se consumen materiales altamente contaminantes. Además, se generan también residuos de construcción y demolición (RCD), que son de los más invasivos y por ello foco de alerta en la Unión Europea y en México, donde ya se cuantifican. La solución para los RCD deberá ser integral por el enorme volumen. Algunas universidades han buscado integrarlos como pétreos de concretos hidráulicos y asfálticos, mientras que otras han promovido el concepto de Durabilidad del Concreto, para evitar las demoliciones. Sin embargo, existe también otra alternativa: rescatar los edificios al hacer una nueva valoración. Aquí se exponen 3 casos de edificios en el país que, teniendo la amenaza de demolición, fueron rescatados o reciclados, y como valor agregado, libraron al planeta de toneladas de RCD.	
+C1 [Casas Félix, Vladimir] Centro de Investigación y Educación Superior, Mexico.
+   [Miranda Torres, Israel Eduardo] Universidad de Sonora, Mexico.
+   [Rios Soto, Tamy Gabriela] Centro de Investigación y Educación Superior, Mexico.
+   [García Arvizu, Jesús Fernando] Universidad Politécnica de Madrid, Spain.
+CR Ceballos F. E., 2021, Serie Científica de la Universidad de las Ciencias Informáticas, V14, P212
+   Herrero N., 2023, Análisis de la estructura fiscal medioambiental de la unión europea y países ajenos al protocolo de Kioto
+   Jaimes L. M., 2022, Emisiones de dióxido de carbono relacionadas con las operaciones unitarias de la industria de la construcción
+   Martinez A., 2021, The New York Times
+   Martínez-Rodríguez María Concepción, 2021, Tecnología en Marcha, V34, P177
+   Méndez N., 2021, Barreras y medidas para la valorización de algunos Residuos de la Construcción y Demolición (RCD) en Costa Rica
+   Robledo A. F., 2019, Estudio de factibilidad técnico-económica del uso de un sistema de cogeneración para la recuperación de calor en una planta cementera en Colombia
+   Rodriguez L., 2007, GESTION AMBIENTE, V10, P119
+   Mora AT, 2022, Academia XXII, V13, P181, DOI [10.22201/fa.2007252xp.2022.26.84153, 10.22201/fa.2007252Xp.2022.26.84153, DOI 10.22201/FA.2007252XP.2022.26.84153]
+   2022, Revista Brasileña de Desarrollo, V8, P43522, DOI [10.34117/bjdv8n6-067, DOI 10.34117/BJDV8N6-067]
+NR 17
+TC 0
+Z9 0
+U1 1
+U2 1
+PU Universidad de Sonora, División de Ingeniería
+SN 2007-8196
+PD 06
+PY 2024
+VL 18
+IS 36
+BP e3603318
+DI 10.36790/epistemus.v18i36.318
+EC Biology; Engineering, Multidisciplinary; Health Care Sciences & Services
+C2 SciELO Mexico
+SC Life Sciences & Biomedicine - Other Topics; Engineering; Health Care
+   Sciences & Services
+UT SCIELO:S2007-81962024000100108
+OA gold
+ER
+
+PT J
+AU Gollini-Mihalopoulos, Constantino
+   Berbey-Alvarez, Aránzazu
+   Henríquez, Félix
+TI Análisis energético del edificio N°1 de la Universidad Tecnológica de Panamá: simulación y optimización del consumo de energía eléctrica a través de soluciones de eficiencia energética
+SO Revista Tecnología en Marcha	
+LA Spanish	
+DT research-article	
+DE Electrical energy; energy efficiency; sustainable building; renewable energy; carbon footprint	
+X5 Energía eléctrica; eficiencia energética; edificación sostenible; energía renovable; huella de carbono	
+AB Abstract In 2017, the International Energy Agency estimated that 40% of the reduction in pollutant gas emissions needed to limit the global temperature increase to two degrees by 2050 could be achieved from energy efficiency measures. In this research, the annual electricity consumption of building N°1 of UTP was evaluated by software, the result was compared with the most recent billing available and energy efficiency measures were proposed, whose economic and environmental benefits were also studied. Among the recommended proposals are the installation of LED lamps, photovoltaic generation, adaptations to the air conditioning system, efficient windows, and ventilation of the attic of the roof of building N°1, together with the installation of radiant barriers. The results obtained show a consumption of 2 497 912 kWh / year, which would be reduced by 38.81%, representing a saving of B /. 218 426.14 per year and a decrease of 57.27% in CO2 emissions.	
+X4 Resumen La Agencia Internacional de la Energía en 2017 estimó que el 40% de la reducción de emisiones de gases contaminantes necesarias para que en 2050 se limite a dos grados el incremento de temperatura global, podría lograrse a partir de las medidas de eficiencia energética. En esta investigación se evaluó por medio de software el consumo de energía eléctrica anual del edificio N°1 de la UTP, se comparó el resultado con la facturación más reciente disponible y se propuso medidas de eficiencia energética, cuyos beneficios económicos y ambientales fueron también estudiados. Entre las propuestas planteadas se encuentran la instalación de lámparas LED, generación fotovoltaica, adaptaciones al sistema de acondicionamiento de aire, ventanas eficientes y ventilación del ático de la cubierta del edificio N°1 junto a la instalación de barreras radiantes. Los resultados obtenidos evidencian un consumo de 2 497 912 kWh/año, los cuales se verían reducidos en un 38.81%, representando un ahorro hasta de B/. 218 426.14 anuales y una disminución del 57.27% de emisiones de CO2.	
+C1 [Berbey-Alvarez, Aránzazu] Universidad Tecnológica de Panamá, Panamá.
+   [Henríquez, Félix] Universidad Tecnológica de Panamá, Panamá.
+   [Gollini-Mihalopoulos, Constantino] Universidad Tecnológica de Panamá, Panamá.
+RI Berbey Alvarez, Aranzazu/O-7826-2018; Henriquez, Felix/MXJ-6289-2025
+OI Berbey Alvarez, Aranzazu/0000-0003-4278-5478; Henriquez,
+   Felix/0000-0002-9009-2599; Gkollini Michalopoulos,
+   Konstantinos/0000-0003-1539-1924
+NR 18
+TC 0
+Z9 2
+U1 0
+U2 3
+PU Instituto Tecnológico de Costa Rica
+SN 0379-3982
+PD 03
+PY 2023
+VL 36
+IS 1
+BP 140
+EP 151
+DI 10.18845/tm.v36i1.5874
+EC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Theory & Methods; Engineering, Civil;
+   Engineering, Electrical & Electronic; Engineering, Industrial;
+   Engineering, Mechanical
+C2 SciELO Costa Rica
+SC Computer Science; Engineering
+UT SCIELO:S0379-39822023000100140
+OA gold
+ER
+
+PT J
+AU Zengin, Fatmanur Hümeyra
+   Tatar, Tuğba
+TI Comparison of vegetarian and omnivorous menus in nutrients, diet quality and environmental impact
+X1 Comparação de cardápios vegetarianos e onívoros em termos de nutrientes, qualidade da dieta e impacto ambiental
+SO Revista de Nutrição	
+LA English	
+DT research-article	
+DE Carbon footprint; Ecological damage; Healthy eating ındex; Sustainable development ındicators; Water use	
+Y5 Pegada de carbono; Dano ecológico; Healthy eating ındex; İndicadores de desenvolvimento sustentável; Usos da água	
+AB Abstract Objective A sustainable meal menu is important as it addresses various environmental and social concerns associated with food production and consumption. This study aims to compare the nutritional, environmental, and diet quality of omnivorous and vegetarian menus concerning sustainable nutrition. Methods One-month meal data was obtained from a university’s website. The dietary quality of the menus was determined by Healthy Eating Index-2015. The meals’ macro and micronutrients, and antioxidant capacities were analyzed with the BeBiS programme. Carbon, water and ecological footprint calculations were made using the food quantities obtained from the recipes of the menus. Results Omnivorous menus were higher in energy, in total protein, essential amino acids, total fat, saturated fat, cholesterol, n-6, vitamin E, riboflavin, niacin, B6, B12, iron, phosphorus, and zinc. Vegetarian menus were higher in fiber. There was no significant difference between the two menus regarding total Healthy Eating Index-2015 scores. The carbon, water and ecological footprint of omnivorous menus is significantly higher than the footprint of vegetarian menus. Conclusion When omnivorous and vegetarian menus were compared according to environmental, and diet quality vegetarian menus were more sustainable. Although both menus are not different in terms of HEI-2015, the amount of protein is lower in vegetarian menus. By diversifying with quality protein sources like legumes, eggs, pseudocereals, or oilseeds, professional-prepared vegetarian menus are required. In order to reduce the carbon, water and ecological footprints of omnivorous menus, reducing animal-based foods, including more plant-based foods and ensuring diversity, as in vegetarian menus, will contribute to sustainable nutrition.	
+Y4 RESUMO Objetivo Um cardápio de refeição sustentável é importante porque aborda várias preocupações ambientais e sociais associadas à produção e ao consumo de alimentos. Este estudo tem como objetivo comparar a qualidade nutricional, ambiental e dietética de cardápios onívoros e vegetarianos com relação à nutrição sustentável. Métodos Os dados das refeições de um mês foram obtidos no site de uma universidade. A qualidade da dieta dos cardápios foi determinada pelo Healthy Eating Index-2015. Os macro e micronutrientes e as capacidades antioxidantes das refeições foram analisados com o programa BeBiS. Os cálculos de carbono, água e pegada ecológica foram feitos usando as quantidades de alimentos obtidas das receitas dos cardápios. Resultados Os cardápios onívoros foram mais ricos em energia, proteína total, aminoácidos essenciais, gordura total, gordura saturada, colesterol, n-6, vitamina E, riboflavina, niacina, B6, B12, ferro, fósforo e zinco. Os cardápios vegetarianos eram mais ricos em fibras. Não houve diferença significativa entre os dois cardápios com relação às pontuações totais do Healthy Eating Index-2015. A pegada de carbono, hídrica e ecológica dos cardápios onívoros é significativamente maior do que a pegada dos cardápios vegetarianos. Conclusão Quando os menus onívoros e vegetarianos foram comparados de acordo com a qualidade ambiental e da dieta, os menus vegetarianos foram mais sustentáveis. Embora ambos os menus não sejam diferentes em termos de HEI-2015, a quantidade de proteína é menor nos menus vegetarianos. Ao diversificar com fontes de proteína de qualidade, como legumes, ovos, pseudocereais ou oleaginosas, são necessários cardápios vegetarianos preparados por profissionais. Para reduzir as pegadas de carbono, hídrica e ecológica dos cardápios onívoros, a redução dos alimentos de origem animal, a inclusão de mais alimentos de origem vegetal e a garantia da diversidade, como nos cardápios vegetarianos, contribuirão para uma nutrição sustentável.	
+C1 [Zengin, Fatmanur Hümeyra; Tatar, Tuğba] Kastamonu University, Turkey.
+RI Zengin, Fatmanur Hümeyra/HKV-8413-2023; TATAR, Tuğba/HKV-9755-2023
+OI Zengin, Fatmanur Hümeyra/0000-0003-1586-5878; TATAR,
+   Tuğba/0000-0002-6030-3033
+CR Al-Ma'aitah A, 2021, NUTR FOOD SCI, V51, P1051, DOI 10.1108/NFS-11-2020-0448
+   Benvenuti L, 2022, FRONT NUTR, V9, DOI 10.3389/fnut.2022.854049
+   Berkins S, 2021, NUTRIENTS, V13, DOI 10.3390/nu13061790
+   Brown AL, 2006, FASEB J, V20, pA620
+   Carlsen MH, 2010, NUTR J, V9, DOI 10.1186/1475-2891-9-3
+   Dahmani J, 2022, FRONT NUTR, V9, DOI 10.3389/fnut.2022.997144
+   De Keyzer W, 2012, PUBLIC HEALTH NUTR, V15, P2326, DOI 10.1017/S1368980012000870
+   Farmer B, 2011, J AM DIET ASSOC, V111, P819, DOI 10.1016/j.jada.2011.03.012
+   Fraser GE, 2009, AM J CLIN NUTR, V89, pS1607, DOI 10.3945/ajcn.2009.26736K
+   Garzillo JMF, 2019, Footprints of foods and culinary preparations consumed in Brazil
+   González-García S, 2021, SCI TOTAL ENVIRON, V770, DOI 10.1016/j.scitotenv.2021.145342
+   Gutteridge JM, 2018, Biochem Biophys Res Comm, V502, P1
+   Hatjiathanassiadou M, 2019, SUSTAINABILITY-BASEL, V11, DOI 10.3390/su11195157
+   Institute of Medicine of the National Academies, 2005, Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids, P589
+   Jacobs DR, 2009, AM J CLIN NUTR, V89, pS1549, DOI 10.3945/ajcn.2009.26736C
+   Jindrich C, 2022, NUTRIENTS, V14, DOI 10.3390/nu14173464
+   Krebs-Smith SM, 2018, J ACAD NUTR DIET, V118, P1591, DOI 10.1016/j.jand.2018.05.021
+   Lukas M, 2016, J CLEAN PROD, V132, P161, DOI 10.1016/j.jclepro.2015.02.070
+   Mottet A., 2022, Visual soil assessment
+   Prescott Susan L, 2023, Int J Environ Res Public Health, V20, DOI [10.3390/ijerph20156461, 10.3390/ijerph20156461]
+   Rockstrom J, 2023, LANCET, V402, P352, DOI 10.1016/S0140-6736(23)01290-4
+   Röös E, 2011, BRIT FOOD J, V113, P982, DOI 10.1108/00070701111153742
+   Saleki N, 2023, NUTR FOOD SCI, V53, P1293, DOI 10.1108/NFS-10-2022-0364
+   Singh PN, 2003, AM J CLIN NUTR, V78, p526S, DOI 10.1093/ajcn/78.3.526S
+   Stern AL, 2023, PUBLIC HEALTH NUTR, V26, P1715, DOI 10.1017/S1368980023000927
+   Stiles G, 2022, J ACAD NUTR DIET, V122, P1013, DOI 10.1016/j.jand.2021.12.010
+   van de Kamp ME, 2018, FOOD RES INT, V104, P14, DOI 10.1016/j.foodres.2017.06.006
+   Wang K, 2021, NUTRIENTS, V13, DOI 10.3390/nu13020348
+   Willett W, 2019, LANCET, V393, P447, DOI 10.1016/S0140-6736(18)31788-4
+   2007, Protein and amino acid requirements in human nutrition: Report of a joint FAO/WHO/UNU expert consultation
+NR 36
+TC 0
+Z9 0
+U1 3
+U2 7
+PU Pontifícia Universidade Católica de Campinas
+SN 1678-9865
+PY 2025
+VL 38
+BP e230251
+DI 10.1590/1678-9865202538e230251
+EC Nutrition & Dietetics
+C2 SciELO Brazil
+SC Nutrition & Dietetics
+UT SCIELO:S1415-52732025000103004
+OA gold
+ER
+
+PT J
+AU Darwich-Cedeño, Mohamed-Toufic
+   Montenegro-Ruiz, Luis-Carlos
+   Suarez-Pulido, Dalia-X.
+   Torres-Vargas, D.-Arley
+   Gutierrez-Jimenez, Johan-Felipe
+   Ramirez-Tovar, Dianne-Helain
+TI Capacidad de remoción de nutrientes en aguas residuales por porcinaza por Cyanobacterias Colombianas de alta montaña
+X1 Removal capacity of nutrients in wastewater from pig farm by high mountain Colombian Cyanobacteria
+SO Revista Colombiana de Biotecnología	
+LA Spanish	
+DT research-article	
+DE Wastewater; Bioremediation; Parachlorella kessleri; piggery manure; Synechoccocales	
+X5 Aguas residuales; biorremediación; Parachlorella kessleri; porcinaza; Synechoccocales	
+AB ABSTRACT The use of microalgae has been raised as promising alternatives for the treatment of wastewater at low costs, added to the produc- tion of oxygen and reduction of the carbon footprint, value-added products can be obtained in the process from algae. It was evalu- ated the removal of nitrates, phosphates and dissolved organic matter in synthetic and pigsty wastewater for the first time with high mountain cyanobacteria from Colombia. The removal capacity was determined at the laboratory level with synthetic wastewater and at the reactor scale with wastewater from pig farm. The Colombian freshwater cyanobacteria that were used correspond to the order Synechoccocales and were deposited in the collection of the algae culture laboratory of the National University of Colombia under the codes LAUN55, LAUN69 and LAUN71. The bioremediation capacity of the cyanobacteria was compared with the tradi- tional treatments of the microalgae Parachlorella kessleri and Desmodesmus armatus, obtaining at the laboratory level organic mat- ter removal yields of 85.4% by LAUN71, reaching a final BOD of 15,4 mgO2/L-1, while in the treatment with Parachlorella kessleri removal percentages of 35.2% and a greater biochemical oxygen demand (121.1 mgO2/L-1) are reached. Reductions between 77% and 89% in ion nitrate and 86% and 98% in phosphate ions for the cyanobacterial strains was obtained. At a 20 L reactor scale with wastewater from pig farm, Parachlorella kessleri presented removal of 76%, 75%, 75% and 94% for the parameters of nitrates, phosphates, COD and BOD respectively, significantly higher yields than LAUN71.	
+X4 RESUMEN El uso de microalgas se ha planteado como alternativas prometedoras para el tratamiento de aguas residuales a bajos costos, suma- do a la producción de oxígeno y reducción de la huella de carbono se pueden obtener productos de valor agregado en el proceso proveniente de las algas. Se pretende evaluar la remoción de nitratos, fosfatos y materia orgánica disuelta en agua residual sintética por primera vez con cianobacterias de alta montaña de Colombia. Se determinó la capacidad de remoción a nivel de laboratorio con aguas residuales sintéticas y a escala reactor con aguas residuales de porcinaza. Las cianobacterias colombianas dulceacuícolas que se utilizaron corresponden al orden de la Synechoccocales y fueron depositadas en la colección del laboratorio de cultivo de algas de la Universidad Nacional de Colombia bajo los códigos LAUN55, LAUN69 y LAUN71. Se comparó la capacidad de biorre- mediación de las cianobacterias con los tratamientos tradicionales de las microalgas Parachlorella kessleri y Desmodesmus sp., obte- niendo, a nivel laboratorio, rendimientos en remoción de materia orgánica de 85,4% por LAUN71 alcanzando una DBO final de 15,4 mgO2/L-1, mientras que en el tratamiento con Parachlorella kessleri se alcanzan porcentajes de remoción de 35,2% y una ma- yor demanda bioquímica de oxígeno (121,1 mgO2/L-1), así mismo reducciones entre 77% y 89% en ion nitrato y reducción entre 86% y 98% en iones fosfato para las cepas de cianobacterias. A escala reactor de 20 L con aguas residuales de porcinaza, Parach- lorella kessleri presentó remoción del 76%, 75%, 75% y 94% para los parámetros de nitratos, fosfatos, DQO y DBO respectiva- mente, rendimientos significativamente mayores a LAUN71.	
+C1 [Darwich-Cedeño, Mohamed-Toufic; Montenegro-Ruiz, Luis-Carlos] Universidad Nacional de Colombia, Colombia.
+   [Suarez-Pulido, Dalia-X.; Torres-Vargas, D.-Arley; Gutierrez-Jimenez, Johan-Felipe; Ramirez-Tovar, Dianne-Helain] Universidad de Cundinamarca, Colombia.
+CR Ahmad IZ, 2022, LETT APPL MICROBIOL, V75, P718, DOI 10.1111/lam.13587
+   Castrillón O., 2004, Revista Lasallista de Investigación, V1, P72
+   Chan SS, 2022, BIORESOURCE TECHNOL, V344, DOI 10.1016/j.biortech.2021.126159
+   Chen CY, 2020, BIORESOURCE TECHNOL, V302, DOI 10.1016/j.biortech.2020.122814
+   Chen HY, 2022, J HAZARD MATER, V424, DOI 10.1016/j.jhazmat.2021.127352
+   Chen ZH, 2020, BIORESOURCE TECHNOL, V302, DOI 10.1016/j.biortech.2020.122806
+   de-Bashan LE, 2008, J PHYCOL, V44, P938, DOI 10.1111/j.1529-8817.2008.00533.x
+   DEBASHAN LE, 2003, REV COLOMB BIOTECNOL, V5, P85
+   El-Sheekh M, 2022, INT J ENVIRON SCI TE, V19, P2173, DOI 10.1007/s13762-021-03270-w
+   Githinji LJM, 2011, WATER AIR SOIL POLL, V219, P191, DOI 10.1007/s11270-010-0697-1
+   Gkotsis P, 2020, SEPARATIONS, V7, DOI 10.3390/separations7020024
+   Guerra-Rodríguez S, 2018, WATER-SUI, V10, DOI 10.3390/w10121828
+   Imase M, 2008, FEMS MICROBIOL ECOL, V63, P273, DOI 10.1111/j.1574-6941.2007.00434.x
+   Rengifo-Gallego Ana Lucía, 2012, Rev. biol. trop, V60, P1055
+   Mousavi SA, 2020, ECOL INDIC, V110, DOI 10.1016/j.ecolind.2019.105946
+   Nur MMA, 2019, WASTE BIOMASS VALORI, V10, P2079, DOI 10.1007/s12649-018-0256-3
+   Park S, 2017, BIORESOURCE TECHNOL, V234, P432, DOI 10.1016/j.biortech.2017.03.074
+   Sepehri A, 2020, J CLEAN PROD, V247, DOI 10.1016/j.jclepro.2019.119164
+   Su YY, 2011, WATER RES, V45, P3351, DOI 10.1016/j.watres.2011.03.046
+   Suárez-Martínez D, 2022, ACS OMEGA, V7, P14128, DOI 10.1021/acsomega.2c00696
+   Suraraksa B, 2017, ASEAN Journal on Science and Technology for Development, V20, P361, DOI [10.29037/ajstd.357, 10.29037/ajstd.357, DOI 10.29037/AJSTD.357]
+   Torres-Valenzuela Laura Sofía, 2019, Rev. ion, V32, P59, DOI [10.18273/revion.v32n2-2019006, 10.18273/revion.v32n2-2019006]
+   Wang YY, 2020, ALGAL RES, V47, DOI 10.1016/j.algal.2020.101840
+   Wang ZY, 2022, CHEMOSPHERE, V307, DOI 10.1016/j.chemosphere.2022.136117
+   Watanabe K, 2005, FEMS MICROBIOL ECOL, V51, P187, DOI 10.1016/j.femsec.2004.08.004
+   Zhang H, 2022, INT J BIOL MACROMOL, V209, P840, DOI 10.1016/j.ijbiomac.2022.04.082
+NR 37
+TC 0
+Z9 0
+U1 0
+U2 0
+PU Instituto de Biotecnología, Universidad Nacional de Colombia
+SN 0123-3475
+PD 06
+PY 2024
+VL 26
+IS 1
+BP 52
+EP 61
+DI 10.15446/rev.colomb.biote.v26n1.109101
+EC Biotechnology & Applied Microbiology
+C2 SciELO Colombia
+SC Biotechnology & Applied Microbiology
+UT SCIELO:S0123-34752024000100052
+OA gold
+ER
+
+PT J
+AU Malan, Zelra
+   Christians, Felicia
+   Kuehne, Jan
+TI Electronic distance based clinical skills training development in family medicine in Namibia
+SO African Journal of Primary Health Care & Family Medicine	
+LA English	
+DT research-article	
+DE innovation; education; family medicine; clinical teaching; community based education	
+AB Workplace-based evaluation is one of the most important, but challenging aspects of medical education. The aim was to improve the assessment of the rural community-based clinical training for undergraduate 3rd and 4th year family medicine students at the University of Namibia (UNAM) and implement a paperless process. An online module was developed on the Moodle platform to include a study guide, an electronic portfolio, and electronic resources (e-books and apps) to replace the current paper version of the logbook. We explored local resources by engaging with students and clinical trainers on how to best conduct the initial implementation. Engagement also entailed motivating students to actively participate in the implementation process. All 3rd and 4th year community-based education end service (COBES) students are now submitting proof of clinical learning electronically with the use of their phones in their online portfolio and using online resources. In addition, students in the practical family medicine module that has been introduced in the 6th year since 2023 are now also using an electronic portfolio and these assessment tools. CONTRIBUTION: Overall feedback from students and supervisors indicates a positive atmosphere of learning and constructive feedback on performance from all team members, hopefully improving work-based assessments and ultimately patient care. More members of the primary health care team were involved and the carbon footprint has also been decreased	
+C1 [Malan, Zelra; Christians, Felicia; Kuehne, Jan] University of Namibia, Namibia.
+OI Christians, Felicia/0000-0002-8879-476X; Malan,
+   Zelra/0000-0003-4394-6261; Kuehne, Jan Cavan/0009-0000-1822-1088
+CR Christians Felicia, 2020, Afr. j. prim. health care fam. med. (Online), V12, P1
+   Khanghahi ME, 2018, Medical Journal of The Islamic Republic of Iran, V32, P254, DOI [10.14196/mjiri.32.45, 10.14196/mjiri.32.45, DOI 10.14196/mjiri.32.45, DOI 10.14196/MJIRI.32.45]
+   Fouche Jani, 2020, Afr. j. prim. health care fam. med. (Online), V12, P1, DOI 10.4102/phcfm.v12i1.2540
+   Hejri SM, 2017, SYST REV-LONDON, V6, DOI 10.1186/s13643-017-0539-y
+   Norcini J, 2007, MED TEACH, V29, P855, DOI 10.1080/01421590701775453
+NR 5
+TC 1
+Z9 2
+U1 0
+U2 2
+PU AOSIS Publishing
+SN 2071-2936
+PY 2024
+VL 16
+IS 1
+BP 1
+EP 2
+DI 10.4102/phcfm.v16i1.4352
+EC Biology; Health Care Sciences & Services; Medicine, General & Internal
+C2 SciELO South Africa
+SC Life Sciences & Biomedicine - Other Topics; Health Care Sciences &
+   Services; General & Internal Medicine
+UT SCIELO:S2071-29362024000100049
+OA gold
+ER
+
+PT J
+AU Valderrama, José O.
+TI Autobiografía académica del editor José O. Valderrama. Celebrando la edición número cien de la revista Formación Universitaria
+X1 Academic autobiography of the editor José O. Valderrama. Celebrating issue number 100 of the journal Formación Universitaria
+SO Formación universitaria	
+LA Spanish	
+DT research-article	
+DE academic autobiography; journal Formación Universitaria; CIT; academic career, contribution to knowledge	
+X5 autobiografía académica; revista Formación Universitaria; CIT; carrera académica, contribución al conocimiento	
+AB Abstract: In this paper I review my academic and professional career from its beginnings until my formal, but not total, retirement in 2018. The occasion is propitious because this paper appears in the 100th issue of the journal Formación Universitaria, of which I have been the main editor since its appearance in 2008. I begin by describing my first years of academic formation in Linares, my hometown, and my plans to pursue a university career. I summarize how were the years of university studies in Concepción and the doctorate stay at the University of Delaware in the United States. Then I review aspects of my return to Chile, my stay in Saudi Arabia for four years, and then my more definitive residence in La Serena-Chile. I describe the creation of the Center for Technological Information (CTI), and I highlight what I consider to be my most relevant publications in the main areas of research that I carried out during the last 40 years, especially on topics such as equations of state, phase equilibria, properties of ionic liquids, and carbon footprint.	
+X4 Resumen: En este trabajo reviso mi carrera académica y profesional desde sus inicios hasta mi retiro formal, pero no total, en el año 2018. La ocasión es propicia porque este documento aparece en el número 100 de la revista Formación Universitaria, de la que soy editor desde su aparición el año 2008. Empiezo describiendo mis primeros años de formación académica en Linares, mi ciudad natal, y mis planes de estudiar en la universidad. Resumo lo que fueron los tiempos de estudios universitarios en Concepción y los de doctorado en la universidad de Delaware en Estados Unidos. Luego repaso aspectos sobre mi regreso a Chile, mi estadía en Arabia Saudita por cuatro años, y luego mi residencia más definitiva en La Serena-Chile. Describo la creación del Centro de Información Tecnológica, y resalto las que considero son mis publicaciones más relevantes en las principales áreas de investigación que realicé durante los últimos 40 años, en especial en temas sobre ecuaciones de estado, equilibrio entre fases, propiedades de los líquidos iónicos, y huella del carbono.	
+CR Valderrama JO, 2007, IND ENG CHEM RES, V46, P1338, DOI 10.1021/ie0603058
+   VALDERRAMA JO, 1990, J CHEM ENG JPN, V23, P87, DOI 10.1252/jcej.23.87
+   Valderrama JO, 2003, IND ENG CHEM RES, V42, P1603, DOI 10.1021/ie020447b
+NR 13
+TC 0
+Z9 0
+U1 0
+U2 0
+PU Centro de Información Tecnológica
+SN 0718-5006
+PD 08
+PY 2024
+VL 17
+IS 4
+BP 1
+EP 14
+DI 10.4067/s0718-50062024000400001
+EC Engineering, Multidisciplinary
+C2 SciELO Chile
+SC Engineering
+UT SCIELO:S0718-50062024000400001
+OA gold
+ER
+
+EF
