@@ -1,0 +1,17 @@
+# Nada disto deve ir para o repositório público
+*.xlsx
+*.xls
+*.bib
+*.nbib
+*.ris
+savedrecs*
+export_*
+pdfs*/
+*DOSSI*
+rsl-estado*
+*amostra_cega*
+*copia_cega*
+*pedidos_texto_completo*
+# PDFs: só o formulário do OSF
+*.pdf
+!01_protocolo/OSF_formulario_registro_EN.pdf
